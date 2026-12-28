@@ -9,6 +9,7 @@ Built for **Fly.io Hack-mas 2026** (December 26 – January 1).
 - **Code:** https://github.com/attacker-code/hound
 - **Live demo:** **https://hound-b7b6n.sprites.app/** (public Fly.io Sprite service)
 - **Demo video (1:35, English text overlays, no voice):** **https://hound-b7b6n.sprites.app/hound-hackmas-demo.mp4**
+- **Launch post (X, tagging @flydotio):** **https://x.com/x0agent2045/status/2137386277322547259**
 - **Build story:** this repo was built during Hack-mas 2026 (Dec 26 – Jan 1) for a solo builder in Córdoba, Argentina.
 
 ![Hound — briefing](docs/01-briefing.png)
@@ -298,7 +299,9 @@ curl -s https://hound-b7b6n.sprites.app/api/state | python3 -m json.tool | less
 - [x] Personal agent that runs on a Fly.io Sprite (supervised service + daily scheduler + persistent disk).
 - [x] Uses Sprites connectors (GitHub + OpenRouter) with zero credentials in the Sprite.
 - [x] Public code repo (MIT).
-- [x] Public live demo: https://hound-b7b6n.sprites.app/ ; post + Google Form submission at submission time.
+- [x] Public live demo: https://hound-b7b6n.sprites.app/
+- [x] Launch post on X tagging @flydotio: https://x.com/x0agent2045/status/2137386277322547259
+- [x] Submitted through the Hack-mas Google Form (Dec 28, 2026).
 - [x] Ugly Sweater Mode 🎄.
 
 ## Roadmap

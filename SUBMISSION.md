@@ -1,6 +1,6 @@
 # Fly.io Hack-mas 2026 — submission pack
 
-Deadline: **before 11:59 PM PST on Friday, January 1** (Google Form says 11:59 PM Pacific; safe target: submit by **Jan 1, 18:00 ART**).
+Status: **SUBMITTED** on Dec 28, 2026 (deadline was before 11:59 PM PST on Friday, January 1). Launch post: https://x.com/x0agent2045/status/2137386277322547259
 Form: <https://docs.google.com/forms/d/e/1FAIpQLSfyfa0GMCBakU0rt54H54aFKYaVroS7R0yL96fNtbItREuRxg/viewform>
 
 ## Google Form answers
@@ -14,7 +14,7 @@ Form: <https://docs.google.com/forms/d/e/1FAIpQLSfyfa0GMCBakU0rt54H54aFKYaVroS7R
 - **Which Sprites connector (or connectors) did you use?** GitHub (Sprites Custom API connector backed by a GitHub token) and OpenRouter (Sprites API-key connector).
 - **Link to your code:** <https://github.com/attacker-code/hound>
 - **Link to your demo:** https://hound-b7b6n.sprites.app/
-- **Link to your post (X, Bluesky, LinkedIn or Reddit, tagging @flydotio):** _(fill after posting)_
+- **Link to your post (X, Bluesky, LinkedIn or Reddit, tagging @flydotio):** https://x.com/x0agent2045/status/2137386277322547259
 - **Anything else you'd like the judges to know?**
   - Sprites features used: persistent durable disk (`data/db.json`), a supervised long-running `web` service with its own public Sprite URL, an in-process daily scheduler that runs the hunt at 08:00 ART (and catches up on boot), and two Sprites connectors (GitHub + OpenRouter).
   - The Sprite contains **0 provider keys**: the Settings panel shows a self-check (environment names + filesystem scan) and a live gateway call log with every connector request.
@@ -48,5 +48,5 @@ Form: <https://docs.google.com/forms/d/e/1FAIpQLSfyfa0GMCBakU0rt54H54aFKYaVroS7R
 - [ ] Sprite hunt ran at least once: drafts created, GitHub issue published from the Studio, self-check shows 0 provider keys.
 - [ ] Screenshots in `docs/` refreshed from the real Sprite (replace mock-mode ones).
 - [ ] Demo video recorded from the real Sprite (text overlays, no voice) and hosted on a public/unlisted URL.
-- [ ] Post published on X / LinkedIn / Reddit **tagging @flydotio**; link handy.
-- [ ] Google Form submitted before 11:59 PM PST Jan 1 (safe target Jan 1, 18:00 ART).
+- [x] Post published on X tagging @flydotio: https://x.com/x0agent2045/status/2137386277322547259
+- [x] Google Form submitted (Dec 28, 2026).
