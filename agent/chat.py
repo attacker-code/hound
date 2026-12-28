@@ -1,4 +1,4 @@
-"""Chat with Cazador: grounding in the local board, optional OpenRouter connector, rules fallback."""
+"""Chat with Hound: grounding in the local board, optional OpenRouter connector, rules fallback."""
 from __future__ import annotations
 
 import datetime as dt
@@ -51,7 +51,7 @@ def _rules_reply(message: str, lang: str, db: dict) -> str:
     if re.search(r"\b(help|ayuda|qué podés|que podes|what can you|how do you work|cómo funciona|como funciona|hola|hi|hello)\b", m):
         if es:
             return (
-                "Soy **Cazador**. Vivo en un Sprite y busco hackathons, grants y bounties por vos.\n\n"
+                "Soy **Hound**. Vivo en un Sprite y busco hackathons, grants y bounties por vos.\n\n"
                 f"Ahora mismo tengo **{stats['active']} oportunidades abiertas**, **{stats['eligible']} elegibles** y **{stats['closing_7d']} que cierran en 7 días**.\n\n"
                 "Podés preguntarme:\n"
                 "- ¿Qué cierra esta semana?\n"
@@ -61,7 +61,7 @@ def _rules_reply(message: str, lang: str, db: dict) -> str:
                 "- Buscá algo con una palabra clave (ej. “security”, “Solana”, “grant”)."
             )
         return (
-            "I'm **Cazador**. I live on a Sprite and hunt hackathons, grants and bounties for you.\n\n"
+            "I'm **Hound**. I live on a Sprite and hunt hackathons, grants and bounties for you.\n\n"
             f"Right now I track **{stats['active']} open opportunities**, **{stats['eligible']} eligible for you**, and **{stats['closing_7d']} closing within 7 days**.\n\n"
             "You can ask me:\n"
             "- What closes this week?\n"
@@ -114,12 +114,12 @@ def _rules_reply(message: str, lang: str, db: dict) -> str:
         if es:
             return (
                 "Los conectores viven en **Conexiones**. El token de GitHub y la API key de OpenRouter nunca entran al Sprite: "
-                "Cazador llama al gateway de Sprites (`http://sprite.internal/v1/gateway/...`) y el gateway adjunta la credencial. "
+                "Hound llama al gateway de Sprites (`http://sprite.internal/v1/gateway/...`) y el gateway adjunta la credencial. "
                 "Desde **Estudio → Publicar en GitHub** el agente abre un issue en tu repo usando el conector, y en **Conexiones** ves el self-check con 0 secretos en disco."
             )
         return (
             "Connectors live under **Connections**. The GitHub token and the OpenRouter key never enter the Sprite: "
-            "Cazador calls the Sprites gateway (`http://sprite.internal/v1/gateway/...`) and the gateway attaches the credential. "
+            "Hound calls the Sprites gateway (`http://sprite.internal/v1/gateway/...`) and the gateway attaches the credential. "
             "From **Studio → Publish to GitHub** the agent opens an issue in your repo through the connector; the **Connections** panel shows the self-check with 0 secrets on disk."
         )
 
@@ -199,7 +199,7 @@ def handle_chat(store, message: str, lang: str = "en") -> dict:
             role = "user" if msg.get("role") == "user" else "assistant"
             history.append({"role": role, "content": str(msg.get("text", ""))[:1200]})
         system = (
-            "You are Cazador, a personal opportunity agent living on a Fly.io Sprite for a solo builder. "
+            "You are Hound, a personal opportunity agent living on a Fly.io Sprite for a solo builder. "
             "Answer using ONLY the board context below; never invent opportunities, prizes, deadlines or facts. "
             "Be concise (max ~160 words), use short markdown bullets, mention titles, scores, deadlines and what to do next. "
             f"Reply in {'Spanish (Rioplatense, natural)' if lang == 'es' else 'English'}. "

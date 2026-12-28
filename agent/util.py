@@ -9,7 +9,7 @@ import socket
 import urllib.error
 import urllib.request
 
-UA = "Cazador/1.0 (+https://github.com/attacker-code/cazador)"
+UA = "Hound/1.0 (+https://github.com/attacker-code/hound)"
 ART = dt.timezone(dt.timedelta(hours=-3))
 UTC = dt.timezone.utc
 

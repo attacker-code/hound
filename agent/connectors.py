@@ -17,7 +17,7 @@ import time
 import urllib.error
 import urllib.request
 
-UA = "Cazador/1.0"
+UA = "Hound/1.0"
 DEFAULT_GATEWAY_LIST = "http://sprite.internal/v1/gateway/list"
 
 _cache: dict = {"at": 0.0, "data": None}
@@ -29,7 +29,7 @@ def _now() -> float:
 
 
 def _list_url() -> str:
-    return os.environ.get("CAZADOR_GATEWAY_LIST_URL", DEFAULT_GATEWAY_LIST)
+    return os.environ.get("HOUND_GATEWAY_LIST_URL", DEFAULT_GATEWAY_LIST)
 
 
 def _http_json(url: str, method: str = "GET", payload=None, timeout: float = 20.0, headers: dict | None = None):
@@ -130,7 +130,7 @@ def discover(force: bool = False) -> dict:
     result: dict = {"connections": {}, "available": [], "restricted": [], "mode": "none", "error": None}
 
     # 1) Local overrides for development / tests.
-    for provider, env_key in (("github", "CAZADOR_GITHUB_GATEWAY"), ("openrouter", "CAZADOR_OPENROUTER_GATEWAY")):
+    for provider, env_key in (("github", "HOUND_GITHUB_GATEWAY"), ("openrouter", "HOUND_OPENROUTER_GATEWAY")):
         base = os.environ.get(env_key)
         if base:
             result["connections"][provider] = {"provider": provider, "gateway_base_url": base.rstrip("/"), "source": "env"}
@@ -266,12 +266,12 @@ def github_identity(store) -> dict | None:
 def github_publish_issue(store, title: str, body: str, repo: str | None = None) -> dict:
     """Create (or reuse) a repo and open an issue with the draft/briefing. Returns {url, number, repo}."""
     settings = store.settings() if store is not None else {}
-    repo = (repo or settings.get("github_repo") or "attacker-code/cazador").strip("/")
+    repo = (repo or settings.get("github_repo") or "attacker-code/hound").strip("/")
     who = github_identity(store)
     if not who:
         raise RuntimeError("GitHub connector is connected but /user failed")
     owner = repo.split("/")[0]
-    name = repo.split("/")[1] if "/" in repo else "cazador"
+    name = repo.split("/")[1] if "/" in repo else "hound"
     if owner != who["login"]:
         repo = f"{who['login']}/{name}"
         owner = who["login"]
@@ -280,7 +280,7 @@ def github_publish_issue(store, title: str, body: str, repo: str | None = None) 
     if status == 404:
         st, data = github_request(store, "POST", "/user/repos", {
             "name": name,
-            "description": "Cazador — personal opportunity agent on a Fly.io Sprite",
+            "description": "Hound — personal opportunity agent on a Fly.io Sprite",
             "private": False,
             "auto_init": True,
         })
@@ -367,14 +367,14 @@ SECRET_PATTERNS = [
     re.compile(r"AIza[0-9A-Za-z_-]{30,}"),
     re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----"),
 ]
-ENV_ALLOW = {"CAZADOR_OPENROUTER_GATEWAY", "CAZADOR_GITHUB_GATEWAY", "CAZADOR_GATEWAY_LIST_URL"}
+ENV_ALLOW = {"HOUND_OPENROUTER_GATEWAY", "HOUND_GITHUB_GATEWAY", "HOUND_GATEWAY_LIST_URL"}
 
 
 def security_selfcheck(store, app_dir: str) -> dict:
     # 1) Environment variable names that look like credentials (never return values).
     env_names = []
     for k in os.environ:
-        if k in ENV_ALLOW or k.startswith("CAZADOR_"):
+        if k in ENV_ALLOW or k.startswith("HOUND_"):
             continue
         if re.search(r"(KEY|TOKEN|SECRET|PASSWORD|CREDENTIAL|API_KEY)", k, re.I):
             env_names.append(k)

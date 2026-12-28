@@ -37,7 +37,7 @@ class Store:
                 "llm_model": os.environ.get("OPENROUTER_MODEL", "google/gemini-2.5-flash"),
                 "schedule": "0 8 * * *",
                 "timezone": "America/Argentina/Buenos_Aires",
-                "github_repo": os.environ.get("CAZADOR_GITHUB_REPO", "attacker-code/cazador"),
+                "github_repo": os.environ.get("HOUND_GITHUB_REPO", "attacker-code/hound"),
             },
         }
         if os.path.exists(self.db_path):

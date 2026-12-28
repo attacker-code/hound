@@ -1,4 +1,4 @@
-/* Cazador front-end — vanilla JS, no build step. */
+/* Hound front-end — vanilla JS, no build step. */
 "use strict";
 
 /* ------------------------------------------------------------------ i18n */
@@ -37,22 +37,22 @@ const I18N = {
     draft_ready: "draft ready", view_draft: "Edit draft →", published_on: "Published on GitHub",
     req_more: "Requirements", unknown_elig: "Check eligibility", ineligible: "Not eligible from Argentina", expired: "Closed",
     st_new: "New", st_shortlist: "Shortlist", st_drafting: "Drafting", st_applied: "Applied", st_won: "Won", st_lost: "Lost", st_skipped: "Skipped",
-    pipe_kicker: "the pipeline", pipe_h1a: "From radar", pipe_h1b: "to submitted.", pipe_lede: "Move opportunities as you act on them. Your choices teach Cazador which topics you care about.",
+    pipe_kicker: "the pipeline", pipe_h1a: "From radar", pipe_h1b: "to submitted.", pipe_lede: "Move opportunities as you act on them. Your choices teach Hound which topics you care about.",
     pipe_new: "Radar", pipe_shortlist: "Shortlist", pipe_drafting: "Drafting", pipe_applied: "Applied", pipe_results: "Results / skipped", pipe_empty: "Nothing here yet",
-    studio_kicker: "the studio", studio_h1a: "First drafts,", studio_h1b: "ready to send.", studio_lede: "Cazador drafts applications from your profile and proof of work. Edit, regenerate in EN/ES, then publish to GitHub through the connector — the token never enters the Sprite.",
+    studio_kicker: "the studio", studio_h1a: "First drafts,", studio_h1b: "ready to send.", studio_lede: "Hound drafts applications from your profile and proof of work. Edit, regenerate in EN/ES, then publish to GitHub through the connector — the token never enters the Sprite.",
     studio_none_title: "Pick an opportunity to open the studio.", studio_none_text: "Drafts appear here automatically after a hunt for high-fit picks.",
     studio_empty: "No opportunities available yet.",
-    gen_en: "Write EN", gen_es: "Write ES", tab_edit: "Edit", tab_preview: "Preview", save: "Save changes", save_publish: "Save & publish", copy: "Copy", download: ".md", open_source: "Open listing ↗",
+    gen_en: "Write draft", gen_es: "Write ES", tab_edit: "Edit", tab_preview: "Preview", save: "Save changes", save_publish: "Save & publish", copy: "Copy", download: ".md", open_source: "Open listing ↗",
     provider_template: "rules template", provider_openrouter: "OpenRouter connector", provider_manual: "edited by you", draft_lang: "lang",
-    published_link: "Published on GitHub", no_draft_yet: "No draft yet for this listing. Generate one in English or Spanish.",
+    published_link: "Published on GitHub", no_draft_yet: "No draft yet for this listing. Generate one in English.",
     saved_toast: "Draft saved", copied_toast: "Copied to clipboard", published_toast: "Issue opened on GitHub", generated_toast: "Draft ready",
     generate_first: "Write the first draft to edit it.",
     publish_hint: "Publishes as a GitHub issue in {repo} through the Sprites gateway.",
-    chat_kicker: "ask cazador", chat_h1a: "Talk to the", chat_h1b: "agent.", chat_lede: "Answers are grounded in your saved board. With OpenRouter connected it uses the LLM; otherwise it falls back to deterministic rules.",
+    chat_kicker: "ask hound", chat_h1a: "Talk to the", chat_h1b: "agent.", chat_lede: "Answers are grounded in your saved board. With OpenRouter connected it uses the LLM; otherwise it falls back to deterministic rules.",
     chat_ph: "Ask about deadlines, fit, regions, drafts…", chat_send: "Send", chat_empty_t: "Ask me what to do next.",
     chat_empty_s: "I know every listing on your board, what closes soon, what I ruled out and which drafts are waiting.",
     q1: "What closes this week?", q2: "What are my best picks today?", q3: "What did you rule out by region?", q4: "Which drafts are ready?",
-    chat_rules: "rules mode", chat_llm: "openrouter connector", typing: "Cazador is thinking…",
+    chat_rules: "rules mode", chat_llm: "openrouter connector", typing: "Hound is thinking…",
     set_kicker: "profile & security", set_h1a: "Tune the hunter.", set_h1b: "Keep keys out.",
     set_lede: "Your profile and feedback shape the scores. The Sprite holds memory, the board and the drafts — never a provider credential.",
     prof_title: "Your profile", prof_sub: "Used for scoring, drafts and chat context",
@@ -62,12 +62,12 @@ const I18N = {
     save_profile: "Save profile", profile_saved: "Profile saved — scores recomputed",
     conn_title: "Connectors", conn_sub: "Credential isolation is the point: the Sprite calls the gateway, Fly attaches the key.",
     conn_refresh: "Refresh", conn_how: "Inside this Sprite every call goes to http://sprite.internal/v1/gateway/<provider>/<connection>/<path>. Nothing is stored locally.",
-    conn_hint_off: "Add it in the Fly dashboard → Sprites → Connectors and grant access to sprites named cazador* or with the right label.",
+    conn_hint_off: "Add it in the Fly dashboard → Sprites → Connectors and grant access to sprites named hound* or with the right label.",
     proof_title: "Key-free proof", proof_big: "{n} provider keys in this Sprite", proof_scan: "{files} files scanned · env vars checked · secrets are never printed",
     sc_title: "Self-check", sc_env: "No provider credentials in environment", sc_files: "No key-like secrets in the Sprite filesystem", sc_gateway: "Connector gateway is active",
     calls_title: "Gateway call log", calls_sub: "Every external call made through a connector (no tokens logged)", calls_none: "No connector calls yet.",
     settings_title: "Agent settings", s_llm: "Use OpenRouter connector for drafts and chat", s_model: "OpenRouter model", s_repo: "GitHub repo for published drafts", save_settings: "Save settings", settings_saved: "Settings saved",
-    auto_title: "While you sleep", auto_text: "A Sprite automation wakes Cazador every day at <b>08:00 ART</b>. On wake it fetches sources, scores, drafts two applications and updates this dashboard — then the Sprite can go back to sleep.",
+    auto_title: "While you sleep", auto_text: "A Sprite automation wakes Hound every day at <b>08:00 ART</b>. On wake it fetches sources, scores, drafts two applications and updates this dashboard — then the Sprite can go back to sleep.",
     auto_schedule: "cron", auto_tz: "timezone", auto_sprite: "running on", auto_local: "local dev / non-Sprite", auto_sprite_yes: "Fly.io Sprite", auto_next: "next wake",
     selfcheck_zero: "0 keys", selfcheck_has: "CHECK", prove_more: "Full details in Connections & security →",
     chat_clear: "Clear chat",
@@ -107,9 +107,9 @@ const I18N = {
     draft_ready: "borrador listo", view_draft: "Editar borrador →", published_on: "Publicado en GitHub",
     req_more: "Requisitos", unknown_elig: "Revisar elegibilidad", ineligible: "No elegible desde Argentina", expired: "Cerrada",
     st_new: "Nueva", st_shortlist: "Guardada", st_drafting: "Redactando", st_applied: "Enviada", st_won: "Ganada", st_lost: "Perdida", st_skipped: "Descartada",
-    pipe_kicker: "el pipeline", pipe_h1a: "Del radar", pipe_h1b: "a enviada.", pipe_lede: "Mové las oportunidades a medida que actuás. Tus decisiones le enseñan a Cazador qué temas te importan.",
+    pipe_kicker: "el pipeline", pipe_h1a: "Del radar", pipe_h1b: "a enviada.", pipe_lede: "Mové las oportunidades a medida que actuás. Tus decisiones le enseñan a Hound qué temas te importan.",
     pipe_new: "Radar", pipe_shortlist: "Guardadas", pipe_drafting: "Redactando", pipe_applied: "Enviadas", pipe_results: "Resultados / descartadas", pipe_empty: "Nada por acá todavía",
-    studio_kicker: "el estudio", studio_h1a: "Primeros borradores,", studio_h1b: "listos para enviar.", studio_lede: "Cazador redacta postulaciones con tu perfil y prueba de trabajo. Editá, regenerá en EN/ES y publicá en GitHub por el conector — el token nunca entra al Sprite.",
+    studio_kicker: "el estudio", studio_h1a: "Primeros borradores,", studio_h1b: "listos para enviar.", studio_lede: "Hound redacta postulaciones con tu perfil y prueba de trabajo. Editá, regenerá en EN/ES y publicá en GitHub por el conector — el token nunca entra al Sprite.",
     studio_none_title: "Elegí una oportunidad para abrir el estudio.", studio_none_text: "Los borradores aparecen acá solos después de una caza para las mejores opciones.",
     studio_empty: "Todavía no hay oportunidades disponibles.",
     gen_en: "Escribir EN", gen_es: "Escribir ES", tab_edit: "Editar", tab_preview: "Vista", save: "Guardar cambios", save_publish: "Guardar y publicar", copy: "Copiar", download: ".md", open_source: "Abrir listado ↗",
@@ -118,12 +118,12 @@ const I18N = {
     saved_toast: "Borrador guardado", copied_toast: "Copiado al portapapeles", published_toast: "Issue creado en GitHub", generated_toast: "Borrador listo",
     generate_first: "Escribí el primer borrador para editarlo.",
     publish_hint: "Se publica como issue de GitHub en {repo} a través del gateway de Sprites.",
-    chat_kicker: "preguntale a cazador", chat_h1a: "Hablá con", chat_h1b: "el agente.", chat_lede: "Las respuestas se basan en tu tablero guardado. Con OpenRouter conectado usa el LLM; si no, cae a reglas determinísticas.",
+    chat_kicker: "preguntale a hound", chat_h1a: "Hablá con", chat_h1b: "el agente.", chat_lede: "Las respuestas se basan en tu tablero guardado. Con OpenRouter conectado usa el LLM; si no, cae a reglas determinísticas.",
     chat_ph: "Preguntá por cierres, encaje, regiones, borradores…", chat_send: "Enviar", chat_empty_t: "Preguntame qué hacer ahora.",
     chat_empty_s: "Conozco cada listado de tu tablero, lo que cierra pronto, lo que descarté y qué borradores esperan.",
     q1: "¿Qué cierra esta semana?", q2: "¿Cuáles son mis mejores presas hoy?", q3: "¿Qué descartaste por región?", q4: "¿Qué borradores tengo?",
-    chat_rules: "modo reglas", chat_llm: "conector openrouter", typing: "Cazador está pensando…",
-    set_kicker: "perfil y seguridad", set_h1a: "Ajustá al cazador.", set_h1b: "Sacá las claves.",
+    chat_rules: "modo reglas", chat_llm: "conector openrouter", typing: "Hound está pensando…",
+    set_kicker: "perfil y seguridad", set_h1a: "Ajustá al hound.", set_h1b: "Sacá las claves.",
     set_lede: "Tu perfil y tus decisiones moldean los scores. El Sprite guarda memoria, el tablero y los borradores — nunca una credencial de proveedor.",
     prof_title: "Tu perfil", prof_sub: "Se usa para puntuar, redactar y dar contexto al chat",
     p_name: "usuario", p_location: "ubicación", p_headline: "titular", p_focus: "temas de foco (separados por coma)", p_avoid: "temas a evitar",
@@ -132,12 +132,12 @@ const I18N = {
     save_profile: "Guardar perfil", profile_saved: "Perfil guardado — scores recalculados",
     conn_title: "Conectores", conn_sub: "El aislamiento de credenciales es el punto: el Sprite llama al gateway, Fly adjunta la clave.",
     conn_refresh: "Refrescar", conn_how: "Dentro de este Sprite cada llamada va a http://sprite.internal/v1/gateway/<provider>/<connection>/<path>. No se guarda nada localmente.",
-    conn_hint_off: "Agregalo en el dashboard de Fly → Sprites → Connectors y dale acceso a sprites llamados cazador* o con el label correcto.",
+    conn_hint_off: "Agregalo en el dashboard de Fly → Sprites → Connectors y dale acceso a sprites llamados hound* o con el label correcto.",
     proof_title: "Prueba sin claves", proof_big: "{n} claves de proveedor en este Sprite", proof_scan: "{files} archivos escaneados · variables de entorno revisadas · los secretos nunca se imprimen",
     sc_title: "Auto-chequeo", sc_env: "Sin credenciales de proveedor en el entorno", sc_files: "Sin secretos en el filesystem del Sprite", sc_gateway: "El gateway de conectores está activo",
     calls_title: "Log de llamadas al gateway", calls_sub: "Cada llamada externa hecha por un conector (no se loguean tokens)", calls_none: "Todavía no hay llamadas a conectores.",
     settings_title: "Ajustes del agente", s_llm: "Usar conector OpenRouter para borradores y chat", s_model: "Modelo en OpenRouter", s_repo: "Repo GitHub para borradores publicados", save_settings: "Guardar ajustes", settings_saved: "Ajustes guardados",
-    auto_title: "Mientras dormís", auto_text: "Una automatización del Sprite despierta a Cazador todos los días a las <b>08:00 ART</b>. Al despertar trae fuentes, puntúa, redacta dos postulaciones y actualiza este tablero — y el Sprite puede volver a dormir.",
+    auto_title: "Mientras dormís", auto_text: "Una automatización del Sprite despierta a Hound todos los días a las <b>08:00 ART</b>. Al despertar trae fuentes, puntúa, redacta dos postulaciones y actualiza este tablero — y el Sprite puede volver a dormir.",
     auto_schedule: "cron", auto_tz: "zona horaria", auto_sprite: "corriendo en", auto_local: "dev local / no-Sprite", auto_sprite_yes: "Fly.io Sprite", auto_next: "próximo despertar",
     selfcheck_zero: "0 claves", selfcheck_has: "REVISAR", prove_more: "Detalle completo en Conexiones y seguridad →",
     chat_clear: "Limpiar chat",
@@ -168,13 +168,7 @@ const REASONS = {
 
 /* ------------------------------------------------------------------ state */
 let state = null;
-let lang = (() => {
-  const q = new URLSearchParams(location.search).get("lang");
-  if (q === "en" || q === "es") return q;
-  const saved = localStorage.getItem("cazador.lang");
-  if (saved === "en" || saved === "es") return saved;
-  return (navigator.language || "en").toLowerCase().startsWith("es") ? "es" : "en";
-})();
+let lang = "en";
 let view = (() => {
   const h = (location.hash || "").replace("#", "");
   return ["briefing", "radar", "pipeline", "studio", "chat", "settings"].includes(h) ? h : "briefing";
@@ -186,7 +180,7 @@ let busyDraft = null, busyPublish = null, busyBriefing = false;
 let chatPending = false, pendingUser = null;
 let pollTimer = null;
 let wasRunning = false;
-let ugly = localStorage.getItem("cazador.ugly") === "1";
+let ugly = localStorage.getItem("hound.ugly") === "1";
 
 const $ = (id) => document.getElementById(id);
 function t(key, vars) {
@@ -250,8 +244,8 @@ function daysLabel(o) {
   const d = o.days_left;
   if (d == null) return t("no_deadline");
   if (d < 0) return t("closed");
-  if (d < 1) return lang === "es" ? `en ${Math.max(1, Math.round(d * 24))} h` : `in ${Math.max(1, Math.round(d * 24))}h`;
-  return lang === "es" ? `en ${Math.round(d)} días` : `in ${Math.round(d)}d`;
+  if (d < 1) return `in ${Math.max(1, Math.round(d * 24))}h`;
+  return `in ${Math.round(d)}d`;
 }
 function kindLabel(k) {
   const map = { hackathon: lang === "es" ? "hackathon" : "hackathon", bounty: "bounty", grant: "grant", project: "project" };
@@ -354,9 +348,8 @@ function renderChrome() {
   const running = !!(state.meta && state.meta.hunt_running);
   btn.disabled = running;
   btn.innerHTML = running ? `<span class="spin-ico">◌</span> ${esc(t("hunting"))}` : `⌖ ${esc(t("hunt_btn"))}`;
-  $("langToggle").textContent = lang === "es" ? "EN" : "ES";
-  $("ribbonText").textContent = ugly ? "🎄 ¡MODO SUÉTER FEO ACTIVADO! 🎅 CAZADOR NAVIDEÑO 🎁" : t("ribbon");
-  document.title = ugly ? "🎄 Cazador — Ugly Sweater Mode 🎅" : "Cazador — personal opportunity agent on a Sprite";
+  $("ribbonText").textContent = ugly ? "🎄 UGLY SWEATER MODE: ON! 🎅 HOUND HOLIDAY HUNT 🎁" : t("ribbon");
+  document.title = ugly ? "🎄 Hound — Ugly Sweater Mode 🎅" : "Hound — personal opportunity agent on a Sprite";
   $("footerNote").textContent = t("footer_note");
   $("footerVersion").textContent = "v" + (state.version || "1.0");
   document.documentElement.lang = lang;
@@ -624,7 +617,6 @@ function oppCardHtml(o) {
       <div class="metric-score">${ringHtml(o, 58)}</div>
     </div>
     <div class="opp-why">${reasons || `<div class="why-line">${esc(t("unknown_elig"))}</div>`}</div>
-    ${req ? `<div class="opp-req" title="${attr(req)}">${esc(req)}</div>` : ""}
     ${o.eligibility_note ? `<div class="num" style="font-size:8px;text-transform:uppercase;letter-spacing:.06em;color:${o.eligibility === "regional" ? "var(--red)" : "var(--ink-3)"}">${esc(o.eligibility_note)}</div>` : ""}
     ${o.note ? `<div class="opp-note">${esc(o.note)}</div>` : ""}
     ${draftLine}
@@ -740,7 +732,7 @@ function renderStudio() {
     const text = draftEdit[opp.id] !== undefined ? draftEdit[opp.id] : (draft ? draft.text : "");
     const edited = draft && draftEdit[opp.id] !== undefined && draftEdit[opp.id] !== draft.text;
     const genBtns = `<button class="btn btn-sm ${draft ? "" : "btn-primary"}" onclick="makeDraft('${id}','en')" ${busyDraft === opp.id ? "disabled" : ""}>${esc(t("gen_en"))}</button>
-      <button class="btn btn-sm" onclick="makeDraft('${id}','es')" ${busyDraft === opp.id ? "disabled" : ""}>${esc(t("gen_es"))}</button>`;
+      `;
     editor = `<div class="sheet studio-editor">
       <div class="editor-head">
         <div style="min-width:0">
@@ -762,7 +754,7 @@ function renderStudio() {
         studioTab === "edit"
           ? `<textarea class="draft-area" id="draftArea" spellcheck="false" oninput="draftEdit['${attr(opp.id)}']=this.value;">${esc(text)}</textarea>`
           : `<div class="draft-preview">${md(text)}</div>`
-      ) : `<div class="empty-state" style="padding:34px 18px"><div class="big">${esc(t("no_draft_yet"))}</div><div>${esc(t("publish_hint", { repo: (state.settings && state.settings.github_repo) || "attacker-code/cazador" }))}</div></div>`}
+      ) : `<div class="empty-state" style="padding:34px 18px"><div class="big">${esc(t("no_draft_yet"))}</div><div>${esc(t("publish_hint", { repo: (state.settings && state.settings.github_repo) || "attacker-code/hound" }))}</div></div>`}
       ${opp.published && opp.published.url ? `<div class="draft-published"><span>✓ ${esc(t("published_link"))}</span> — <a href="${attr(opp.published.url)}" target="_blank" rel="noreferrer">#${esc(opp.published.number || "")} ${esc(opp.published.repo || "")} ↗</a></div>` : ""}
       <div class="editor-actions">
         ${draft ? `<button class="btn btn-sm" onclick="saveDraft('${id}')" ${busyDraft === opp.id ? "disabled" : ""}>${esc(t("save"))}</button>
@@ -771,7 +763,7 @@ function renderStudio() {
         <span class="spacer"></span>
         ${draft ? `<button class="btn btn-sm btn-dark" onclick="publishDraft('${id}')" ${busyPublish === opp.id ? "disabled" : ""}>${busyPublish === opp.id ? "…" : `⇪ ${esc(t("a_publish"))}`}</button>` : ""}
       </div>
-      ${draft ? `<div class="muted" style="font-size:10.5px">${esc(t("publish_hint", { repo: (state.settings && state.settings.github_repo) || "attacker-code/cazador" }))}</div>` : ""}
+      ${draft ? `<div class="muted" style="font-size:10.5px">${esc(t("publish_hint", { repo: (state.settings && state.settings.github_repo) || "attacker-code/hound" }))}</div>` : ""}
     </div>`;
   }
   return `<div class="rise">
@@ -811,7 +803,7 @@ function renderChat() {
     </div>
     <div class="sheet chat-shell">
       <div class="chat-head">
-        <div><div class="side-title">Cazador</div><div class="kicker" style="margin-top:4px">${esc(state.profile && state.profile.location || "")} · ${esc(state.stats.active)} open · ${esc(state.stats.eligible)} eligible</div></div>
+        <div><div class="side-title">Hound</div><div class="kicker" style="margin-top:4px">${esc(state.profile && state.profile.location || "")} · ${esc(state.stats.active)} open · ${esc(state.stats.eligible)} eligible</div></div>
         <button class="btn btn-xs btn-ghost" onclick="clearChat()">${esc(t("chat_clear"))}</button>
       </div>
       <div class="chat-messages" id="chatMessages">
@@ -939,19 +931,13 @@ function go(v) {
   window.scrollTo({ top: 0, behavior: "instant" });
 }
 
-function toggleLang() {
-  lang = lang === "es" ? "en" : "es";
-  localStorage.setItem("cazador.lang", lang);
-  render();
-}
-
 function toggleUgly() {
   ugly = !ugly;
-  localStorage.setItem("cazador.ugly", ugly ? "1" : "0");
+  localStorage.setItem("hound.ugly", ugly ? "1" : "0");
   applyUgly();
   renderChrome();
   if (ugly) snowOn(); else snowOff();
-  toast(ugly ? "🎄 ¡Modo suéter feo activado! 🎅" : (lang === "es" ? "Modo normal" : "Back to normal mode"), "ok");
+  toast(ugly ? "🎄 Ugly Sweater Mode ON! 🎅" : "Back to normal mode", "ok");
 }
 
 function applyUgly() {
@@ -989,7 +975,7 @@ async function loadState(renderIt = true) {
     if (finished && s.meta.last_hunt) {
       const l = s.meta.last_hunt;
       if (l.status === "ok") toast(lang === "es" ? `Caza lista: ${l.stats.active} abiertas, ${l.stats.eligible} elegibles, ${(l.drafts_created || []).length} borradores nuevos` : `Hunt done: ${l.stats.active} open, ${l.stats.eligible} eligible, ${(l.drafts_created || []).length} new drafts`, "ok");
-      else toast((lang === "es" ? "La caza falló: " : "Hunt failed: ") + (l.error || "error"), "err");
+      else toast("Hunt failed: " + (l.error || "error"), "err");
       render();
     }
   } catch (e) {
@@ -1005,7 +991,7 @@ async function huntNow() {
   try {
     await api("POST", "/api/hunt", { full: false });
     wasRunning = true;
-    toast(lang === "es" ? "Salí a cazar. En unos segundos actualizo el tablero." : "Hunting live. The board will update in a few seconds.", "ok");
+    toast("Hunting live. The board will update in a few seconds.", "ok");
     await loadState();
   } catch (e) { toast(e.message, "err"); }
 }

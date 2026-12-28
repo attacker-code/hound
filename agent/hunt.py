@@ -160,7 +160,7 @@ def _auto_drafts(store: Store, now: dt.datetime, progress, max_drafts: int = 2) 
     ][:max_drafts]
     created = []
     for opp in candidates:
-        lang = "es" if ("latam" in (opp.get("title") or "").lower() or "waylearn" in (opp.get("title") or "").lower()) else "en"
+        lang = "en"
         progress(f"Writing draft: {opp.get('title')}")
         draft = generate_draft(store, opp, db.get("profile", {}), lang)
 
@@ -288,7 +288,7 @@ def start_hunt_async(store: Store, **kwargs) -> bool:
             except Exception:  # noqa: BLE001
                 pass
 
-    t = threading.Thread(target=_worker, name="cazador-hunt", daemon=True)
+    t = threading.Thread(target=_worker, name="hound-hunt", daemon=True)
     t.start()
     return True
 
@@ -302,7 +302,7 @@ def export_seed(store: Store, path: str) -> dict:
         if o.get("expired"):
             continue
         item = copy.deepcopy(o)
-        for key in ("draft", "draft_history", "published", "note", "llm", "seen_in_last_hunt"):
+        for key in ("draft", "draft_history", "published", "note", "llm", "seen_in_last_hunt", "requirements"):
             item.pop(key, None)
         item["status"] = "new"
         opps.append(item)
@@ -318,7 +318,7 @@ if __name__ == "__main__":
     import argparse
 
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    parser = argparse.ArgumentParser(description="Run a Cazador hunt from the command line.")
+    parser = argparse.ArgumentParser(description="Run a Hound hunt from the command line.")
     parser.add_argument("--data-dir", default=os.path.join(root, "data"))
     parser.add_argument("--full", action="store_true", help="Refresh every cached detail page")
     parser.add_argument("--no-draft", action="store_true")
@@ -328,7 +328,7 @@ if __name__ == "__main__":
     data_dir = args.data_dir
     if args.fresh:
         import tempfile
-        tmp_dir = tempfile.mkdtemp(prefix="cazador-seed-")
+        tmp_dir = tempfile.mkdtemp(prefix="hound-seed-")
         os.makedirs(tmp_dir, exist_ok=True)
         # copy the initial profile so the profile is seeded too
         with open(os.path.join(root, "data", "profile.json"), encoding="utf-8") as fh:

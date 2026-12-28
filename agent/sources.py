@@ -1,4 +1,4 @@
-"""Live sources for Cazador: Condor Nest (LatAm), Superteam Earn (global), Solana Hackathons."""
+"""Live sources for Hound: Condor Nest (LatAm), Superteam Earn (global), Solana Hackathons."""
 from __future__ import annotations
 
 import concurrent.futures as cf
@@ -257,13 +257,13 @@ def fetch_condornest(cache_path: str | None = None, full: bool = False) -> dict:
         hint = d.get("eligibility_hint")
         if hint == "open" or (it.get("eligibility_tag") or "").lower().startswith("abierto"):
             it["eligibility"] = "open"
-            it["eligibility_note"] = "Abierto a participantes de todo el mundo"
+            it["eligibility_note"] = "Open to participants worldwide"
         elif hint == "regional":
             it["eligibility"] = "regional"
-            it["eligibility_note"] = d.get("eligibility_text", "Solo para una región")
+            it["eligibility_note"] = "Regional-only listing — check the source"
         else:
             it["eligibility"] = "unknown"
-            it["eligibility_note"] = "Revisar requisitos en la fuente"
+            it["eligibility_note"] = "Requirements: check the source"
 
     _save_cache(cache_path, cache)
     return {"items": items, "errors": errors, "meta": {"count": len(items)}}
@@ -473,10 +473,10 @@ def parse_solana_detail(html_text: str) -> dict:
         out.setdefault("description", clean(m3.group(1)))
     if re.search(r"Individuals and teams|Open worldwide|worldwide", text, re.I):
         out["eligibility"] = "open"
-        out["eligibility_note"] = "Individuos y equipos, abierto a todo el mundo"
+        out["eligibility_note"] = "Individuals and teams, open worldwide"
     else:
         out["eligibility"] = "open"
-        out["eligibility_note"] = "Convocatoria abierta de Solana Foundation"
+        out["eligibility_note"] = "Open call from the Solana Foundation"
     out["text_excerpt"] = text[:4000]
     return out
 
@@ -523,7 +523,7 @@ def fetch_solana_hackathons(cache_path: str | None = None, full: bool = False) -
         if d.get("registered") is not None:
             it["registered"] = d["registered"]
         it["eligibility"] = d.get("eligibility", "open")
-        it["eligibility_note"] = d.get("eligibility_note", "Abierto a todo el mundo")
+        it["eligibility_note"] = d.get("eligibility_note", "Open worldwide")
         it["deadline_text"] = it.get("closes_text") or ""
     _save_cache(cache_path, cache)
     return {"items": items, "errors": errors, "meta": {"count": len(items)}}

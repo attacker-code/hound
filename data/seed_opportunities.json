@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T01:40:53+00:00",
+ "fetched_at": "2026-12-28T01:58:18+00:00",
  "count": 49,
  "opportunities": [
   {
@@ -24,13 +24,12 @@
    "mode": "virtual",
    "status_raw": "SCHEDULED",
    "eligibility_tag": "",
-   "requirements": "Quantum Solana Solana is going post-quantum. One week to build post-quantum wallets, signatures and tools on Solana.",
    "registered": 221,
    "eligibility": "open",
-   "eligibility_note": "Individuos y equipos, abierto a todo el mundo",
+   "eligibility_note": "Individuals and teams, open worldwide",
    "deadline_text": "Monday 22 February, 4:00pm ET",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 84.0,
@@ -59,7 +58,7 @@
      "delta": 2
     }
    ],
-   "days_left": 56.8,
+   "days_left": 56.79,
    "expired": false
   },
   {
@@ -84,13 +83,12 @@
    "mode": "virtual",
    "status_raw": "SEEKING SPONSORS",
    "eligibility_tag": "",
-   "requirements": "Consumer Apps on Solana Mobile Build for the home screen. Mobile-first consumer apps on Solana Mobile, from payments to games.",
    "registered": 279,
    "eligibility": "open",
-   "eligibility_note": "Convocatoria abierta de Solana Foundation",
+   "eligibility_note": "Open call from the Solana Foundation",
    "deadline_text": "",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 30.0,
@@ -154,13 +152,12 @@
    "mode": "virtual",
    "status_raw": "SEEKING SPONSORS",
    "eligibility_tag": "",
-   "requirements": "Tokenized Real-World Assets Real-world assets on Solana passed $4 billion held across 350,000 addresses, spanning tokenized funds, treasuries, private credit, and commodities. Tokenized stocks got their own hackathon; this is everything else. Build issuance and compliance rails, secondary markets and collateral use for tokenized funds and credit, yield products on top of them, and consumer-friendly ways to hold and move real-world value onchain.",
    "registered": 242,
    "eligibility": "open",
-   "eligibility_note": "Convocatoria abierta de Solana Foundation",
+   "eligibility_note": "Open call from the Solana Foundation",
    "deadline_text": "",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 62.0,
@@ -219,13 +216,12 @@
    "mode": "virtual",
    "status_raw": "SEEKING SPONSORS",
    "eligibility_tag": "",
-   "requirements": "Agentic Payments AI agents are becoming some of the busiest payers on Solana, settling millions in USDC a week through protocols like x402 and paying per request with no account or human in the loop. Payment Channels now let an agent authorize a spending limit once and settle all of its usage in a single transaction. Build agents that buy data, compute, and services onchain, the wallets and spending controls that keep them safe, and the tooling merchants and APIs need to accept them.",
    "registered": 299,
    "eligibility": "open",
-   "eligibility_note": "Convocatoria abierta de Solana Foundation",
+   "eligibility_note": "Open call from the Solana Foundation",
    "deadline_text": "",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 62.0,
@@ -281,15 +277,14 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Bounty on Superteam Earn | MultiHopper is seeking freelancers and builders to work on MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
    "eligibility": "open",
    "eligibility_note": "Global listing (no regional restriction found)",
    "agent_access": "HUMAN_ONLY",
    "also_on": [
     "Condor Nest"
    ],
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 56.0,
@@ -323,7 +318,7 @@
      "param": "15"
     }
    ],
-   "days_left": 14.85,
+   "days_left": 14.83,
    "expired": false
   },
   {
@@ -341,19 +336,18 @@
    "prize_token": "USDC",
    "deadline": "2026-12-28T15:59:59+00:00",
    "closes_text": "",
-   "submissions": 1583,
+   "submissions": 1584,
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Bounty on Superteam Earn | Transit Finance is seeking freelancers and builders to work on Create & Earn with Transit: Share Your Trading Experience",
    "eligibility": "open",
    "eligibility_note": "Global listing (no regional restriction found)",
    "agent_access": "HUMAN_ONLY",
    "also_on": [
     "Condor Nest"
    ],
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 74.0,
@@ -371,7 +365,7 @@
     {
      "code": "crowded",
      "delta": -16,
-     "param": "1583"
+     "param": "1584"
     },
     {
      "code": "closes_very_soon",
@@ -388,7 +382,7 @@
      "param": "$1,000"
     }
    ],
-   "days_left": 0.6,
+   "days_left": 0.58,
    "expired": false
   },
   {
@@ -410,14 +404,13 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "",
-   "requirements": "Bounty on Superteam Earn | Superteam Ukraine is seeking freelancers and builders to work on AI in Action: Share Your Workflows, Strategies & Setups",
    "agent_access": "HUMAN_ONLY",
    "featured": false,
    "eligibility": "regional",
    "eligibility_note": "Only open for people in Ukraine",
    "regional_country": "Ukraine",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 0.0,
@@ -453,7 +446,7 @@
      "param": "Only open for people in Ukraine"
     }
    ],
-   "days_left": 3.85,
+   "days_left": 3.83,
    "expired": false
   },
   {
@@ -471,19 +464,18 @@
    "prize_token": "USDC",
    "deadline": "2027-01-04T15:59:59+00:00",
    "closes_text": "",
-   "submissions": 778,
+   "submissions": 780,
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Bounty on Superteam Earn | TokenPocket_TP is seeking freelancers and builders to work on TokenPocket Holiday Creator Challenge 🎁",
    "eligibility": "open",
    "eligibility_note": "Global listing (no regional restriction found)",
    "agent_access": "HUMAN_ONLY",
    "also_on": [
     "Condor Nest"
    ],
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 74.0,
@@ -501,7 +493,7 @@
     {
      "code": "crowded",
      "delta": -9,
-     "param": "778"
+     "param": "780"
     },
     {
      "code": "eligible",
@@ -518,7 +510,7 @@
      "param": "8"
     }
    ],
-   "days_left": 7.6,
+   "days_left": 7.58,
    "expired": false
   },
   {
@@ -540,15 +532,14 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Bounty on Superteam Earn | Superteam Vietnam is seeking freelancers and builders to work on Build Station: Winter Challenge | Race Updates",
    "eligibility": "open",
    "eligibility_note": "Global listing (no regional restriction found)",
    "agent_access": "HUMAN_ONLY",
    "also_on": [
     "Condor Nest"
    ],
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 80.0,
@@ -578,7 +569,7 @@
      "param": "23"
     }
    ],
-   "days_left": 22.64,
+   "days_left": 22.63,
    "expired": false
   },
   {
@@ -600,14 +591,13 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "",
-   "requirements": "Bounty on Superteam Earn | Superteam UK is seeking freelancers and builders to work on Superteam UK Internships with Startups",
    "agent_access": "HUMAN_ONLY",
    "featured": false,
    "eligibility": "regional",
    "eligibility_note": "Only open for people in United Kingdom",
    "regional_country": "United Kingdom",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 0.0,
@@ -632,7 +622,7 @@
      "param": "Only open for people in United Kingdom"
     }
    ],
-   "days_left": 47.93,
+   "days_left": 47.92,
    "expired": false
   },
   {
@@ -654,11 +644,10 @@
    "tags": [],
    "mode": "in-person",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Team1 Avalanche Hackathon Chile: de la prueba de concepto al prototipo funcional es un hackathon presencial en Santiago , organizado por Team1 LatAm . Está abierto a participantes de todo el mundo, Argentina incluida. Sin fecha publicada. Link oficial: luma.com ↗",
    "eligibility": "open",
-   "eligibility_note": "Presencial en Argentina",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "In-person in Argentina",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 53.0,
@@ -706,12 +695,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Hackatón online global de Parano1d, con 5 tracks: Finanzas y pagos, Apps y social, Gaming y NFTs, Herramientas dev y datos, Minería e infraestructura. Inscripción abierta hasta el 31/12/2026; construcción del 1 al 14/01/2027. USD 100.000 en premios (USD 13.000 / 5.000 / 2.000 por track), pagados en NOID. Votación comunitaria 15–21/01 y resultados el 29/01/2027. Abierto a todo el mundo, solo o en equipo; hay que usar Parano1d. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
    "official_url": "https://hackathon.parano1d.org/",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 57.0,
@@ -746,7 +734,7 @@
      "delta": 8
     }
    ],
-   "days_left": 3.93,
+   "days_left": 3.92,
    "expired": false
   },
   {
@@ -768,11 +756,10 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Con requisitos",
-   "requirements": "",
    "eligibility": "unknown",
-   "eligibility_note": "Revisar requisitos en la fuente",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Requirements: check the source",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 42.0,
@@ -821,12 +808,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Hackathon online de Google en Kaggle: construir un agent harness open source y combinarlo con uno de 11 modelos de Google para resolver 85 tareas de ingeniería física (estructural, civil, eléctrica y mecánica). Empezó el 9/11/2026; entrega final el 5/1/2027 23:59 UTC (20:59 en Argentina). USD 400.000 en premios: 1° USD 250.000 · 2° USD 100.000 · 3° USD 50.000. Abierto a todo el mundo salvo jurisdicciones sancionadas; equipos de hasta 5. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
    "official_url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 75.0,
@@ -860,7 +846,7 @@
      "param": "9"
     }
    ],
-   "days_left": 9.43,
+   "days_left": 9.42,
    "expired": false
   },
   {
@@ -882,12 +868,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Hackatón online de 48 horas de December Labs para atacar, defender y asegurar agentes de IA. Cuatro tracks: Break (ofensivo), Defend, Agents for security y Agent supply chain (skills, servidores MCP y definiciones de herramientas). Del vie 15/01/2027 18:00 CET (14:00 ART) al dom 17/01/2027; entregas hasta las 12:00 CET (08:00 ART). USD 3.000+ en premios: gran premio USD 1.000, USD 400 por track y USD 400 Best Break. Abierto a todo el mundo (salvo países donde no se puedan pagar premios), 18+, equipos de 1 a 4. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
    "official_url": "https://luma.com/jdrcdows",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 84.0,
@@ -918,7 +903,7 @@
      "param": "20"
     }
    ],
-   "days_left": 20.39,
+   "days_left": 20.38,
    "expired": false
   },
   {
@@ -940,12 +925,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Con requisitos",
-   "requirements": "Hackathon online de GoodBuild sobre Celo: lanzar una dApp que mueva GoodDollar (G$). Del 18 de noviembre al 31 de diciembre de 2026; ganadores a principios de enero (propuesto). 1.000.000 G$ en total: 700.000 G$ para el top 20 y 300.000 G$ repartidos por aprobaciones de la comunidad. Abierto a todos, 18+; no abierto a personas de EE. UU. Equipos de hasta 4. Tiene requisitos para participar (Abierto · online global).",
    "official_url": "https://goodbuildit.xyz/hackathon",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 43.0,
@@ -969,7 +953,7 @@
      "delta": 8
     }
    ],
-   "days_left": 4.05,
+   "days_left": 4.04,
    "expired": false
   },
   {
@@ -991,12 +975,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Requisitos a confirmar",
-   "requirements": "Hackatón online de BNB Chain para construir pagos, DeFi, wallets y agentes con privacidad (intents confidenciales, FHE, pagos shielded, lanzamientos privados). Del 15/12/2026 al 15/01/2027 (23:59 UTC); anuncio de ganadores el 22/01/2027. Más de USD 65.000 en premios por tracks: NEAR, Zama, Shielded Labs, Anoma, Nym, Flap, Four.meme, Privacy Pools y Hinkal. Online en HackQuest; cada track tiene sus propios requisitos de entrega. La página oficial no publica reglas de país: elegibilidad sin confirmar.",
    "official_url": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
    "eligibility": "unknown",
-   "eligibility_note": "Revisar requisitos en la fuente",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Requirements: check the source",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 71.0,
@@ -1028,7 +1011,7 @@
      "param": "19"
     }
    ],
-   "days_left": 18.93,
+   "days_left": 18.92,
    "expired": false
   },
   {
@@ -1050,12 +1033,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Hackatón online de CoinStats: construir apps, agentes o bots cripto sobre la CoinStats API (datos de mercado, wallets en más de 120 blockchains, DeFi) y su servidor MCP. Inscripción del 14/12/2026 al 19/01/2027; construcción del 19/01 al 15/02/2027 (entregas hasta el 15/02 23:59 UTC = 20:59 ART); ganadores el 02/03/2027. Pool total de USD 50.000 en 4 tracks: cada ganador de track recibe USD 500 en USDC más 1 año del plan Business de la API (valorado en USD 11.988). Cualquier persona de 18 años o más, donde el hackatón esté legalmente permitido; gratis; solo o en equipos de hasta 4. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
    "official_url": "https://coinstats.app/api/hackathon/",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 88.0,
@@ -1082,7 +1064,7 @@
      "delta": 8
     }
    ],
-   "days_left": 49.93,
+   "days_left": 49.92,
    "expired": false
   },
   {
@@ -1104,12 +1086,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Requisitos a confirmar",
-   "requirements": "Hackatón virtual en DoraHacks organizada por Tether: una semana para construir agentes y apps que ven con QVAC VisionPsy2. Tres tracks: apps cotidianas, uso de computadora (agentes que leen la pantalla) y fine-tuning para juegos. Entregas del 11/01/2027 12:00 UTC al 17/01/2027 16:00 UTC (13:00 ART); juzgamiento previsto 18–19/01. USD 2.750 en premios para builders, pagados en USDT: 1° 1.250 · 2° 750 · 3° 500 · Community Reach 250. Se puede participar y ganar 100% online; la página no publica reglas de país: elegibilidad sin confirmar.",
    "official_url": "https://dorahacks.io/hackathon/2527/detail",
    "eligibility": "unknown",
-   "eligibility_note": "Revisar requisitos en la fuente",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Requirements: check the source",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 31.0,
@@ -1144,7 +1125,7 @@
      "param": "21"
     }
    ],
-   "days_left": 20.6,
+   "days_left": 20.58,
    "expired": false
   },
   {
@@ -1166,12 +1147,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Hackatón online de optimización de Hackathon Raptors: hacés más rápidos a Lua, Perl, Tcl y otros 23 lenguajes, sin JIT ni compilador nativo, en cuatro tracks (ingest, index, join y traverse). Del viernes 29 de enero al lunes 1 de febrero de 2027. Kickoff el 29/01 a las 15:00 UTC (12:00 hora de Argentina): 24 horas de práctica y clasificación, y después una carrera de 48 horas por San Francisco desde el 30/01 15:00 UTC hasta la bandera a cuadros del 1/02 15:00 UTC (12:00 hora de Argentina). Cada push a tu repositorio fija la velocidad de tu auto, que corre en una carrera 3D en tiempo real en la web-app y en stream. USD 2.000 en premios en efectivo, más créditos y planes de partners. Equipos…",
    "official_url": "https://speeddemon.dev/2027/",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 58.0,
@@ -1190,7 +1170,7 @@
      "param": "$2,000"
     }
    ],
-   "days_left": 32.55,
+   "days_left": 32.54,
    "expired": false
   },
   {
@@ -1212,11 +1192,10 @@
    "tags": [],
    "mode": "in-person",
    "eligibility_tag": "Con requisitos",
-   "requirements": "Hackathon de 24 horas de la comunidad hispana de Hyperliquid: productos financieros sobre Hyperliquid. Viernes 12 de febrero (18:00) al sábado 13 de febrero de 2027 (18:00), en Buenos Aires. Gratis, con selección de 80 a 90 builders; solo o en equipos de hasta 4. Inscripción hasta el 29 de enero. Cada sponsor define su track, su premio y su jurado; los premios se anunciarán más adelante. Tiene requisitos para participar (Solo presencial · Buenos Aires).",
    "eligibility": "open",
-   "eligibility_note": "Presencial en Argentina",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "In-person in Argentina",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 68.0,
@@ -1245,7 +1224,7 @@
      "delta": 0
     }
    ],
-   "days_left": 33.05,
+   "days_left": 33.04,
    "expired": false
   },
   {
@@ -1267,12 +1246,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Hackathon online de WayLearn para builders de Latinoamérica: 4 días para pasar de una idea a un prototipo con integración real en Solana. Del viernes 22 al lunes 25 de enero de 2027; sesión de arranque el 22/01 a las 15:00 (hora de CDMX). Entrega hasta el lunes 25/01 a las 23:59. Cuatro retos: Open Innovation, Payments & Commerce, Apps for Users & Communities y AI on Solana. USDC 5.000 en premios: 1° USDC 2.500 · 2° USDC 1.500 · 3° USDC 1.000. Inscripciones abiertas hasta el 21/01/2027; inscripción individual en Luma. Solo o en equipos de máximo 3. Abierto a participantes de Latinoamérica, sin requisitos de edad ni de estudios publicados por la organización.",
    "official_url": "https://luma.com/0297qcl0",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 90.0,
@@ -1303,7 +1281,7 @@
      "param": "25"
     }
    ],
-   "days_left": 25.05,
+   "days_left": 25.04,
    "expired": false
   },
   {
@@ -1325,12 +1303,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Con requisitos",
-   "requirements": "Hackathon virtual de Stellar (Stellar Development Foundation) en DoraHacks: el último Stellar Hacks del año, sin tema obligatorio. Entregas del 14/12/2026 16:00 UTC al 29/12/2026 20:00 UTC (17:00 en Argentina); pre-registro abierto desde el 10/12. USD 10.000 en total, pagados en XLM, para los 10 mejores proyectos (1° USD 3.000). Solo o en equipo, 18+; solo excluye jurisdicciones sancionadas. Tiene requisitos para participar (Abierto · online global).",
    "official_url": "https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 74.0,
@@ -1354,7 +1331,7 @@
      "delta": 8
     }
    ],
-   "days_left": 1.76,
+   "days_left": 1.75,
    "expired": false
   },
   {
@@ -1376,11 +1353,10 @@
    "tags": [],
    "mode": "in-person",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Hackatón presencial de Harvard Health Systems Innovation Lab para diseñar soluciones que fortalezcan sistemas de salud con IA. Postulaciones de diciembre 2026 al 30 de enero de 2027. El evento es el 16 y 17 de abril de 2027, en el hub local. Hay hubs en Buenos Aires, Brasil, Arequipa, Lima y El Salvador, además de otros países. Gratis. No publica un premio general; algunos hubs pueden ofrecer premios locales. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
    "eligibility": "open",
-   "eligibility_note": "Presencial en Argentina",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "In-person in Argentina",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 68.0,
@@ -1407,7 +1383,7 @@
      "delta": 0
     }
    ],
-   "days_left": 34.05,
+   "days_left": 34.04,
    "expired": false
   },
   {
@@ -1429,11 +1405,10 @@
    "tags": [],
    "mode": "in-person",
    "eligibility_tag": "Con requisitos",
-   "requirements": "Game jam presencial de 48 horas: sede de Córdoba de la Global Game Jam, organizada por VICO. Del 29 al 31 de enero de 2027, en la Universidad Católica de Córdoba. Gratis, para mayores de edad y sin necesidad de experiencia previa. No es una competencia con premios: hay sorteos de merchandising. Tiene requisitos para participar (Solo presencial · Córdoba).",
    "eligibility": "open",
-   "eligibility_note": "Presencial en Córdoba (estás ahí)",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "In-person in Córdoba (you are there)",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 28.0,
@@ -1460,7 +1435,7 @@
      "delta": 0
     }
    ],
-   "days_left": 33.93,
+   "days_left": 33.92,
    "expired": false
   },
   {
@@ -1482,11 +1457,10 @@
    "tags": [],
    "mode": "in-person",
    "eligibility_tag": "Con requisitos",
-   "requirements": "Game jam presencial de 48 horas: sede de Rosario de la Global Game Jam, organizada por Rosario Game Devs y el Polo Tecnológico Rosario. Del viernes 29/01/2027 17:00 al domingo 31/01/2027 18:00 (hora de Argentina), en el Polo Tecnológico, Lamadrid 470, Rosario. Entrada por Eventbrite, con venta disponible hasta el 28/01/2027; para mayores de 18 años. Abierta a artistas, músicos, guionistas, diseñadores y programadores, sin experiencia previa. Tiene requisitos para participar (Solo presencial · Rosario · 18+).",
    "eligibility": "open",
-   "eligibility_note": "Presencial en Argentina",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "In-person in Argentina",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 28.0,
@@ -1513,7 +1487,7 @@
      "delta": 0
     }
    ],
-   "days_left": 31.55,
+   "days_left": 31.54,
    "expired": false
   },
   {
@@ -1535,12 +1509,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Requisitos a confirmar",
-   "requirements": "Hackatón online navideña de Context.dev: lanzar un producto digital nuevo y venderlo a clientes reales; gana la mayor ganancia verificada. Del 20/12/2026 al 20/01/2027, 10:00 hora del Pacífico (18:00 UTC = 15:00 ART); se puede sumar tarde. USD 70.000 repartidos entre hasta 15 proyectos (1° USD 22.000, 2° USD 12.000, 3° USD 8.000). Gratis, solo o en equipos de hasta 3; hay que usar Context.dev en el proyecto.",
    "official_url": "https://hackmas.dev/",
    "eligibility": "unknown",
-   "eligibility_note": "Revisar requisitos en la fuente",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Requirements: check the source",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 57.0,
@@ -1569,7 +1542,7 @@
      "param": "24"
     }
    ],
-   "days_left": 23.68,
+   "days_left": 23.67,
    "expired": false
   },
   {
@@ -1591,12 +1564,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Hackatón online de 5 días de Sarvam AI: construir algo con los productos de Sarvam (voz, traducción, LLM). Del 25/12/2026 al 30/12/2026; entregas hasta el 30/12/2026 23:59 IST (15:29 ART). Premios sorpresa: un ganador y un premio sorpresa por cada uno de los 8 tracks. Abierta a cualquiera; solo o en equipos de hasta 4. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
    "official_url": "https://sarvam.ai/year-end-hackathon",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 76.0,
@@ -1624,7 +1596,7 @@
      "delta": 0
     }
    ],
-   "days_left": 2.7,
+   "days_left": 2.69,
    "expired": false
   },
   {
@@ -1646,12 +1618,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Hackatón presencial y online de DeveloperWeek (DevNetwork), organizada por challenges de sponsors. Online del 25/01/2027 al 11/02/2027; entregas el 11/02/2027 10:00 AM PT (15:00 ART). La parte presencial es en Santa Clara. USD 13.000 en efectivo en challenges de sponsors de USD 1.000; el ganador general recibe premios valuados en USD 12.500. Participantes de cualquier país, mayores de 18; equipos de 1 a 5; registro previo en Devpost. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
    "official_url": "https://developerweek-2027-hackathon.devpost.com/",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 82.0,
@@ -1676,7 +1647,7 @@
      "delta": 8
     }
    ],
-   "days_left": 45.68,
+   "days_left": 45.67,
    "expired": false
   },
   {
@@ -1698,12 +1669,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Requisitos a confirmar",
-   "requirements": "Hackatón online mensual de Evergreen International: resolver desafíos prácticos de proyectos de la empresa. Próxima fecha: domingo 3 de enero de 2027, de 8:00 a 17:00 EST (10:00 a 19:00 ART). USD 15.000: USD 1.000 cada uno para los puestos 1 a 10 y USD 500 cada uno para los puestos 11 a 20. La página no publica reglas de país. Los premios se cobran en persona.",
    "official_url": "https://evgint.com/hackathon",
    "eligibility": "unknown",
-   "eligibility_note": "Revisar requisitos en la fuente",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Requirements: check the source",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 58.0,
@@ -1725,7 +1695,7 @@
      "delta": -5
     }
    ],
-   "days_left": 6.47,
+   "days_left": 6.46,
    "expired": false
   },
   {
@@ -1747,12 +1717,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Con requisitos",
-   "requirements": "Hackatón online de 48 horas de Callin.io para construir agentes telefónicos de IA que funcionen en llamadas reales. Del viernes 8 al domingo 10 de enero de 2027. Arranca a las 18:00 hora de Roma (14:00 ART). Inscripciones hasta el 7/01/2027 23:59 hora de Roma (19:59 ART). 1° USD 1.000 en efectivo más créditos; 2° USD 1.000 en créditos; 3° USD 500 en créditos. Gratis, abierta a cualquier persona de 18 años o más, sola o en equipos de hasta 4. Tiene requisitos para participar (Abierto · online global · 18+).",
    "official_url": "https://callin.io/hackathon",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 75.0,
@@ -1781,7 +1750,7 @@
      "param": "11"
     }
    ],
-   "days_left": 10.89,
+   "days_left": 10.88,
    "expired": false
   },
   {
@@ -1803,12 +1772,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Requisitos a confirmar",
-   "requirements": "Game jam online de RUN con el tema Snow Surprise: construir un juego nuevo o sumar un modo temático. Del 17/12/2026 al 11/01/2027. Las entregas cierran el 11 de enero de 2027 a las 12:00 PT (17:00 ART). Bolsa de USD 20.000: 10 premios de Editor's Choice, de USD 10.000 hasta USD 400, más USD 500 del voto de la comunidad. Gratis, solo o en equipo. La página no publica reglas de país.",
    "official_url": "https://events.run.world/events/winterjam/",
    "eligibility": "unknown",
-   "eligibility_note": "Revisar requisitos en la fuente",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Requirements: check the source",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 23.0,
@@ -1837,7 +1805,7 @@
      "param": "15"
     }
    ],
-   "days_left": 14.76,
+   "days_left": 14.75,
    "expired": false
   },
   {
@@ -1859,11 +1827,10 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Con requisitos",
-   "requirements": "Prezenti · Anchor Pool, Season 3 es un grant virtual , organizado por Prezenti . Requisitos para participar, según la convocatoria: Para proyectos con uso y tracción verificables en Celo.",
    "eligibility": "unknown",
-   "eligibility_note": "Revisar requisitos en la fuente",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Requirements: check the source",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 65.0,
@@ -1881,7 +1848,7 @@
     {
      "code": "closes_very_soon",
      "delta": 12,
-     "param": "2.1"
+     "param": "2.0"
     },
     {
      "code": "eligibility_unknown",
@@ -1892,7 +1859,7 @@
      "delta": 0
     }
    ],
-   "days_left": 2.05,
+   "days_left": 2.04,
    "expired": false
   },
   {
@@ -1914,11 +1881,10 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Con requisitos",
-   "requirements": "Prezenti · Frontier Pool, Season 3 es un grant virtual , organizado por Prezenti . Requisitos para participar, según la convocatoria: Para infraestructura de IA y economía de agentes utilizada por otros builders o agentes, con despliegue real en Celo mainnet y actividad verificable.",
    "eligibility": "unknown",
-   "eligibility_note": "Revisar requisitos en la fuente",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Requirements: check the source",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 63.0,
@@ -1936,7 +1902,7 @@
     {
      "code": "closes_very_soon",
      "delta": 12,
-     "param": "2.1"
+     "param": "2.0"
     },
     {
      "code": "eligibility_unknown",
@@ -1947,7 +1913,7 @@
      "delta": 0
     }
    ],
-   "days_left": 2.05,
+   "days_left": 2.04,
    "expired": false
   },
   {
@@ -1969,12 +1935,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Con requisitos",
-   "requirements": "Online y global: del 17/11/2026 al 12/1/2027 (entrega hasta el 12/1 a las 16:00, hora de Argentina). USD 25.000 en efectivo: USD 6.000 al 1° y USD 2.000 al 2° de cada una de 3 categorías, más USD 1.000 de premio extra. Los primeros de cada categoría también ganan viaje a la GDC con entrada. No pueden participar residentes de Brasil (entre otros países excluidos). Ganadores alrededor del 8/2/2027. Tiene requisitos para participar (Abierto · global (no Brasil)).",
    "official_url": "https://cloud9.devpost.com/",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 76.0,
@@ -2003,7 +1968,7 @@
      "param": "16"
     }
    ],
-   "days_left": 15.72,
+   "days_left": 15.71,
    "expired": false
   },
   {
@@ -2025,12 +1990,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Hackatón online global sobre Bittensor, organizado por Federation (Opentensor) en HackQuest. Va del 27 de noviembre de 2026 al 12 de enero de 2027; la entrega final cierra el 12/01/2027 a las 23:59 (UTC+8), es decir, a las 12:59 de Argentina. Los ganadores se anuncian el 19/01/2027. USD 17.000 en premios (USDC) en 3 tracks: construir un subnet, herramientas e infraestructura, y aplicaciones con subnets existentes. Abierto a mayores de 18 de todo el mundo, solo o en equipo de hasta 5. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
    "official_url": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 72.0,
@@ -2060,7 +2024,7 @@
      "param": "16"
     }
    ],
-   "days_left": 15.6,
+   "days_left": 15.58,
    "expired": false
   },
   {
@@ -2082,11 +2046,10 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Pi Next Hackathon (Pi Network) es un hackathon virtual , organizado por Pi Network . Está abierto a participantes de todo el mundo, Argentina incluida. 200.000 USDT en premios .",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 67.0,
@@ -2110,7 +2073,7 @@
      "param": "9"
     }
    ],
-   "days_left": 9.26,
+   "days_left": 9.25,
    "expired": false
   },
   {
@@ -2132,12 +2095,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Requisitos a confirmar",
-   "requirements": "Game jam online de Focaccai en itch.io: crear juegos de navegador hechos mayormente con IA. Entregas del 19/12/2026 04:00 UTC al 04/01/2027 04:00 UTC (01:00 ART); votación hasta el 12/01/2027. USD 500 en premios: USD 100 elección de la comunidad, 3 × USD 100 elección de Xiolabs y USD 100 mejor multijugador online. Solo o en equipo; la página no publica reglas de país: elegibilidad sin confirmar.",
    "official_url": "https://itch.io/jam/ai-jam-6",
    "eligibility": "unknown",
-   "eligibility_note": "Revisar requisitos en la fuente",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Requirements: check the source",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 31.0,
@@ -2172,7 +2134,7 @@
      "param": "$500"
     }
    ],
-   "days_left": 7.1,
+   "days_left": 7.08,
    "expired": false
   },
   {
@@ -2194,12 +2156,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Hackatón online global de Geek Room y Graftcode: construir agentes de IA, apps políglotas y sistemas modulares usando Graftcode, sin código de integración. Inscripción hasta el 15/01/2027 23:59 IST; construcción del 15/01 al 31/01/2027 (entrega 31/01 23:59 IST = 15:29 ART); final el 27/02/2027. Pool de USD 1.000 para los equipos ganadores y certificado para cada equipo que entregue un proyecto funcionando. Abierto a cualquier persona, de cualquier país; gratis; solo o en equipos de 1 a 4. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
    "official_url": "https://spaces.geekroom.co.in/hackathons/graft-hacks",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 70.0,
@@ -2223,7 +2184,7 @@
      "param": "$1,000"
     }
    ],
-   "days_left": 34.7,
+   "days_left": 34.69,
    "expired": false
   },
   {
@@ -2245,12 +2206,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Hackatón online de WeMakeDevs y Chainguard: construir un Check que corra en cada pull request. Del 28 al 31 de enero de 2027. Las entregas cierran a medianoche IST del 31/01 (15:30 ART). USD 10.000 en efectivo: 1° USD 5.000 · 2° USD 3.000 · 3° USD 2.000, más swag para los 5 mejores equipos. Abierto a cualquiera, desde cualquier lugar, solo o en equipos de hasta 4. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
    "official_url": "https://www.wemakedevs.org/hackathons/checkmate",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 74.0,
@@ -2274,7 +2234,7 @@
      "delta": 8
     }
    ],
-   "days_left": 34.7,
+   "days_left": 34.69,
    "expired": false
   },
   {
@@ -2296,12 +2256,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Con requisitos",
-   "requirements": "Hackatón online de virtax (boxd): construir algo que corra sobre virtax. Del 21 de diciembre de 2026 al 2 de enero de 2027, 23:59 CET (19:59 ART). USD 15.000 en efectivo: 1° USD 10.000 · 2° USD 3.000 · 3° USD 2.000. Mayores de 18, solos o en equipos de hasta 4. Tiene requisitos para participar (Abierto · online global).",
    "official_url": "https://virtax.dev/hackathon/",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 71.0,
@@ -2323,7 +2282,7 @@
      "delta": 8
     }
    ],
-   "days_left": 5.89,
+   "days_left": 5.88,
    "expired": false
   },
   {
@@ -2345,12 +2304,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Buildathon online de Arbitrum Foundation y HackQuest, parte de Open House São Paulo. Del 8 al 28 de febrero de 2027; entrega hasta el 28/02 a las 23:59 (hora de Brasil/Argentina). Ganadores el 8/03/2027. USDG 100.000 en premios y grants por hitos; el top 3 va al Founder House presencial en São Paulo. Pensado para devs de Sudamérica, abierto a todos; inscripción abierta ahora. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
    "official_url": "https://www.hackquest.io/hackathons/Arbitrum-Open-House-Sao-Paulo-Online-Buildathon",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 62.0,
@@ -2369,7 +2327,7 @@
      "delta": 8
     }
    ],
-   "days_left": 63.05,
+   "days_left": 63.04,
    "expired": false
   },
   {
@@ -2391,12 +2349,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Abierto a todos",
-   "requirements": "Hackatón online de Fly.io: construir un agente personal en un Sprite que use al menos un conector. Del 26 de diciembre de 2026 al 1 de enero de 2027. Entregas antes de medianoche PST del 1/01 (2/01 05:00 ART). USD 5.000 en efectivo: USD 2.500, USD 1.500 y USD 1.000, más premios de partners. Abierto a desarrolladores de cualquier lugar; una entrega por persona. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
    "official_url": "https://fly.io/hackmas/",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 83.0,
@@ -2425,7 +2382,7 @@
      "delta": 8
     }
    ],
-   "days_left": 5.26,
+   "days_left": 5.25,
    "expired": false
   },
   {
@@ -2447,12 +2404,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Con requisitos",
-   "requirements": "Hackatón online de Twilio en Devpost para crear agentes de IA de voz. Del 1/12/2026 al 25/01/2027 (17:00 PST = 22:00 de Argentina); ganadores el 19/02/2027. USD 30.000 en efectivo en 2 tracks. Mayores de edad, solo o en equipo; excluye Brasil y países sancionados. Tiene requisitos para participar (Abierto · online · excl. Brasil).",
    "official_url": "https://twilio.devpost.com/",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 76.0,
@@ -2481,7 +2437,7 @@
      "param": "29"
     }
    ],
-   "days_left": 28.97,
+   "days_left": 28.96,
    "expired": false
   },
   {
@@ -2503,12 +2459,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Requisitos a confirmar",
-   "requirements": "Fest online de OpenGame (con Tripo y fal.ai): crear un juego de navegador con el tema que se revela al abrir. Entregas del 4/01/2027 al 18/01/2027, 9:00 hora del Pacífico (14:00 ART); ganadores antes del 1/02/2027. USD 11.500 en efectivo: cinco puestos (1° USD 3.000) y tres premios especiales de USD 500. Solo creadores individuales de 18+, hasta dos juegos por persona; las reglas completas salen al abrir, elegibilidad sin confirmar.",
    "official_url": "https://opengame.io/fest/1",
    "eligibility": "unknown",
-   "eligibility_note": "Revisar requisitos en la fuente",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Requirements: check the source",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 35.0,
@@ -2543,7 +2498,7 @@
      "param": "22"
     }
    ],
-   "days_left": 21.64,
+   "days_left": 21.63,
    "expired": false
   },
   {
@@ -2565,12 +2520,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Con requisitos",
-   "requirements": "Hackatón online de Elysium (Kinetiq) en TAIKAI para construir apps que interactúan directo con Hyperliquid usando los precompiles de Elysium. Construcción del 21/01/2027 00:00 ET al 04/02/2027 23:59 ET (del 21/01 02:00 ART al 05/02 01:59 ART); inscripción abierta desde el 15/12/2026. USD 100.000 en el track principal: 1° USD 50.000 · 2° USD 30.000 · 3° USD 20.000, mitad en efectivo y mitad en KNTQ; además bounties de sponsors. Gratis; mayores de edad; solo excluye jurisdicciones sancionadas. Equipos de hasta 5. Tiene requisitos para participar (Abierto · online global).",
    "official_url": "https://taikai.network/en/kinetiq/hackathons/ElysiumPrecompilesHackathon/overview",
    "eligibility": "unknown",
-   "eligibility_note": "Revisar requisitos en la fuente",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Requirements: check the source",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 61.0,
@@ -2595,7 +2549,7 @@
      "delta": -5
     }
    ],
-   "days_left": 39.14,
+   "days_left": 39.13,
    "expired": false
   },
   {
@@ -2617,12 +2571,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Requisitos a confirmar",
-   "requirements": "Hackatón virtual en DoraHacks para contribuir al motor de trading open source Bytex (.NET): reportes de ejecución, estrategias, indicadores y sandboxes de exchanges. Entregas del 16/12/2026 00:00 UTC al 06/01/2027 23:59 UTC (06/01 20:59 ART). USD 1.500 en total, pagados en USDT: recompensas por contribución aceptada más bonus por volumen para el top 5. Cualquiera con cuenta de GitHub; la página no publica reglas de país: elegibilidad sin confirmar.",
    "official_url": "https://dorahacks.io/hackathon/bytex-trading-engine",
    "eligibility": "unknown",
-   "eligibility_note": "Revisar requisitos en la fuente",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Requirements: check the source",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 56.0,
@@ -2652,7 +2605,7 @@
      "delta": -5
     }
    ],
-   "days_left": 9.93,
+   "days_left": 9.92,
    "expired": false
   },
   {
@@ -2674,12 +2627,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Con requisitos",
-   "requirements": "Game jam online de Tripo AI: crear el comienzo jugable de un juego (3 a 5 minutos) con herramientas de 3D con IA. Entregas del 01/01/2027 al 31/01/2027 23:59 UTC+8 (31/01 12:59 ART); premios anunciados el 15/03. Campeón global USD 10.000, top 3 global USD 10.000 / 8.000 / 5.000, premios por track y premios especiales. Para creadores de todo el mundo; solo o en equipos de 2 a 5. Tiene requisitos para participar (Abierto · online global).",
    "official_url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
    "eligibility": "open",
-   "eligibility_note": "Abierto a participantes de todo el mundo",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Open to participants worldwide",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 46.0,
@@ -2709,7 +2661,7 @@
      "delta": 8
     }
    ],
-   "days_left": 34.6,
+   "days_left": 34.58,
    "expired": false
   },
   {
@@ -2731,12 +2683,11 @@
    "tags": [],
    "mode": "virtual",
    "eligibility_tag": "Requisitos a confirmar",
-   "requirements": "Game jam online de The Sandbox en itch.io: crear juegos de robar y escapar con The Sandbox Studio. Entregas del 01/12/2026 al 04/01/2027 15:00 UTC (04/01 12:00 ART). Pool de USD 20.000: USD 10.000 en efectivo (1° USD 3.000) más USD 10.000 en recompensas de partners y promoción. La página no publica reglas de país: elegibilidad sin confirmar.",
    "official_url": "https://itch.io/jam/thesandbox-steal-a-game-jam",
    "eligibility": "unknown",
-   "eligibility_note": "Revisar requisitos en la fuente",
-   "first_seen": "2026-12-28T01:40:48+00:00",
-   "last_seen": "2026-12-28T01:40:48+00:00",
+   "eligibility_note": "Requirements: check the source",
+   "first_seen": "2026-12-28T01:58:13+00:00",
+   "last_seen": "2026-12-28T01:58:13+00:00",
    "still_listed": true,
    "status": "new",
    "score": 26.0,
@@ -2765,7 +2716,7 @@
      "delta": -5
     }
    ],
-   "days_left": 7.55,
+   "days_left": 7.54,
    "expired": false
   }
  ]

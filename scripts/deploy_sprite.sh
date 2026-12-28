@@ -1,16 +1,16 @@
 #!/usr/bin/env bash
-# Deploy Cazador to a Fly.io Sprite using the Sprites 2 HTTP API.
+# Deploy Hound to a Fly.io Sprite using the Sprites 2 HTTP API.
 #
 # Usage:
 #   SPRITES_TOKEN=fm2_... ./scripts/deploy_sprite.sh
-#   SPRITES_TOKEN=fm2_... SPRITE_NAME=cazador ./scripts/deploy_sprite.sh --github-oauth
+#   SPRITES_TOKEN=fm2_... SPRITE_NAME=hound ./scripts/deploy_sprite.sh --github-oauth
 #
 # Get a token at https://fly.io/dashboard/<org>/sprites/tokens (or create one with `fly sprites ...`).
 set -euo pipefail
 
 : "${SPRITES_TOKEN:?Set SPRITES_TOKEN (organisation token from the Fly dashboard -> Sprites -> Tokens)}"
-NAME="${SPRITE_NAME:-cazador}"
-PORT="${CAZADOR_PORT:-8080}"
+NAME="${SPRITE_NAME:-hound}"
+PORT="${HOUND_PORT:-8080}"
 API="${SPRITES_API:-https://api.sprites.dev/v1}"
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 TMP="$(mktemp -d)"
@@ -20,9 +20,9 @@ auth=(-H "Authorization: Bearer ${SPRITES_TOKEN}" -H "Sprites-Api-Version: 2026-
 json=(-H "Content-Type: application/json")
 say() { printf '\n\033[1;33m▸ %s\033[0m\n' "$*"; }
 
-say "1/7 Create (or reuse) Sprite '${NAME}' with label cazador and a public URL"
+say "1/7 Create (or reuse) Sprite '${NAME}' with label hound and a public URL"
 code=$(curl -sS -o "$TMP/create.json" -w '%{http_code}' -X POST "$API/sprites" "${auth[@]}" "${json[@]}" \
-  -d "{\"name\":\"${NAME}\",\"labels\":[\"cazador\"],\"url_settings\":{\"auth\":\"public\"}}")
+  -d "{\"name\":\"${NAME}\",\"labels\":[\"hound\"],\"url_settings\":{\"auth\":\"public\"}}")
 if [ "$code" != "200" ] && [ "$code" != "201" ]; then
   echo "POST /sprites returned HTTP ${code}: $(head -c 400 "$TMP/create.json")"
   if [ "$code" = "409" ] || grep -qi "exists" "$TMP/create.json"; then
@@ -34,26 +34,26 @@ if [ "$code" != "200" ] && [ "$code" != "201" ]; then
 fi
 
 say "2/7 Package the app (excluding git, local DB, caches and docs)"
-tar -czf "$TMP/cazador.tar.gz" -C "$ROOT" \
+tar -czf "$TMP/hound.tar.gz" -C "$ROOT" \
   --exclude='.git' --exclude='__pycache__' --exclude='*.pyc' \
   --exclude='data/db.json' --exclude='data/db.json.*' --exclude='data/cache_sources.json' \
   --exclude='docs' --exclude='.env' --exclude='.sprite_url'
-ls -lh "$TMP/cazador.tar.gz"
+ls -lh "$TMP/hound.tar.gz"
 
-say "3/7 Upload tarball to /tmp/cazador.tar.gz"
-curl -sS -X PUT "$API/sprites/${NAME}/fs/write?path=/tmp/cazador.tar.gz" "${auth[@]}" \
-  -H "Content-Type: application/octet-stream" --data-binary "@$TMP/cazador.tar.gz" | head -c 300; echo
+say "3/7 Upload tarball to /tmp/hound.tar.gz"
+curl -sS -X PUT "$API/sprites/${NAME}/fs/write?path=/tmp/hound.tar.gz" "${auth[@]}" \
+  -H "Content-Type: application/octet-stream" --data-binary "@$TMP/hound.tar.gz" | head -c 300; echo
 
 say "4/7 Unpack, ensure Python 3 exists and run a quick self-test"
 # exec is a streaming (NDJSON) endpoint; we only need it to finish.
 curl -sS -N -X POST "$API/sprites/${NAME}/exec" "${auth[@]}" "${json[@]}" -d "$(cat <<JSON
-{"argv":["/bin/sh","-lc","set -e; rm -rf /home/sprite/cazador && mkdir -p /home/sprite/cazador && tar -xzf /tmp/cazador.tar.gz -C /home/sprite/cazador && rm -f /home/sprite/cazador/data/db.json /home/sprite/cazador/data/cache_sources.json && if ! command -v python3 >/dev/null 2>&1; then sudo apt-get update -y >/dev/null && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y python3 >/dev/null; fi && python3 --version && python3 -c \"import sys; sys.path.insert(0, '/home/sprite/cazador'); from agent.scoring import score_opportunity; print('cazador import ok')\""],"timeout_ms":180000}
+{"argv":["/bin/sh","-lc","set -e; rm -rf /home/sprite/hound && mkdir -p /home/sprite/hound && tar -xzf /tmp/hound.tar.gz -C /home/sprite/hound && rm -f /home/sprite/hound/data/db.json /home/sprite/hound/data/cache_sources.json && if ! command -v python3 >/dev/null 2>&1; then sudo apt-get update -y >/dev/null && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y python3 >/dev/null; fi && python3 --version && python3 -c \"import sys; sys.path.insert(0, '/home/sprite/hound'); from agent.scoring import score_opportunity; print('hound import ok')\""],"timeout_ms":180000}
 JSON
 )" | tail -12
 
 say "5/7 Register the 'http' service on port ${PORT} and make it restart always"
 curl -sS -N -X PUT "$API/sprites/${NAME}/services/http" "${auth[@]}" "${json[@]}" -d "$(cat <<JSON
-{"endpoint":{"port":${PORT},"protocol":"http"},"restart":"always","process":{"argv":["python3","/home/sprite/cazador/server.py","--port","${PORT}"],"cwd":"/home/sprite/cazador","env":{"CAZADOR_AUTO_HUNT":"1"}}}
+{"endpoint":{"port":${PORT},"protocol":"http"},"restart":"always","process":{"argv":["python3","/home/sprite/hound/server.py","--port","${PORT}"],"cwd":"/home/sprite/hound","env":{"HOUND_AUTO_HUNT":"1"}}}
 JSON
 )" | tail -5
 

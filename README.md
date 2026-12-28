@@ -1,16 +1,16 @@
-# Cazador
+# Hound
 
 **Your personal opportunity agent, living on a Fly.io Sprite.**
 
-Cazador is a personal agent for a solo builder in Córdoba, Argentina. It lives on a [Fly.io Sprite](https://fly.io/sprites), hunts hackathons, grants and bounties while you sleep, scores each listing against your profile and the eligibility rules that actually apply to you, remembers what you have seen, writes first drafts of applications, and publishes them to GitHub — **without a single provider credential ever entering the Sprite**.
+Hound is a personal agent for a solo builder in Córdoba, Argentina. It lives on a [Fly.io Sprite](https://fly.io/sprites), hunts hackathons, grants and bounties while you sleep, scores each listing against your profile and the eligibility rules that actually apply to you, remembers what you have seen, writes first drafts of applications, and publishes them to GitHub — **without a single provider credential ever entering the Sprite**.
 
 Built for **Fly.io Hack-mas 2026** (December 26 – January 1).
 
-- **Code:** https://github.com/attacker-code/cazador
+- **Code:** https://github.com/attacker-code/hound
 - **Live demo:** see the deployed Sprite URL in the submission notes (or run locally with one command below).
 - **Demo video:** see `docs/` / submission post.
 
-![Cazador — briefing](docs/01-briefing.png)
+![Hound — briefing](docs/01-briefing.png)
 
 | Radar | Studio |
 |---|---|
@@ -28,21 +28,21 @@ A solo builder in LatAm has no shortage of opportunities — and no shortage of 
 
 The second problem is trust: a personal agent that reads your GitHub and calls an LLM needs credentials. Pasting long-lived API keys into the agent’s computer is exactly what you should not do with code an LLM can generate or a prompt injection can steer.
 
-## What Cazador does
+## What Hound does
 
 1. **Hunts live.** Every run fetches **Condor Nest** (LatAm-curated hackathons, bounties and grants), **Superteam Earn** (global listings API) and **Solana Hackathons** (official Solana Foundation hackathons), with detail pages where needed. Cross-posted Superteam listings are merged instead of duplicated.
 2. **Guards eligibility.** It reads the listing, the detail page and the regional rules, and blocks what is not open to Argentina — e.g. *AI in Action* (“only open for people in Ukraine”) and *Superteam UK Internships* (“United Kingdom”) — while keeping global and LatAm calls eligible. It also flags traction-gated listings (“needs $100k production volume”), illiquid token prizes (NOID, G$) and research benchmarks.
 3. **Scores for you.** A transparent rule-based fit score (topics in your focus, prize size, deadline urgency, competition count, eligibility, red flags) plus a light preference learner: shortlisting, applying or skipping an opportunity nudges the topic weights. Every score shows its reasons — no black box.
-4. **Drafts applications.** For high-fit eligible picks Cazador proactively writes application drafts after each hunt: a 2-sentence pitch, why it fits, what you would ship, proof of work, links and a social post. With the **OpenRouter connector** the draft is written by an LLM from your profile and projects; without it, a deterministic template keeps the agent useful offline.
+4. **Drafts applications.** For high-fit eligible picks Hound proactively writes application drafts after each hunt: a 2-sentence pitch, why it fits, what you would ship, proof of work, links and a social post. With the **OpenRouter connector** the draft is written by an LLM from your profile and projects; without it, a deterministic template keeps the agent useful offline.
 5. **Publishes through a connector.** One click opens a GitHub issue with the draft (or the whole hunt report) in your repo using the **GitHub connector**. The Sprite never holds the GitHub token — the Sprites gateway attaches it on the way out.
-6. **Remembers and talks.** Your profile, decisions, notes, drafts, chat history, run history and call log live on the Sprite’s durable disk. Ask Cazador what closes this week, what is best today, what it ruled out and why, or which drafts are waiting. With OpenRouter connected, chat answers are LLM-generated over the saved board; otherwise, deterministic rules answer.
+6. **Remembers and talks.** Your profile, decisions, notes, drafts, chat history, run history and call log live on the Sprite’s durable disk. Ask Hound what closes this week, what is best today, what it ruled out and why, or which drafts are waiting. With OpenRouter connected, chat answers are LLM-generated over the saved board; otherwise, deterministic rules answer.
 7. **Wakes up by itself.** A Sprites 2 cron **automation** wakes the Sprite at **08:00 ART** every day. The app sees that today’s hunt has not run, fetches sources, scores, drafts two applications, updates the dashboard, and the Sprite can go back to sleep. A server-side scheduler is a second safety net if the Sprite stays awake.
-8. **Speaks Spanish and English.** The UI auto-detects your browser language and has a manual toggle (`?lang=en` / `?lang=es`), with Spanish-first drafts for LatAm calls.
+8. **English-only interface.** One language for judges and users: English, with deadlines rendered in clear dates and Argentina time (ART). Source pages in other languages are parsed internally for dates and prizes; raw source excerpts are never shown in the UI.
 9. **Has an Ugly Sweater Mode 🎄.** A toggle turns the editorial “hunting journal” interface into a gloriously tacky Christmas sweater: striped background, blinking lights, Comic Sans headings, tinsel, twenty kinds of snow and a blinking ribbon. Because Hack-mas.
 
 ### A note on what “agent” means here
 
-Cazador is not a chat wrapper around a search box. The unit of work is a **hunt**: fetch → dedupe → guard → score → draft → persist → report. It runs without being asked, remembers across runs, changes its ranking based on your decisions, generates artifacts (drafts) on its own, and takes an external action (publishing an issue) through a credential it cannot read. Chat is the interface on top, not the product.
+Hound is not a chat wrapper around a search box. The unit of work is a **hunt**: fetch → dedupe → guard → score → draft → persist → report. It runs without being asked, remembers across runs, changes its ranking based on your decisions, generates artifacts (drafts) on its own, and takes an external action (publishing an issue) through a credential it cannot read. Chat is the interface on top, not the product.
 
 ---
 
@@ -114,11 +114,11 @@ No `Authorization` header is sent by the app. The gateway authenticates the Spri
 - a **key-free proof**: environment-variable name check + filesystem scan for common key formats (values are never printed), and whether the process is running on a Sprite,
 - a live **gateway call log**: every external connector call with timestamp, provider, method, path, HTTP status and latency (no tokens, no bodies).
 
-Connector policy should be scoped to the Sprite name prefix `cazador` (the deploy script labels the Sprite `cazador` and names it `cazador`). Optional endpoint allowlists can narrow GitHub to `/user`, `/users/*`, `/repos/attacker-code/*`, `/user/repos`.
+Connector policy should be scoped to the Sprite name prefix `hound` (the deploy script labels the Sprite `hound` and names it `hound`). Optional endpoint allowlists can narrow GitHub to `/user`, `/users/*`, `/repos/attacker-code/*`, `/user/repos`.
 
 ### Sprites-specific design
 
-| Sprite capability | How Cazador uses it |
+| Sprite capability | How Hound uses it |
 |---|---|
 | Persistent durable disk | `data/db.json` — profile, opportunities, decisions, drafts, runs, call log, chat — survives sleep/restart. `data/seed_opportunities.json` is a committed snapshot for first boot/offline fallback. |
 | Own public URL + services | The `http` service runs `python3 server.py --port 8080`; the app is a single public page with API routes. |
@@ -131,18 +131,18 @@ Connector policy should be scoped to the Sprite name prefix `cazador` (the deplo
 ## Repository layout
 
 ```text
-cazador/
+hound/
 ├── server.py                 # zero-dependency stdlib HTTP server + JSON API + static UI
 ├── agent/
 │   ├── store.py              # crash-safe JSON store (atomic replace, lock)
 │   ├── sources.py            # Condor Nest / Superteam Earn / Solana Hackathons fetchers + parsers
 │   ├── scoring.py            # eligibility guard, transparent fit score, topic feedback
 │   ├── drafting.py           # LLM drafts via OpenRouter connector + template fallback
-│   ├── briefing.py           # stats, localised reasons, bilingual hunt report markdown
+│   ├── briefing.py           # stats, reasons, English hunt report markdown
 │   ├── chat.py               # grounded chat: OpenAI-compatible connector or deterministic rules
 │   ├── connectors.py         # Sprites gateway discovery/calls, call log, key-free self-check
 │   ├── hunt.py               # fetch → merge → score → draft → persist pipeline + CLI
-│   └── util.py               # HTTP, HTML/JSON-LD, forgiving ES/EN date parsing
+│   └── util.py               # HTTP, HTML/JSON-LD, deadline parsing
 ├── public/                   # index.html + app.js + styles.css + favicon (vanilla, no build step)
 ├── data/
 │   ├── profile.json          # starter profile (Córdoba, focus topics, projects)
@@ -165,9 +165,9 @@ The app is **Python 3 standard library only** and the frontend is **vanilla JS/C
 Requires Python 3.10+ (tested on 3.14; no third-party packages).
 
 ```bash
-cd cazador
+cd hound
 python3 server.py --port 8080
-# open http://localhost:8080/?lang=en  (or ?lang=es)
+# open http://localhost:8080/
 ```
 
 The first boot loads the committed `data/seed_opportunities.json` snapshot so the dashboard is immediately useful. Press **Hunt now** (or run `python3 -m agent.hunt --full`) to fetch live sources, re-score and write fresh drafts. Without a Sprites gateway, connectors show as not connected and LLM/templates fall back to rules; GitHub publishing is disabled with a clear error.
@@ -178,7 +178,7 @@ The first boot loads the committed `data/seed_opportunities.json` snapshot so th
 python3 -m unittest discover -s tests -v
 ```
 
-21 tests cover date and prize parsing (Spanish/English), HTML parsers, cross-source dedupe, regional eligibility blocking, scoring and feedback, store persistence, template and LLM drafts, chat fallback, publishing to a mock gateway, connector discovery, call logging and the key-free self-check.
+21 tests cover date and prize parsing, HTML parsers, cross-source dedupe, regional eligibility blocking, scoring and feedback, store persistence, template and LLM drafts, chat fallback, publishing to a mock gateway, connector discovery, call logging and the key-free self-check.
 
 ### Local connector demo (optional)
 
@@ -189,8 +189,8 @@ To exercise the real GitHub publish / LLM paths without a Sprite, run the mock g
 python3 -c "import sys,time; sys.path.insert(0,'.'); from tests.mock_gateway import MockGateway; g=MockGateway().start(); print(g.port); time.sleep(3600)"
 
 # terminal 2  (use the port printed above)
-CAZADOR_GATEWAY_LIST_URL=http://127.0.0.1:<port>/v1/gateway/list \
-  CAZADOR_DATA_DIR=/tmp/cazador-local python3 server.py --port 8080
+HOUND_GATEWAY_LIST_URL=http://127.0.0.1:<port>/v1/gateway/list \
+  HOUND_DATA_DIR=/tmp/hound-local python3 server.py --port 8080
 ```
 
 In that mode the Settings panel will honestly show `running on: local dev / non-Sprite`; on a real Sprite it shows `Fly.io Sprite`.
@@ -200,12 +200,12 @@ In that mode the Settings panel will honestly show `running on: local dev / non-
 | Variable | Purpose |
 |---|---|
 | `PORT` | HTTP port (default `8080`; Sprites `http` service uses 8080) |
-| `CAZADOR_DATA_DIR` | Where `db.json` lives (default `./data`) |
-| `CAZADOR_AUTO_HUNT` | `1` (default) runs today’s hunt on boot/after a scheduled wake; `0` disables |
-| `CAZADOR_GATEWAY_LIST_URL` | Gateway list endpoint (default `http://sprite.internal/v1/gateway/list`) |
-| `CAZADOR_GITHUB_GATEWAY` / `CAZADOR_OPENROUTER_GATEWAY` | Direct gateway base URLs for local mocks (never real credentials) |
+| `HOUND_DATA_DIR` | Where `db.json` lives (default `./data`) |
+| `HOUND_AUTO_HUNT` | `1` (default) runs today’s hunt on boot/after a scheduled wake; `0` disables |
+| `HOUND_GATEWAY_LIST_URL` | Gateway list endpoint (default `http://sprite.internal/v1/gateway/list`) |
+| `HOUND_GITHUB_GATEWAY` / `HOUND_OPENROUTER_GATEWAY` | Direct gateway base URLs for local mocks (never real credentials) |
 | `OPENROUTER_MODEL` | Default LLM model for drafts/chat (also editable in Settings) |
-| `CAZADOR_GITHUB_REPO` | Default repo for published drafts (default `attacker-code/cazador`) |
+| `HOUND_GITHUB_REPO` | Default repo for published drafts (default `attacker-code/hound`) |
 
 No environment variable holds a provider API key, by design.
 
@@ -218,8 +218,8 @@ One-time setup:
 1. **Fly.io account on the Free plan.** Hack-mas compute runs on Free. A new account gets `$1` of credit for 7 days with no card; adding a card unlocks `$5/month` of usage (and Sprites credit on new Free organisations). Create the account at <https://fly.io/app/sign-up?s=hackmas>.
 2. **Install the current `flyctl`** (≥ v0.5.34 for Sprites 2) or use the HTTP API directly. Create an **organisation Sprites token** in Fly dashboard → Sprites → Tokens (format `fm2_…`). The deploy script only needs this token.
 3. **Connectors** (Fly dashboard → Sprites → Connectors):
-   - **GitHub:** *Add connector → GitHub*, authorize the account that owns your repo, scopes `repo, read:org`. Open the connector’s access policy, set **Name Prefix** to `cazador` (or label `cazador`) and save. (Nothing can use it until a policy grants access.)
-   - **OpenRouter:** *Add connector → OpenRouter*, enable managed access (and prepaid credits) or bring your own OpenRouter key. Same `cazador` access policy.
+   - **GitHub:** *Add connector → GitHub*, authorize the account that owns your repo, scopes `repo, read:org`. Open the connector’s access policy, set **Name Prefix** to `hound` (or label `hound`) and save. (Nothing can use it until a policy grants access.)
+   - **OpenRouter:** *Add connector → OpenRouter*, enable managed access (and prepaid credits) or bring your own OpenRouter key. Same `hound` access policy.
 
 Then from the repo root:
 
@@ -229,10 +229,10 @@ SPRITES_TOKEN=fm2_... ./scripts/deploy_sprite.sh
 
 The script uses the Sprites 2 HTTP API (`Sprites-Api-Version: 2026-12-01`) to:
 
-1. create a Sprite named `cazador` with label `cazador` and a public URL,
-2. tar and upload the app to `/tmp/cazador.tar.gz` (≤16 MiB API write limit),
-3. unpack it in `/home/sprite/cazador`, ensuring Python 3 exists, and run an import self-test,
-4. register the supervised `http` service on port 8080 running `python3 /home/sprite/cazador/server.py --port 8080`,
+1. create a Sprite named `hound` with label `hound` and a public URL,
+2. tar and upload the app to `/tmp/hound.tar.gz` (≤16 MiB API write limit),
+3. unpack it in `/home/sprite/hound`, ensuring Python 3 exists, and run an import self-test,
+4. register the supervised `http` service on port 8080 running `python3 /home/sprite/hound/server.py --port 8080`,
 5. create the `morning-hunt` automation (`0 8 * * *`, `America/Argentina/Buenos_Aires`, action `wake`),
 6. read the Sprite’s public URL, print it, wait for `/api/health` and the first hunt, and save the URL to `.sprite_url`.
 
@@ -241,7 +241,7 @@ Pass `--github-oauth` to print a GitHub authorize URL for the connector. Useful 
 ```bash
 # check service + logs
 curl -sS -H "Authorization: Bearer $SPRITES_TOKEN" -H "Sprites-Api-Version: 2026-12-01" \
-  https://api.sprites.dev/v1/sprites/cazador/services/http
+  https://api.sprites.dev/v1/sprites/hound/services/http
 
 # run the hunt manually through the public app
 curl -sS -X POST https://<your-sprite>.sprites.app/api/hunt -H 'content-type: application/json' -d '{"full":true}'
@@ -255,12 +255,12 @@ Inside the Sprite you can verify connector discovery with `sprite-env connectors
 
 - **No provider keys in the Sprite.** Credentials live in Fly’s connector store; the Sprite calls the gateway. The self-check scans the process environment (names only) and the app tree for key patterns and reports counts; it never prints values.
 - **No secrets in logs.** The call log stores provider, method, path, status and latency — no headers, no request bodies that could contain tokens.
-- **Publishing is explicit.** Cazador drafts automatically but never submits applications, never posts on social media and never opens GitHub issues without a click. The operator stays in the loop.
+- **Publishing is explicit.** Hound drafts automatically but never submits applications, never posts on social media and never opens GitHub issues without a click. The operator stays in the loop.
 - **LLM is optional.** All scraping, eligibility logic, scoring, briefing, templates and chat fallback work without any LLM. If OpenRouter fails (no credit, 4xx), the agent keeps working and reports mode `rules`.
 - **Scoring is heuristic, not magic.** Reasons are shown; the user can override any status. Feedback weights are simple nudges, not a learned model.
 - **Scraping is best-effort.** Source markup can change; the committed seed snapshot keeps the board usable and the hunt reports per-source errors instead of wiping data.
 - **Privacy.** Your profile, decisions and drafts are stored on your Sprite’s disk (`data/db.json`, gitignored). The public demo shows the operator’s own profile; do not put secrets in profile notes.
-- **No real money involved.** Prizes and listings belong to their organisers; Cazador only links to them.
+- **No real money involved.** Prizes and listings belong to their organisers; Hound only links to them.
 
 ---
 

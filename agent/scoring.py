@@ -101,11 +101,11 @@ def eligibility_guard(opp: dict, profile: dict, now: dt.datetime | None = None) 
     if opp.get("mode") == "in-person":
         loc = norm(opp.get("sponsor", "") + " " + str(opp.get("requirements", "")))
         if "córdoba" in loc or "cordoba" in loc:
-            return "open", "Presencial en Córdoba (estás ahí)"
+            return "open", "In-person in Córdoba (you are there)"
         if "argentina" in loc or "buenos aires" in loc:
-            return "open", "Presencial en Argentina"
+            return "open", "In-person in Argentina"
         if "chile" in loc or "santiago" in loc or "méxico" in loc or "mexico" in loc or "são paulo" in loc:
-            return "unknown", "Presencial fuera de Argentina (requiere viaje)"
+            return "unknown", "In-person abroad (travel required)"
     if opp.get("eligibility") in ("open", "unknown") and opp.get("eligibility_note"):
         note = opp["eligibility_note"]
         if any(k in note.lower() for k in ("todo el mundo", "worldwide", "global", "argentina", "abierto")):
@@ -114,7 +114,7 @@ def eligibility_guard(opp: dict, profile: dict, now: dt.datetime | None = None) 
         return "open", opp.get("eligibility_note") or "Convocatoria abierta"
     if opp.get("source") == "superteam" and (opp.get("eligibility") == "open"):
         return "open", opp.get("eligibility_note") or "Global listing"
-    return "unknown", opp.get("eligibility_note") or "Revisar requisitos"
+    return "unknown", opp.get("eligibility_note") or "Check requirements"
 
 
 def _fmt_money(v: float) -> str:
@@ -246,7 +246,7 @@ def score_opportunity(opp: dict, profile: dict, now: dt.datetime | None = None) 
         if elig == "open" and any(k in elig_note.lower() for k in ("córdoba", "cordoba", "argentina")):
             score += 4
             reasons.append({"code": "local_event", "delta": 4})
-        elif "fuera de argentina" in elig_note.lower():
+        elif "abroad" in elig_note.lower():
             score -= 12
             reasons.append({"code": "travel_required", "delta": -12})
 

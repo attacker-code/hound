@@ -1,4 +1,4 @@
-"""Unit + integration tests for Cazador (stdlib unittest, no third-party deps)."""
+"""Unit + integration tests for Hound (stdlib unittest, no third-party deps)."""
 from __future__ import annotations
 
 import json
@@ -157,7 +157,7 @@ class ScoringTests(unittest.TestCase):
 
 class StoreAndDraftTests(unittest.TestCase):
     def setUp(self):
-        self.tmp = tempfile.mkdtemp(prefix="cazador-test-")
+        self.tmp = tempfile.mkdtemp(prefix="hound-test-")
         with open(os.path.join(self.tmp, "profile.json"), "w", encoding="utf-8") as fh:
             json.dump(PROFILE, fh)
         # minimal seed
@@ -209,20 +209,20 @@ class GatewayIntegrationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.gw = MockGateway().start()
-        os.environ["CAZADOR_GATEWAY_LIST_URL"] = cls.gw.base + "/v1/gateway/list"
-        os.environ["CAZADOR_AUTO_HUNT"] = "0"
+        os.environ["HOUND_GATEWAY_LIST_URL"] = cls.gw.base + "/v1/gateway/list"
+        os.environ["HOUND_AUTO_HUNT"] = "0"
         connectors.discover(force=True)
         connectors.reset_llm_cooldown()
 
     @classmethod
     def tearDownClass(cls):
         cls.gw.stop()
-        for k in ("CAZADOR_GATEWAY_LIST_URL",):
+        for k in ("HOUND_GATEWAY_LIST_URL",):
             os.environ.pop(k, None)
         connectors.discover(force=True)
 
     def setUp(self):
-        self.tmp = tempfile.mkdtemp(prefix="cazador-gw-")
+        self.tmp = tempfile.mkdtemp(prefix="hound-gw-")
         with open(os.path.join(self.tmp, "profile.json"), "w", encoding="utf-8") as fh:
             json.dump(PROFILE, fh)
         seed = {"fetched_at": "2026-12-27T00:00:00+00:00", "opportunities": [
@@ -253,10 +253,10 @@ class GatewayIntegrationTests(unittest.TestCase):
 
     def test_publish_issue_through_connector(self):
         self.gw.issues.clear()
-        res = connectors.github_publish_issue(self.store, "[Cazador] Draft — Frontier", "hello world")
-        self.assertEqual(res["repo"], "attacker-code/cazador")
+        res = connectors.github_publish_issue(self.store, "[Hound] Draft — Frontier", "hello world")
+        self.assertEqual(res["repo"], "attacker-code/hound")
         self.assertTrue(res["url"].endswith("/issues/1"))
-        self.assertEqual(self.gw.issues[-1]["title"], "[Cazador] Draft — Frontier")
+        self.assertEqual(self.gw.issues[-1]["title"], "[Hound] Draft — Frontier")
         self.assertEqual(self.store.snapshot()["calls"][-1]["status"], 201)
 
     def test_chat_uses_openrouter_when_connected(self):

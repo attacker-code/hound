@@ -10,7 +10,7 @@ class MockGateway:
     def __init__(self):
         self.calls: list[dict] = []
         self.issues: list[dict] = []
-        self.repos: set[str] = {"attacker-code/cazador"}
+        self.repos: set[str] = {"attacker-code/hound"}
         self.created_repos: list[str] = []
         self.or_responses: list[str] = []
         self.lock = threading.Lock()
@@ -53,11 +53,11 @@ class MockGateway:
                         "restricted": [],
                     })
                 if path == "/gh/user":
-                    return self._send(200, {"login": "attacker-code", "name": "Cazador Test", "html_url": "https://github.com/attacker-code"})
+                    return self._send(200, {"login": "attacker-code", "name": "Hound Test", "html_url": "https://github.com/attacker-code"})
                 if path == "/gh/users/attacker-code/repos":
                     return self._send(200, [
                         {"name": "fiado", "html_url": "https://github.com/attacker-code/fiado", "description": "On-chain store credit on Solana", "language": "Rust", "stargazers_count": 1, "pushed_at": "2026-12-22T00:00:00Z"},
-                        {"name": "cazador", "html_url": "https://github.com/attacker-code/cazador", "description": "Personal opportunity agent on a Sprite", "language": "Python", "stargazers_count": 0, "pushed_at": "2026-12-27T00:00:00Z"},
+                        {"name": "hound", "html_url": "https://github.com/attacker-code/hound", "description": "Personal opportunity agent on a Sprite", "language": "Python", "stargazers_count": 0, "pushed_at": "2026-12-27T00:00:00Z"},
                     ])
                 if path.startswith("/gh/repos/"):
                     repo = path[len("/gh/repos/"):]
@@ -95,7 +95,7 @@ class MockGateway:
                             "pitch": "I'm attacker-code, a solo builder from Córdoba. I ship tested on-chain programs, web apps and demos in days.",
                             "why_fit": ["The brief matches Solana + AI-agent work I already ship.", "I can deliver a working end-to-end demo, not a deck."],
                             "plan": ["Ship a working devnet prototype with tests", "Publish a one-command repo and README", "Record a short text-overlay demo"],
-                            "x_post": "Built my entry with Cazador: working demo, public repo and a short video. #buildinpublic",
+                            "x_post": "Built my entry with Hound: working demo, public repo and a short video. #buildinpublic",
                         })
                     else:
                         content = "Mock LLM reply grounded in the board: **Solana Latam Hackathon 2027** closes first. Open Radar to draft."

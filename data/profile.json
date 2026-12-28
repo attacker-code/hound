@@ -7,7 +7,7 @@
   "skills": ["Solana", "Anchor", "Rust", "TypeScript", "React", "Python", "AI agents", "security", "prompt injection", "post-quantum"],
   "focus": ["solana", "post-quantum", "ai", "security", "payments", "devtools"],
   "avoid": ["gaming"],
-  "languages": ["es", "en"],
+  "languages": ["en"],
   "hours_per_week": 40,
   "min_prize_usd": 200,
   "remote_only": true,
@@ -26,8 +26,8 @@
       "tags": ["solana", "ai", "security", "anchor"]
     },
     {
-      "name": "Cazador",
-      "url": "https://github.com/attacker-code/cazador",
+      "name": "Hound",
+      "url": "https://github.com/attacker-code/hound",
       "one_liner": "Personal opportunity agent living on a Fly.io Sprite: hunts hackathons, grants and bounties, scores them for fit, drafts applications and keeps memory while the credentials stay outside the Sprite.",
       "tags": ["ai", "agents", "devtools"]
     }

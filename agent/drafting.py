@@ -120,8 +120,6 @@ def template_draft(opp: dict, profile: dict, lang: str = "en") -> str:
             f"**{title}** ({sponsor}, {kind}, prize: {prize}, closes: {deadline}) lines up with my focus on "
             f"{', '.join(topics) if topics else 'shipping useful products'}."
         )
-        if req:
-            why += f" The brief asks for: {req[:220].rstrip()}…"
         why += " I can ship the whole slice — build, tests, demo — and keep the repo clean enough for anyone to run."
         sections = [
             f"# Application draft — {title}",
@@ -157,8 +155,6 @@ def template_draft(opp: dict, profile: dict, lang: str = "en") -> str:
         f"**{title}** ({sponsor}, {kind}, premio: {prize}, cierre: {deadline}) encaja con mi foco en "
         f"{', '.join(topics) if topics else 'productos útiles'}."
     )
-    if req:
-        why += f" La convocatoria pide: {req[:220].rstrip()}…"
     why += " Puedo entregar todo el tramo — build, tests, demo — y dejar el repo lo bastante limpio para que cualquiera lo corra."
     sections = [
         f"# Borrador de postulación — {title}",
@@ -236,7 +232,7 @@ def llm_draft(store, opp: dict, profile: dict, lang: str = "en") -> dict | None:
         "github": f"https://github.com/{profile.get('github', profile.get('name', 'attacker-code'))}",
     }
     system = (
-        "You are Cazador, a sharp writing assistant for a solo builder applying to hackathons, grants and bounties. "
+        "You are Hound, a sharp writing assistant for a solo builder applying to hackathons, grants and bounties. "
         "Write concrete, specific, first-person copy with zero fluff. Never invent metrics, users, funding, clients or facts "
         "that are not in the profile. Keep it short enough to paste into an application form. "
         f"Write every value in {LANG_NAMES.get(lang, 'English')}. "
@@ -293,7 +289,7 @@ def llm_draft(store, opp: dict, profile: dict, lang: str = "en") -> dict | None:
 
 
 def generate_draft(store, opp: dict, profile: dict, lang: str = "en") -> dict:
-    lang = "es" if lang == "es" else "en"
+    lang = "en"
     llm = None
     try:
         llm = llm_draft(store, opp, profile, lang)
