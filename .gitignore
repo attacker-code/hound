@@ -10,3 +10,4 @@ data/cache_sources.json.tmp
 data/seed_opportunities.json.tmp
 .sprite_url
 docs/*.tmp
+.sprites_token
