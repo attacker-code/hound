@@ -1,0 +1,37 @@
+{
+  "name": "attacker-code",
+  "display_name": "Solo builder in Córdoba",
+  "location": "Córdoba, Argentina",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "headline": "Solo builder shipping Solana + AI-agent products end to end",
+  "skills": ["Solana", "Anchor", "Rust", "TypeScript", "React", "Python", "AI agents", "security", "prompt injection", "post-quantum"],
+  "focus": ["solana", "post-quantum", "ai", "security", "payments", "devtools"],
+  "avoid": ["gaming"],
+  "languages": ["es", "en"],
+  "hours_per_week": 40,
+  "min_prize_usd": 200,
+  "remote_only": true,
+  "github": "attacker-code",
+  "projects": [
+    {
+      "name": "Fiado",
+      "url": "https://github.com/attacker-code/fiado",
+      "one_liner": "On-chain neighborhood-store credit on Solana: merchant sets limit + due date, customer draws and repays stablecoins, portable reputation. Anchor + LiteSVM + React, live on devnet, 2:00 demo video.",
+      "tags": ["solana", "payments", "anchor"]
+    },
+    {
+      "name": "bounded",
+      "url": "https://github.com/attacker-code/bounded",
+      "one_liner": "Revocable on-chain spending mandates for AI agents on Solana: per-action and per-period caps, expiry, owner withdrawal, LiteSVM tests.",
+      "tags": ["solana", "ai", "security", "anchor"]
+    },
+    {
+      "name": "Cazador",
+      "url": "https://github.com/attacker-code/cazador",
+      "one_liner": "Personal opportunity agent living on a Fly.io Sprite: hunts hackathons, grants and bounties, scores them for fit, drafts applications and keeps memory while the credentials stay outside the Sprite.",
+      "tags": ["ai", "agents", "devtools"]
+    }
+  ],
+  "notes": "Based in Córdoba, Argentina (UTC-3). Eligible for global and LatAm opportunities. Turns down regional-only listings and token-denominated prizes with no liquidity. Prefers remote/online, high-signal, short-scope work with a real payoff.",
+  "topic_weights": {}
+}

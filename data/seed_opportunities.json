@@ -1,0 +1,2772 @@
+{
+ "fetched_at": "2026-12-28T01:40:53+00:00",
+ "count": 49,
+ "opportunities": [
+  {
+   "id": "solana:quantum-solana",
+   "source": "solana",
+   "source_label": "Solana Hackathons",
+   "slug": "quantum-solana",
+   "title": "Quantum Solana",
+   "url": "https://hackathons.solana.com/hackathons/quantum-solana",
+   "detail_url": "https://hackathons.solana.com/hackathons/quantum-solana",
+   "sponsor": "Solana Foundation",
+   "kind": "hackathon",
+   "prize_text": "$0 (prizes TBA)",
+   "prize_usd": 0.0,
+   "prize_token": "USD",
+   "deadline": "2027-02-22T16:00:00-05:00",
+   "closes_text": "Monday 22 February, 4:00pm ET",
+   "submissions": 0,
+   "tags": [
+    "Scheduled"
+   ],
+   "mode": "virtual",
+   "status_raw": "SCHEDULED",
+   "eligibility_tag": "",
+   "requirements": "Quantum Solana Solana is going post-quantum. One week to build post-quantum wallets, signatures and tools on Solana.",
+   "registered": 221,
+   "eligibility": "open",
+   "eligibility_note": "Individuos y equipos, abierto a todo el mundo",
+   "deadline_text": "Monday 22 February, 4:00pm ET",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 84.0,
+   "score_label": "priority",
+   "topics": [
+    "solana",
+    "post-quantum",
+    "payments"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 26,
+     "param": "solana, post-quantum, payments"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "strategic_pq",
+     "delta": 4
+    },
+    {
+     "code": "prize_tba",
+     "delta": 2
+    }
+   ],
+   "days_left": 56.8,
+   "expired": false
+  },
+  {
+   "id": "solana:consumer-apps-on-solana-mobile-mu4q32sn",
+   "source": "solana",
+   "source_label": "Solana Hackathons",
+   "slug": "consumer-apps-on-solana-mobile-mu4q32sn",
+   "title": "Consumer Apps on Solana Mobile",
+   "url": "https://hackathons.solana.com/hackathons/consumer-apps-on-solana-mobile-mu4q32sn",
+   "detail_url": "https://hackathons.solana.com/hackathons/consumer-apps-on-solana-mobile-mu4q32sn",
+   "sponsor": "Solana Foundation",
+   "kind": "hackathon",
+   "prize_text": "$0 (prizes TBA)",
+   "prize_usd": 0.0,
+   "prize_token": "",
+   "deadline": null,
+   "closes_text": "",
+   "submissions": 0,
+   "tags": [
+    "Seeking Sponsors"
+   ],
+   "mode": "virtual",
+   "status_raw": "SEEKING SPONSORS",
+   "eligibility_tag": "",
+   "requirements": "Consumer Apps on Solana Mobile Build for the home screen. Mobile-first consumer apps on Solana Mobile, from payments to games.",
+   "registered": 279,
+   "eligibility": "open",
+   "eligibility_note": "Convocatoria abierta de Solana Foundation",
+   "deadline_text": "",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 30.0,
+   "score_label": "low",
+   "topics": [
+    "solana",
+    "payments",
+    "gaming",
+    "other-chain"
+   ],
+   "reasons": [
+    {
+     "code": "avoid_topic",
+     "delta": -28,
+     "param": "gaming"
+    },
+    {
+     "code": "focus_match",
+     "delta": 22,
+     "param": "solana, payments"
+    },
+    {
+     "code": "seeking_sponsors",
+     "delta": -15
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "no_deadline",
+     "delta": -3
+    },
+    {
+     "code": "prize_tba",
+     "delta": 2
+    }
+   ],
+   "days_left": null,
+   "expired": false
+  },
+  {
+   "id": "solana:tokenized-real-world-assets-mu2cvswn",
+   "source": "solana",
+   "source_label": "Solana Hackathons",
+   "slug": "tokenized-real-world-assets-mu2cvswn",
+   "title": "Tokenized Real-World Assets",
+   "url": "https://hackathons.solana.com/hackathons/tokenized-real-world-assets-mu2cvswn",
+   "detail_url": "https://hackathons.solana.com/hackathons/tokenized-real-world-assets-mu2cvswn",
+   "sponsor": "Solana Foundation",
+   "kind": "hackathon",
+   "prize_text": "$0 (prizes TBA)",
+   "prize_usd": 0.0,
+   "prize_token": "",
+   "deadline": null,
+   "closes_text": "",
+   "submissions": 0,
+   "tags": [
+    "Seeking Sponsors"
+   ],
+   "mode": "virtual",
+   "status_raw": "SEEKING SPONSORS",
+   "eligibility_tag": "",
+   "requirements": "Tokenized Real-World Assets Real-world assets on Solana passed $4 billion held across 350,000 addresses, spanning tokenized funds, treasuries, private credit, and commodities. Tokenized stocks got their own hackathon; this is everything else. Build issuance and compliance rails, secondary markets and collateral use for tokenized funds and credit, yield products on top of them, and consumer-friendly ways to hold and move real-world value onchain.",
+   "registered": 242,
+   "eligibility": "open",
+   "eligibility_note": "Convocatoria abierta de Solana Foundation",
+   "deadline_text": "",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 62.0,
+   "score_label": "good",
+   "topics": [
+    "solana",
+    "ai",
+    "payments",
+    "trading"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 26,
+     "param": "solana, ai, payments"
+    },
+    {
+     "code": "seeking_sponsors",
+     "delta": -15
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "no_deadline",
+     "delta": -3
+    },
+    {
+     "code": "prize_tba",
+     "delta": 2
+    }
+   ],
+   "days_left": null,
+   "expired": false
+  },
+  {
+   "id": "solana:agentic-payments-mtxd9fkr",
+   "source": "solana",
+   "source_label": "Solana Hackathons",
+   "slug": "agentic-payments-mtxd9fkr",
+   "title": "Agentic Payments",
+   "url": "https://hackathons.solana.com/hackathons/agentic-payments-mtxd9fkr",
+   "detail_url": "https://hackathons.solana.com/hackathons/agentic-payments-mtxd9fkr",
+   "sponsor": "Solana Foundation",
+   "kind": "hackathon",
+   "prize_text": "$0 (prizes TBA)",
+   "prize_usd": 0.0,
+   "prize_token": "",
+   "deadline": null,
+   "closes_text": "",
+   "submissions": 0,
+   "tags": [
+    "Seeking Sponsors"
+   ],
+   "mode": "virtual",
+   "status_raw": "SEEKING SPONSORS",
+   "eligibility_tag": "",
+   "requirements": "Agentic Payments AI agents are becoming some of the busiest payers on Solana, settling millions in USDC a week through protocols like x402 and paying per request with no account or human in the loop. Payment Channels now let an agent authorize a spending limit once and settle all of its usage in a single transaction. Build agents that buy data, compute, and services onchain, the wallets and spending controls that keep them safe, and the tooling merchants and APIs need to accept them.",
+   "registered": 299,
+   "eligibility": "open",
+   "eligibility_note": "Convocatoria abierta de Solana Foundation",
+   "deadline_text": "",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 62.0,
+   "score_label": "good",
+   "topics": [
+    "solana",
+    "ai",
+    "payments",
+    "devtools"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 26,
+     "param": "solana, ai, payments, devtools"
+    },
+    {
+     "code": "seeking_sponsors",
+     "delta": -15
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "no_deadline",
+     "delta": -3
+    },
+    {
+     "code": "prize_tba",
+     "delta": 2
+    }
+   ],
+   "days_left": null,
+   "expired": false
+  },
+  {
+   "id": "superteam:multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
+   "source": "superteam",
+   "source_label": "Superteam Earn",
+   "slug": "multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
+   "title": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
+   "url": "https://earn.superteam.fun/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/",
+   "detail_url": "https://earn.superteam.fun/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/",
+   "sponsor": "MultiHopper",
+   "kind": "bounty",
+   "prize_text": "5,000 USDC",
+   "prize_usd": 5000.0,
+   "prize_token": "USDC",
+   "deadline": "2027-01-11T21:59:59+00:00",
+   "closes_text": "",
+   "submissions": 125,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Bounty on Superteam Earn | MultiHopper is seeking freelancers and builders to work on MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
+   "eligibility": "open",
+   "eligibility_note": "Global listing (no regional restriction found)",
+   "agent_access": "HUMAN_ONLY",
+   "also_on": [
+    "Condor Nest"
+   ],
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 56.0,
+   "score_label": "good",
+   "topics": [
+    "solana",
+    "payments"
+   ],
+   "reasons": [
+    {
+     "code": "requires_traction",
+     "delta": -28
+    },
+    {
+     "code": "focus_match",
+     "delta": 22,
+     "param": "solana, payments"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$5,000"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "closes_month",
+     "delta": 2,
+     "param": "15"
+    }
+   ],
+   "days_left": 14.85,
+   "expired": false
+  },
+  {
+   "id": "superteam:create-and-earn-with-transit-share-your-trading-experience",
+   "source": "superteam",
+   "source_label": "Superteam Earn",
+   "slug": "create-and-earn-with-transit-share-your-trading-experience",
+   "title": "Create & Earn with Transit: Share Your Trading Experience",
+   "url": "https://earn.superteam.fun/listing/create-and-earn-with-transit-share-your-trading-experience/",
+   "detail_url": "https://earn.superteam.fun/listing/create-and-earn-with-transit-share-your-trading-experience/",
+   "sponsor": "Transit Finance",
+   "kind": "bounty",
+   "prize_text": "1,000 USDC",
+   "prize_usd": 1000.0,
+   "prize_token": "USDC",
+   "deadline": "2026-12-28T15:59:59+00:00",
+   "closes_text": "",
+   "submissions": 1583,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Bounty on Superteam Earn | Transit Finance is seeking freelancers and builders to work on Create & Earn with Transit: Share Your Trading Experience",
+   "eligibility": "open",
+   "eligibility_note": "Global listing (no regional restriction found)",
+   "agent_access": "HUMAN_ONLY",
+   "also_on": [
+    "Condor Nest"
+   ],
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 74.0,
+   "score_label": "good",
+   "topics": [
+    "solana",
+    "payments"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 22,
+     "param": "solana, payments"
+    },
+    {
+     "code": "crowded",
+     "delta": -16,
+     "param": "1583"
+    },
+    {
+     "code": "closes_very_soon",
+     "delta": 12,
+     "param": "0.6"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "prize_good",
+     "delta": 6,
+     "param": "$1,000"
+    }
+   ],
+   "days_left": 0.6,
+   "expired": false
+  },
+  {
+   "id": "superteam:ai-in-action-share-your-workflows-strategies-and-setups",
+   "source": "superteam",
+   "source_label": "Superteam Earn",
+   "slug": "ai-in-action-share-your-workflows-strategies-and-setups",
+   "title": "AI in Action: Share Your Workflows, Strategies & Setups",
+   "url": "https://earn.superteam.fun/listing/ai-in-action-share-your-workflows-strategies-and-setups/",
+   "detail_url": "https://earn.superteam.fun/listing/ai-in-action-share-your-workflows-strategies-and-setups/",
+   "sponsor": "Superteam Ukraine",
+   "kind": "bounty",
+   "prize_text": "750 USDG",
+   "prize_usd": 750.0,
+   "prize_token": "USDG",
+   "deadline": "2026-12-31T21:59:59.999000+00:00",
+   "closes_text": "",
+   "submissions": 17,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "",
+   "requirements": "Bounty on Superteam Earn | Superteam Ukraine is seeking freelancers and builders to work on AI in Action: Share Your Workflows, Strategies & Setups",
+   "agent_access": "HUMAN_ONLY",
+   "featured": false,
+   "eligibility": "regional",
+   "eligibility_note": "Only open for people in Ukraine",
+   "regional_country": "Ukraine",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 0.0,
+   "score_label": "blocked",
+   "topics": [
+    "solana",
+    "ai"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 26,
+     "param": "solana, ai"
+    },
+    {
+     "code": "closes_soon",
+     "delta": 9,
+     "param": "4"
+    },
+    {
+     "code": "low_competition",
+     "delta": 7,
+     "param": "17"
+    },
+    {
+     "code": "prize_small",
+     "delta": 3,
+     "param": "$750"
+    },
+    {
+     "code": "regional_block",
+     "delta": 0,
+     "param": "Only open for people in Ukraine"
+    }
+   ],
+   "days_left": 3.85,
+   "expired": false
+  },
+  {
+   "id": "superteam:tokenpocket-holiday-creator-challenge",
+   "source": "superteam",
+   "source_label": "Superteam Earn",
+   "slug": "tokenpocket-holiday-creator-challenge",
+   "title": "TokenPocket Holiday Creator Challenge 🎁",
+   "url": "https://earn.superteam.fun/listing/tokenpocket-holiday-creator-challenge/",
+   "detail_url": "https://earn.superteam.fun/listing/tokenpocket-holiday-creator-challenge/",
+   "sponsor": "TokenPocket_TP",
+   "kind": "bounty",
+   "prize_text": "1,000 USDC",
+   "prize_usd": 1000.0,
+   "prize_token": "USDC",
+   "deadline": "2027-01-04T15:59:59+00:00",
+   "closes_text": "",
+   "submissions": 778,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Bounty on Superteam Earn | TokenPocket_TP is seeking freelancers and builders to work on TokenPocket Holiday Creator Challenge 🎁",
+   "eligibility": "open",
+   "eligibility_note": "Global listing (no regional restriction found)",
+   "agent_access": "HUMAN_ONLY",
+   "also_on": [
+    "Condor Nest"
+   ],
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 74.0,
+   "score_label": "good",
+   "topics": [
+    "solana",
+    "payments"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 22,
+     "param": "solana, payments"
+    },
+    {
+     "code": "crowded",
+     "delta": -9,
+     "param": "778"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "prize_good",
+     "delta": 6,
+     "param": "$1,000"
+    },
+    {
+     "code": "closes_2w",
+     "delta": 5,
+     "param": "8"
+    }
+   ],
+   "days_left": 7.6,
+   "expired": false
+  },
+  {
+   "id": "superteam:build-station-winter-challenge-race-updates",
+   "source": "superteam",
+   "source_label": "Superteam Earn",
+   "slug": "build-station-winter-challenge-race-updates",
+   "title": "Build Station: Winter Challenge | Race Updates",
+   "url": "https://earn.superteam.fun/listing/build-station-winter-challenge-race-updates/",
+   "detail_url": "https://earn.superteam.fun/listing/build-station-winter-challenge-race-updates/",
+   "sponsor": "Superteam Vietnam",
+   "kind": "bounty",
+   "prize_text": "1,000 USDC",
+   "prize_usd": 1000.0,
+   "prize_token": "USDC",
+   "deadline": "2027-01-19T16:59:59+00:00",
+   "closes_text": "",
+   "submissions": 207,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Bounty on Superteam Earn | Superteam Vietnam is seeking freelancers and builders to work on Build Station: Winter Challenge | Race Updates",
+   "eligibility": "open",
+   "eligibility_note": "Global listing (no regional restriction found)",
+   "agent_access": "HUMAN_ONLY",
+   "also_on": [
+    "Condor Nest"
+   ],
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 80.0,
+   "score_label": "priority",
+   "topics": [
+    "solana",
+    "payments"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 22,
+     "param": "solana, payments"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "prize_good",
+     "delta": 6,
+     "param": "$1,000"
+    },
+    {
+     "code": "closes_month",
+     "delta": 2,
+     "param": "23"
+    }
+   ],
+   "days_left": 22.64,
+   "expired": false
+  },
+  {
+   "id": "superteam:superteam-uk-internships-with-startups",
+   "source": "superteam",
+   "source_label": "Superteam Earn",
+   "slug": "superteam-uk-internships-with-startups",
+   "title": "Superteam UK Internships with Startups",
+   "url": "https://earn.superteam.fun/listing/superteam-uk-internships-with-startups/",
+   "detail_url": "https://earn.superteam.fun/listing/superteam-uk-internships-with-startups/",
+   "sponsor": "Superteam UK",
+   "kind": "bounty",
+   "prize_text": "1,000 USDG",
+   "prize_usd": 1000.0,
+   "prize_token": "USDG",
+   "deadline": "2027-02-13T23:59:59+00:00",
+   "closes_text": "",
+   "submissions": 0,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "",
+   "requirements": "Bounty on Superteam Earn | Superteam UK is seeking freelancers and builders to work on Superteam UK Internships with Startups",
+   "agent_access": "HUMAN_ONLY",
+   "featured": false,
+   "eligibility": "regional",
+   "eligibility_note": "Only open for people in United Kingdom",
+   "regional_country": "United Kingdom",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 0.0,
+   "score_label": "blocked",
+   "topics": [
+    "solana"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 14,
+     "param": "solana"
+    },
+    {
+     "code": "prize_good",
+     "delta": 6,
+     "param": "$1,000"
+    },
+    {
+     "code": "regional_block",
+     "delta": 0,
+     "param": "Only open for people in United Kingdom"
+    }
+   ],
+   "days_left": 47.93,
+   "expired": false
+  },
+  {
+   "id": "condor:team1-avalanche-hackathon-chile-2026",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "team1-avalanche-hackathon-chile-2026",
+   "title": "Team1 Avalanche Hackathon Chile: de la prueba de concepto al prototipo funcional",
+   "url": "https://condor-nest.lat/o/team1-avalanche-hackathon-chile-2026",
+   "detail_url": "https://condor-nest.lat/o/team1-avalanche-hackathon-chile-2026",
+   "sponsor": "Team1 LatAm",
+   "kind": "hackathon",
+   "prize_text": "",
+   "prize_usd": null,
+   "prize_token": "",
+   "deadline": null,
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "in-person",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Team1 Avalanche Hackathon Chile: de la prueba de concepto al prototipo funcional es un hackathon presencial en Santiago , organizado por Team1 LatAm . Está abierto a participantes de todo el mundo, Argentina incluida. Sin fecha publicada. Link oficial: luma.com ↗",
+   "eligibility": "open",
+   "eligibility_note": "Presencial en Argentina",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 53.0,
+   "score_label": "review",
+   "topics": [
+    "other-chain"
+   ],
+   "reasons": [
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "local_event",
+     "delta": 4
+    },
+    {
+     "code": "no_deadline",
+     "delta": -3
+    },
+    {
+     "code": "prize_unknown",
+     "delta": 0
+    }
+   ],
+   "days_left": null,
+   "expired": false
+  },
+  {
+   "id": "condor:parano1d-beyondquantum-global-hackathon-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "parano1d-beyondquantum-global-hackathon-2027",
+   "title": "BEYONDQUANTUM. Parano1d Global Hackathon",
+   "url": "https://condor-nest.lat/o/parano1d-beyondquantum-global-hackathon-2027",
+   "detail_url": "https://condor-nest.lat/o/parano1d-beyondquantum-global-hackathon-2027",
+   "sponsor": "Parano1d (Ignotus Nemo)",
+   "kind": "hackathon",
+   "prize_text": "USD 100.000",
+   "prize_usd": 100000.0,
+   "prize_token": "USD",
+   "deadline": "2026-12-31T23:59:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Hackatón online global de Parano1d, con 5 tracks: Finanzas y pagos, Apps y social, Gaming y NFTs, Herramientas dev y datos, Minería e infraestructura. Inscripción abierta hasta el 31/12/2026; construcción del 1 al 14/01/2027. USD 100.000 en premios (USD 13.000 / 5.000 / 2.000 por track), pagados en NOID. Votación comunitaria 15–21/01 y resultados el 29/01/2027. Abierto a todo el mundo, solo o en equipo; hay que usar Parano1d. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
+   "official_url": "https://hackathon.parano1d.org/",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 57.0,
+   "score_label": "good",
+   "topics": [
+    "post-quantum",
+    "gaming"
+   ],
+   "reasons": [
+    {
+     "code": "avoid_topic",
+     "delta": -28,
+     "param": "gaming"
+    },
+    {
+     "code": "focus_match",
+     "delta": 14,
+     "param": "post-quantum"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$100,000"
+    },
+    {
+     "code": "closes_soon",
+     "delta": 9,
+     "param": "4"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    }
+   ],
+   "days_left": 3.93,
+   "expired": false
+  },
+  {
+   "id": "condor:circle-developer-grants-cohort-2-2026",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "circle-developer-grants-cohort-2-2026",
+   "title": "Circle Developer Grants · 2026 Cohort 2",
+   "url": "https://condor-nest.lat/o/circle-developer-grants-cohort-2-2026",
+   "detail_url": "https://condor-nest.lat/o/circle-developer-grants-cohort-2-2026",
+   "sponsor": "Circle",
+   "kind": "grant",
+   "prize_text": "",
+   "prize_usd": null,
+   "prize_token": "",
+   "deadline": null,
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Con requisitos",
+   "requirements": "",
+   "eligibility": "unknown",
+   "eligibility_note": "Revisar requisitos en la fuente",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 42.0,
+   "score_label": "review",
+   "topics": [
+    "devtools"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 6,
+     "param": "devtools"
+    },
+    {
+     "code": "eligibility_unknown",
+     "delta": -5
+    },
+    {
+     "code": "no_deadline",
+     "delta": -3
+    },
+    {
+     "code": "prize_unknown",
+     "delta": 0
+    }
+   ],
+   "days_left": null,
+   "expired": false
+  },
+  {
+   "id": "condor:google-agent-harness-physical-engineering-kaggle-2026",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "google-agent-harness-physical-engineering-kaggle-2026",
+   "title": "Google - Agent Harness on Physical-Engineering's Last Exam (Kaggle)",
+   "url": "https://condor-nest.lat/o/google-agent-harness-physical-engineering-kaggle-2026",
+   "detail_url": "https://condor-nest.lat/o/google-agent-harness-physical-engineering-kaggle-2026",
+   "sponsor": "Google · Kaggle",
+   "kind": "hackathon",
+   "prize_text": "USD 400.000",
+   "prize_usd": 400000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-06T11:59:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Hackathon online de Google en Kaggle: construir un agent harness open source y combinarlo con uno de 11 modelos de Google para resolver 85 tareas de ingeniería física (estructural, civil, eléctrica y mecánica). Empezó el 9/11/2026; entrega final el 5/1/2027 23:59 UTC (20:59 en Argentina). USD 400.000 en premios: 1° USD 250.000 · 2° USD 100.000 · 3° USD 50.000. Abierto a todo el mundo salvo jurisdicciones sancionadas; equipos de hasta 5. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
+   "official_url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 75.0,
+   "score_label": "priority",
+   "topics": [
+    "ai",
+    "devtools"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 18,
+     "param": "ai, devtools"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$400,000"
+    },
+    {
+     "code": "research_competition",
+     "delta": -10
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "closes_2w",
+     "delta": 5,
+     "param": "9"
+    }
+   ],
+   "days_left": 9.43,
+   "expired": false
+  },
+  {
+   "id": "condor:frontier-security-hackathon-december-labs-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "frontier-security-hackathon-december-labs-2027",
+   "title": "Frontier Security Hackathon 2027 (December Labs)",
+   "url": "https://condor-nest.lat/o/frontier-security-hackathon-december-labs-2027",
+   "detail_url": "https://condor-nest.lat/o/frontier-security-hackathon-december-labs-2027",
+   "sponsor": "December Labs",
+   "kind": "hackathon",
+   "prize_text": "USD 3.000",
+   "prize_usd": 3000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-17T11:00:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Hackatón online de 48 horas de December Labs para atacar, defender y asegurar agentes de IA. Cuatro tracks: Break (ofensivo), Defend, Agents for security y Agent supply chain (skills, servidores MCP y definiciones de herramientas). Del vie 15/01/2027 18:00 CET (14:00 ART) al dom 17/01/2027; entregas hasta las 12:00 CET (08:00 ART). USD 3.000+ en premios: gran premio USD 1.000, USD 400 por track y USD 400 Best Break. Abierto a todo el mundo (salvo países donde no se puedan pagar premios), 18+, equipos de 1 a 4. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
+   "official_url": "https://luma.com/jdrcdows",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 84.0,
+   "score_label": "priority",
+   "topics": [
+    "ai",
+    "security",
+    "trading"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 24,
+     "param": "ai, security"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "prize_good",
+     "delta": 6,
+     "param": "$3,000"
+    },
+    {
+     "code": "closes_month",
+     "delta": 2,
+     "param": "20"
+    }
+   ],
+   "days_left": 20.39,
+   "expired": false
+  },
+  {
+   "id": "condor:goodbuild-hackathon-celo-gooddollar-2026",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "goodbuild-hackathon-celo-gooddollar-2026",
+   "title": "GoodBuild Hackathon (Celo · GoodDollar)",
+   "url": "https://condor-nest.lat/o/goodbuild-hackathon-celo-gooddollar-2026",
+   "detail_url": "https://condor-nest.lat/o/goodbuild-hackathon-celo-gooddollar-2026",
+   "sponsor": "GoodBuild",
+   "kind": "hackathon",
+   "prize_text": "1.000.000 G$",
+   "prize_usd": null,
+   "prize_token": "G$",
+   "deadline": "2026-12-31T23:59:00-03:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Con requisitos",
+   "requirements": "Hackathon online de GoodBuild sobre Celo: lanzar una dApp que mueva GoodDollar (G$). Del 18 de noviembre al 31 de diciembre de 2026; ganadores a principios de enero (propuesto). 1.000.000 G$ en total: 700.000 G$ para el top 20 y 300.000 G$ repartidos por aprobaciones de la comunidad. Abierto a todos, 18+; no abierto a personas de EE. UU. Equipos de hasta 4. Tiene requisitos para participar (Abierto · online global).",
+   "official_url": "https://goodbuildit.xyz/hackathon",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 43.0,
+   "score_label": "review",
+   "topics": [
+    "other-chain"
+   ],
+   "reasons": [
+    {
+     "code": "illiquid_prize",
+     "delta": -18,
+     "param": "G$"
+    },
+    {
+     "code": "closes_soon",
+     "delta": 9,
+     "param": "4"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    }
+   ],
+   "days_left": 4.05,
+   "expired": false
+  },
+  {
+   "id": "condor:bnb-chain-privacy-hackathon-2026",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "bnb-chain-privacy-hackathon-2026",
+   "title": "BNB Chain Privacy Hackathon",
+   "url": "https://condor-nest.lat/o/bnb-chain-privacy-hackathon-2026",
+   "detail_url": "https://condor-nest.lat/o/bnb-chain-privacy-hackathon-2026",
+   "sponsor": "BNB Chain",
+   "kind": "hackathon",
+   "prize_text": "USD 65.000",
+   "prize_usd": 65000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-15T23:59:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Requisitos a confirmar",
+   "requirements": "Hackatón online de BNB Chain para construir pagos, DeFi, wallets y agentes con privacidad (intents confidenciales, FHE, pagos shielded, lanzamientos privados). Del 15/12/2026 al 15/01/2027 (23:59 UTC); anuncio de ganadores el 22/01/2027. Más de USD 65.000 en premios por tracks: NEAR, Zama, Shielded Labs, Anoma, Nym, Flap, Four.meme, Privacy Pools y Hinkal. Online en HackQuest; cada track tiene sus propios requisitos de entrega. La página oficial no publica reglas de país: elegibilidad sin confirmar.",
+   "official_url": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
+   "eligibility": "unknown",
+   "eligibility_note": "Revisar requisitos en la fuente",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 71.0,
+   "score_label": "good",
+   "topics": [
+    "ai",
+    "payments",
+    "trading",
+    "other-chain"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 20,
+     "param": "ai, payments"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$65,000"
+    },
+    {
+     "code": "eligibility_unknown",
+     "delta": -5
+    },
+    {
+     "code": "closes_month",
+     "delta": 2,
+     "param": "19"
+    }
+   ],
+   "days_left": 18.93,
+   "expired": false
+  },
+  {
+   "id": "condor:coinstats-api-hackathon-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "coinstats-api-hackathon-2027",
+   "title": "CoinStats API Hackathon",
+   "url": "https://condor-nest.lat/o/coinstats-api-hackathon-2027",
+   "detail_url": "https://condor-nest.lat/o/coinstats-api-hackathon-2027",
+   "sponsor": "CoinStats",
+   "kind": "hackathon",
+   "prize_text": "USD 50.000",
+   "prize_usd": 50000.0,
+   "prize_token": "USD",
+   "deadline": "2027-02-15T23:59:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Hackatón online de CoinStats: construir apps, agentes o bots cripto sobre la CoinStats API (datos de mercado, wallets en más de 120 blockchains, DeFi) y su servidor MCP. Inscripción del 14/12/2026 al 19/01/2027; construcción del 19/01 al 15/02/2027 (entregas hasta el 15/02 23:59 UTC = 20:59 ART); ganadores el 02/03/2027. Pool total de USD 50.000 en 4 tracks: cada ganador de track recibe USD 500 en USDC más 1 año del plan Business de la API (valorado en USD 11.988). Cualquier persona de 18 años o más, donde el hackatón esté legalmente permitido; gratis; solo o en equipos de hasta 4. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
+   "official_url": "https://coinstats.app/api/hackathon/",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 88.0,
+   "score_label": "priority",
+   "topics": [
+    "ai",
+    "payments",
+    "devtools",
+    "trading"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 26,
+     "param": "ai, payments, devtools"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$50,000"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    }
+   ],
+   "days_left": 49.93,
+   "expired": false
+  },
+  {
+   "id": "condor:visionpsy-hackathon-tether-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "visionpsy-hackathon-tether-2027",
+   "title": "VisionPsy Hackathon: Build Agents That See",
+   "url": "https://condor-nest.lat/o/visionpsy-hackathon-tether-2027",
+   "detail_url": "https://condor-nest.lat/o/visionpsy-hackathon-tether-2027",
+   "sponsor": "Tether",
+   "kind": "hackathon",
+   "prize_text": "USD 2.750",
+   "prize_usd": 2750.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-17T16:00:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Requisitos a confirmar",
+   "requirements": "Hackatón virtual en DoraHacks organizada por Tether: una semana para construir agentes y apps que ven con QVAC VisionPsy2. Tres tracks: apps cotidianas, uso de computadora (agentes que leen la pantalla) y fine-tuning para juegos. Entregas del 11/01/2027 12:00 UTC al 17/01/2027 16:00 UTC (13:00 ART); juzgamiento previsto 18–19/01. USD 2.750 en premios para builders, pagados en USDT: 1° 1.250 · 2° 750 · 3° 500 · Community Reach 250. Se puede participar y ganar 100% online; la página no publica reglas de país: elegibilidad sin confirmar.",
+   "official_url": "https://dorahacks.io/hackathon/2527/detail",
+   "eligibility": "unknown",
+   "eligibility_note": "Revisar requisitos en la fuente",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 31.0,
+   "score_label": "low",
+   "topics": [
+    "ai",
+    "gaming"
+   ],
+   "reasons": [
+    {
+     "code": "avoid_topic",
+     "delta": -28,
+     "param": "gaming"
+    },
+    {
+     "code": "focus_match",
+     "delta": 12,
+     "param": "ai"
+    },
+    {
+     "code": "prize_good",
+     "delta": 6,
+     "param": "$2,750"
+    },
+    {
+     "code": "eligibility_unknown",
+     "delta": -5
+    },
+    {
+     "code": "closes_month",
+     "delta": 2,
+     "param": "21"
+    }
+   ],
+   "days_left": 20.6,
+   "expired": false
+  },
+  {
+   "id": "condor:speed-demon-ii-golden-gate-grand-prix-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "speed-demon-ii-golden-gate-grand-prix-2027",
+   "title": "Speed Demon II: Golden Gate Grand Prix",
+   "url": "https://condor-nest.lat/o/speed-demon-ii-golden-gate-grand-prix-2027",
+   "detail_url": "https://condor-nest.lat/o/speed-demon-ii-golden-gate-grand-prix-2027",
+   "sponsor": "Hackathon Raptors",
+   "kind": "hackathon",
+   "prize_text": "USD 2.000",
+   "prize_usd": 2000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-29T15:00:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Hackatón online de optimización de Hackathon Raptors: hacés más rápidos a Lua, Perl, Tcl y otros 23 lenguajes, sin JIT ni compilador nativo, en cuatro tracks (ingest, index, join y traverse). Del viernes 29 de enero al lunes 1 de febrero de 2027. Kickoff el 29/01 a las 15:00 UTC (12:00 hora de Argentina): 24 horas de práctica y clasificación, y después una carrera de 48 horas por San Francisco desde el 30/01 15:00 UTC hasta la bandera a cuadros del 1/02 15:00 UTC (12:00 hora de Argentina). Cada push a tu repositorio fija la velocidad de tu auto, que corre en una carrera 3D en tiempo real en la web-app y en stream. USD 2.000 en premios en efectivo, más créditos y planes de partners. Equipos…",
+   "official_url": "https://speeddemon.dev/2027/",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 58.0,
+   "score_label": "good",
+   "topics": [
+    "trading"
+   ],
+   "reasons": [
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "prize_good",
+     "delta": 6,
+     "param": "$2,000"
+    }
+   ],
+   "days_left": 32.55,
+   "expired": false
+  },
+  {
+   "id": "condor:hiper-hack-hyperliquid-es-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "hiper-hack-hyperliquid-es-2027",
+   "title": "Híper Hack",
+   "url": "https://condor-nest.lat/o/hiper-hack-hyperliquid-es-2027",
+   "detail_url": "https://condor-nest.lat/o/hiper-hack-hyperliquid-es-2027",
+   "sponsor": "Hyperliquid ES y comunidad (organización independiente)",
+   "kind": "hackathon",
+   "prize_text": "",
+   "prize_usd": null,
+   "prize_token": "",
+   "deadline": "2027-01-29T23:59:00-03:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "in-person",
+   "eligibility_tag": "Con requisitos",
+   "requirements": "Hackathon de 24 horas de la comunidad hispana de Hyperliquid: productos financieros sobre Hyperliquid. Viernes 12 de febrero (18:00) al sábado 13 de febrero de 2027 (18:00), en Buenos Aires. Gratis, con selección de 80 a 90 builders; solo o en equipos de hasta 4. Inscripción hasta el 29 de enero. Cada sponsor define su track, su premio y su jurado; los premios se anunciarán más adelante. Tiene requisitos para participar (Solo presencial · Buenos Aires).",
+   "eligibility": "open",
+   "eligibility_note": "Presencial en Argentina",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 68.0,
+   "score_label": "good",
+   "topics": [
+    "ai",
+    "trading",
+    "other-chain"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 12,
+     "param": "ai"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "local_event",
+     "delta": 4
+    },
+    {
+     "code": "prize_unknown",
+     "delta": 0
+    }
+   ],
+   "days_left": 33.05,
+   "expired": false
+  },
+  {
+   "id": "condor:solana-latam-hackathon-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "solana-latam-hackathon-2027",
+   "title": "Solana Latam Hackathon 2027 (WayLearn)",
+   "url": "https://condor-nest.lat/o/solana-latam-hackathon-2027",
+   "detail_url": "https://condor-nest.lat/o/solana-latam-hackathon-2027",
+   "sponsor": "WayLearn",
+   "kind": "hackathon",
+   "prize_text": "5.000 USDC ≈ USD 5.000",
+   "prize_usd": 5000.0,
+   "prize_token": "USDC",
+   "deadline": "2027-01-21T23:59:00-03:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Hackathon online de WayLearn para builders de Latinoamérica: 4 días para pasar de una idea a un prototipo con integración real en Solana. Del viernes 22 al lunes 25 de enero de 2027; sesión de arranque el 22/01 a las 15:00 (hora de CDMX). Entrega hasta el lunes 25/01 a las 23:59. Cuatro retos: Open Innovation, Payments & Commerce, Apps for Users & Communities y AI on Solana. USDC 5.000 en premios: 1° USDC 2.500 · 2° USDC 1.500 · 3° USDC 1.000. Inscripciones abiertas hasta el 21/01/2027; inscripción individual en Luma. Solo o en equipos de máximo 3. Abierto a participantes de Latinoamérica, sin requisitos de edad ni de estudios publicados por la organización.",
+   "official_url": "https://luma.com/0297qcl0",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 90.0,
+   "score_label": "priority",
+   "topics": [
+    "solana",
+    "ai",
+    "payments"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 26,
+     "param": "solana, ai, payments"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$5,000"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "closes_month",
+     "delta": 2,
+     "param": "25"
+    }
+   ],
+   "days_left": 25.05,
+   "expired": false
+  },
+  {
+   "id": "condor:stellar-hacks-full-orbit-2026",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "stellar-hacks-full-orbit-2026",
+   "title": "Stellar Hacks: Full Orbit",
+   "url": "https://condor-nest.lat/o/stellar-hacks-full-orbit-2026",
+   "detail_url": "https://condor-nest.lat/o/stellar-hacks-full-orbit-2026",
+   "sponsor": "Stellar Development Foundation · DoraHacks",
+   "kind": "hackathon",
+   "prize_text": "USD 10.000",
+   "prize_usd": 10000.0,
+   "prize_token": "USD",
+   "deadline": "2026-12-29T20:00:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Con requisitos",
+   "requirements": "Hackathon virtual de Stellar (Stellar Development Foundation) en DoraHacks: el último Stellar Hacks del año, sin tema obligatorio. Entregas del 14/12/2026 16:00 UTC al 29/12/2026 20:00 UTC (17:00 en Argentina); pre-registro abierto desde el 10/12. USD 10.000 en total, pagados en XLM, para los 10 mejores proyectos (1° USD 3.000). Solo o en equipo, 18+; solo excluye jurisdicciones sancionadas. Tiene requisitos para participar (Abierto · online global).",
+   "official_url": "https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 74.0,
+   "score_label": "good",
+   "topics": [
+    "other-chain"
+   ],
+   "reasons": [
+    {
+     "code": "closes_very_soon",
+     "delta": 12,
+     "param": "1.8"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$10,000"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    }
+   ],
+   "days_left": 1.76,
+   "expired": false
+  },
+  {
+   "id": "condor:hsil-hackathon-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "hsil-hackathon-2027",
+   "title": "HSIL Hackathon 2027: Building High-Value Health Systems",
+   "url": "https://condor-nest.lat/o/hsil-hackathon-2027",
+   "detail_url": "https://condor-nest.lat/o/hsil-hackathon-2027",
+   "sponsor": "Harvard Health Systems Innovation Lab",
+   "kind": "hackathon",
+   "prize_text": "",
+   "prize_usd": null,
+   "prize_token": "",
+   "deadline": "2027-01-30T23:59:00-03:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "in-person",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Hackatón presencial de Harvard Health Systems Innovation Lab para diseñar soluciones que fortalezcan sistemas de salud con IA. Postulaciones de diciembre 2026 al 30 de enero de 2027. El evento es el 16 y 17 de abril de 2027, en el hub local. Hay hubs en Buenos Aires, Brasil, Arequipa, Lima y El Salvador, además de otros países. Gratis. No publica un premio general; algunos hubs pueden ofrecer premios locales. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
+   "eligibility": "open",
+   "eligibility_note": "Presencial en Argentina",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 68.0,
+   "score_label": "good",
+   "topics": [
+    "ai"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 12,
+     "param": "ai"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "local_event",
+     "delta": 4
+    },
+    {
+     "code": "prize_unknown",
+     "delta": 0
+    }
+   ],
+   "days_left": 34.05,
+   "expired": false
+  },
+  {
+   "id": "condor:cordoba-game-jam-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "cordoba-game-jam-2027",
+   "title": "Córdoba Game Jam 2027",
+   "url": "https://condor-nest.lat/o/cordoba-game-jam-2027",
+   "detail_url": "https://condor-nest.lat/o/cordoba-game-jam-2027",
+   "sponsor": "VICO (Videojuegos Córdoba)",
+   "kind": "hackathon",
+   "prize_text": "",
+   "prize_usd": null,
+   "prize_token": "",
+   "deadline": "2027-01-31T00:00:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "in-person",
+   "eligibility_tag": "Con requisitos",
+   "requirements": "Game jam presencial de 48 horas: sede de Córdoba de la Global Game Jam, organizada por VICO. Del 29 al 31 de enero de 2027, en la Universidad Católica de Córdoba. Gratis, para mayores de edad y sin necesidad de experiencia previa. No es una competencia con premios: hay sorteos de merchandising. Tiene requisitos para participar (Solo presencial · Córdoba).",
+   "eligibility": "open",
+   "eligibility_note": "Presencial en Córdoba (estás ahí)",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 28.0,
+   "score_label": "low",
+   "topics": [
+    "gaming"
+   ],
+   "reasons": [
+    {
+     "code": "avoid_topic",
+     "delta": -28,
+     "param": "gaming"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "local_event",
+     "delta": 4
+    },
+    {
+     "code": "prize_unknown",
+     "delta": 0
+    }
+   ],
+   "days_left": 33.93,
+   "expired": false
+  },
+  {
+   "id": "condor:rosario-global-game-jam-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "rosario-global-game-jam-2027",
+   "title": "Rosario Global Game Jam 2027",
+   "url": "https://condor-nest.lat/o/rosario-global-game-jam-2027",
+   "detail_url": "https://condor-nest.lat/o/rosario-global-game-jam-2027",
+   "sponsor": "Rosario Game Devs · Polo Tecnológico Rosario",
+   "kind": "hackathon",
+   "prize_text": "",
+   "prize_usd": null,
+   "prize_token": "",
+   "deadline": "2027-01-28T15:00:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "in-person",
+   "eligibility_tag": "Con requisitos",
+   "requirements": "Game jam presencial de 48 horas: sede de Rosario de la Global Game Jam, organizada por Rosario Game Devs y el Polo Tecnológico Rosario. Del viernes 29/01/2027 17:00 al domingo 31/01/2027 18:00 (hora de Argentina), en el Polo Tecnológico, Lamadrid 470, Rosario. Entrada por Eventbrite, con venta disponible hasta el 28/01/2027; para mayores de 18 años. Abierta a artistas, músicos, guionistas, diseñadores y programadores, sin experiencia previa. Tiene requisitos para participar (Solo presencial · Rosario · 18+).",
+   "eligibility": "open",
+   "eligibility_note": "Presencial en Argentina",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 28.0,
+   "score_label": "low",
+   "topics": [
+    "gaming"
+   ],
+   "reasons": [
+    {
+     "code": "avoid_topic",
+     "delta": -28,
+     "param": "gaming"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "local_event",
+     "delta": 4
+    },
+    {
+     "code": "prize_unknown",
+     "delta": 0
+    }
+   ],
+   "days_left": 31.55,
+   "expired": false
+  },
+  {
+   "id": "condor:hackmas-2026-contextdev",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "hackmas-2026-contextdev",
+   "title": "Hackmas 2026 (Context.dev)",
+   "url": "https://condor-nest.lat/o/hackmas-2026-contextdev",
+   "detail_url": "https://condor-nest.lat/o/hackmas-2026-contextdev",
+   "sponsor": "Context.dev",
+   "kind": "hackathon",
+   "prize_text": "USD 70.000",
+   "prize_usd": 70000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-20T18:00:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Requisitos a confirmar",
+   "requirements": "Hackatón online navideña de Context.dev: lanzar un producto digital nuevo y venderlo a clientes reales; gana la mayor ganancia verificada. Del 20/12/2026 al 20/01/2027, 10:00 hora del Pacífico (18:00 UTC = 15:00 ART); se puede sumar tarde. USD 70.000 repartidos entre hasta 15 proyectos (1° USD 22.000, 2° USD 12.000, 3° USD 8.000). Gratis, solo o en equipos de hasta 3; hay que usar Context.dev en el proyecto.",
+   "official_url": "https://hackmas.dev/",
+   "eligibility": "unknown",
+   "eligibility_note": "Revisar requisitos en la fuente",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 57.0,
+   "score_label": "good",
+   "topics": [
+    "devtools"
+   ],
+   "reasons": [
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$70,000"
+    },
+    {
+     "code": "focus_match",
+     "delta": 6,
+     "param": "devtools"
+    },
+    {
+     "code": "eligibility_unknown",
+     "delta": -5
+    },
+    {
+     "code": "closes_month",
+     "delta": 2,
+     "param": "24"
+    }
+   ],
+   "days_left": 23.68,
+   "expired": false
+  },
+  {
+   "id": "condor:sarvam-year-end-hackathon-2026",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "sarvam-year-end-hackathon-2026",
+   "title": "Sarvam Year-End Hackathon",
+   "url": "https://condor-nest.lat/o/sarvam-year-end-hackathon-2026",
+   "detail_url": "https://condor-nest.lat/o/sarvam-year-end-hackathon-2026",
+   "sponsor": "Sarvam AI",
+   "kind": "hackathon",
+   "prize_text": "",
+   "prize_usd": null,
+   "prize_token": "",
+   "deadline": "2026-12-30T18:29:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Hackatón online de 5 días de Sarvam AI: construir algo con los productos de Sarvam (voz, traducción, LLM). Del 25/12/2026 al 30/12/2026; entregas hasta el 30/12/2026 23:59 IST (15:29 ART). Premios sorpresa: un ganador y un premio sorpresa por cada uno de los 8 tracks. Abierta a cualquiera; solo o en equipos de hasta 4. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
+   "official_url": "https://sarvam.ai/year-end-hackathon",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 76.0,
+   "score_label": "priority",
+   "topics": [
+    "ai"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 12,
+     "param": "ai"
+    },
+    {
+     "code": "closes_very_soon",
+     "delta": 12,
+     "param": "2.7"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "prize_unknown",
+     "delta": 0
+    }
+   ],
+   "days_left": 2.7,
+   "expired": false
+  },
+  {
+   "id": "condor:developerweek-2027-hackathon",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "developerweek-2027-hackathon",
+   "title": "DeveloperWeek 2027 Hackathon",
+   "url": "https://condor-nest.lat/o/developerweek-2027-hackathon",
+   "detail_url": "https://condor-nest.lat/o/developerweek-2027-hackathon",
+   "sponsor": "DevNetwork (DeveloperWeek)",
+   "kind": "hackathon",
+   "prize_text": "USD 13.000",
+   "prize_usd": 13000.0,
+   "prize_token": "USD",
+   "deadline": "2027-02-11T18:00:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Hackatón presencial y online de DeveloperWeek (DevNetwork), organizada por challenges de sponsors. Online del 25/01/2027 al 11/02/2027; entregas el 11/02/2027 10:00 AM PT (15:00 ART). La parte presencial es en Santa Clara. USD 13.000 en efectivo en challenges de sponsors de USD 1.000; el ganador general recibe premios valuados en USD 12.500. Participantes de cualquier país, mayores de 18; equipos de 1 a 5; registro previo en Devpost. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
+   "official_url": "https://developerweek-2027-hackathon.devpost.com/",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 82.0,
+   "score_label": "priority",
+   "topics": [
+    "solana",
+    "devtools"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 20,
+     "param": "solana, devtools"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$13,000"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    }
+   ],
+   "days_left": 45.68,
+   "expired": false
+  },
+  {
+   "id": "condor:evergreen-international-monthly-hackathon-2027-01",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "evergreen-international-monthly-hackathon-2027-01",
+   "title": "Evergreen International Monthly Hackathon",
+   "url": "https://condor-nest.lat/o/evergreen-international-monthly-hackathon-2027-01",
+   "detail_url": "https://condor-nest.lat/o/evergreen-international-monthly-hackathon-2027-01",
+   "sponsor": "Evergreen International",
+   "kind": "hackathon",
+   "prize_text": "USD 15.000",
+   "prize_usd": 15000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-03T13:00:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Requisitos a confirmar",
+   "requirements": "Hackatón online mensual de Evergreen International: resolver desafíos prácticos de proyectos de la empresa. Próxima fecha: domingo 3 de enero de 2027, de 8:00 a 17:00 EST (10:00 a 19:00 ART). USD 15.000: USD 1.000 cada uno para los puestos 1 a 10 y USD 500 cada uno para los puestos 11 a 20. La página no publica reglas de país. Los premios se cobran en persona.",
+   "official_url": "https://evgint.com/hackathon",
+   "eligibility": "unknown",
+   "eligibility_note": "Revisar requisitos en la fuente",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 58.0,
+   "score_label": "good",
+   "topics": [],
+   "reasons": [
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$15,000"
+    },
+    {
+     "code": "closes_soon",
+     "delta": 9,
+     "param": "6"
+    },
+    {
+     "code": "eligibility_unknown",
+     "delta": -5
+    }
+   ],
+   "days_left": 6.47,
+   "expired": false
+  },
+  {
+   "id": "condor:callin-io-hackathon-edition-1-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "callin-io-hackathon-edition-1-2027",
+   "title": "Callin.io Hackathon: Edition 1",
+   "url": "https://condor-nest.lat/o/callin-io-hackathon-edition-1-2027",
+   "detail_url": "https://condor-nest.lat/o/callin-io-hackathon-edition-1-2027",
+   "sponsor": "Callin.io",
+   "kind": "hackathon",
+   "prize_text": "1er premio USD 1.000",
+   "prize_usd": 1000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-07T22:59:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Con requisitos",
+   "requirements": "Hackatón online de 48 horas de Callin.io para construir agentes telefónicos de IA que funcionen en llamadas reales. Del viernes 8 al domingo 10 de enero de 2027. Arranca a las 18:00 hora de Roma (14:00 ART). Inscripciones hasta el 7/01/2027 23:59 hora de Roma (19:59 ART). 1° USD 1.000 en efectivo más créditos; 2° USD 1.000 en créditos; 3° USD 500 en créditos. Gratis, abierta a cualquier persona de 18 años o más, sola o en equipos de hasta 4. Tiene requisitos para participar (Abierto · online global · 18+).",
+   "official_url": "https://callin.io/hackathon",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 75.0,
+   "score_label": "priority",
+   "topics": [
+    "ai"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 12,
+     "param": "ai"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "prize_good",
+     "delta": 6,
+     "param": "$1,000"
+    },
+    {
+     "code": "closes_2w",
+     "delta": 5,
+     "param": "11"
+    }
+   ],
+   "days_left": 10.89,
+   "expired": false
+  },
+  {
+   "id": "condor:snow-surprise-run-game-jam-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "snow-surprise-run-game-jam-2027",
+   "title": "Snow Surprise: RUN Game Jam",
+   "url": "https://condor-nest.lat/o/snow-surprise-run-game-jam-2027",
+   "detail_url": "https://condor-nest.lat/o/snow-surprise-run-game-jam-2027",
+   "sponsor": "RUN",
+   "kind": "hackathon",
+   "prize_text": "USD 20.000",
+   "prize_usd": 20000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-11T20:00:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Requisitos a confirmar",
+   "requirements": "Game jam online de RUN con el tema Snow Surprise: construir un juego nuevo o sumar un modo temático. Del 17/12/2026 al 11/01/2027. Las entregas cierran el 11 de enero de 2027 a las 12:00 PT (17:00 ART). Bolsa de USD 20.000: 10 premios de Editor's Choice, de USD 10.000 hasta USD 400, más USD 500 del voto de la comunidad. Gratis, solo o en equipo. La página no publica reglas de país.",
+   "official_url": "https://events.run.world/events/winterjam/",
+   "eligibility": "unknown",
+   "eligibility_note": "Revisar requisitos en la fuente",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 23.0,
+   "score_label": "low",
+   "topics": [
+    "gaming"
+   ],
+   "reasons": [
+    {
+     "code": "avoid_topic",
+     "delta": -28,
+     "param": "gaming"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$20,000"
+    },
+    {
+     "code": "eligibility_unknown",
+     "delta": -5
+    },
+    {
+     "code": "closes_month",
+     "delta": 2,
+     "param": "15"
+    }
+   ],
+   "days_left": 14.76,
+   "expired": false
+  },
+  {
+   "id": "condor:prezenti-anchor-season-3-2026",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "prezenti-anchor-season-3-2026",
+   "title": "Prezenti · Anchor Pool, Season 3",
+   "url": "https://condor-nest.lat/o/prezenti-anchor-season-3-2026",
+   "detail_url": "https://condor-nest.lat/o/prezenti-anchor-season-3-2026",
+   "sponsor": "Prezenti",
+   "kind": "grant",
+   "prize_text": "",
+   "prize_usd": null,
+   "prize_token": "",
+   "deadline": "2026-12-29T23:59:00-03:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Con requisitos",
+   "requirements": "Prezenti · Anchor Pool, Season 3 es un grant virtual , organizado por Prezenti . Requisitos para participar, según la convocatoria: Para proyectos con uso y tracción verificables en Celo.",
+   "eligibility": "unknown",
+   "eligibility_note": "Revisar requisitos en la fuente",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 65.0,
+   "score_label": "good",
+   "topics": [
+    "solana",
+    "other-chain"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 14,
+     "param": "solana"
+    },
+    {
+     "code": "closes_very_soon",
+     "delta": 12,
+     "param": "2.1"
+    },
+    {
+     "code": "eligibility_unknown",
+     "delta": -5
+    },
+    {
+     "code": "prize_unknown",
+     "delta": 0
+    }
+   ],
+   "days_left": 2.05,
+   "expired": false
+  },
+  {
+   "id": "condor:prezenti-frontier-season-3-2026",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "prezenti-frontier-season-3-2026",
+   "title": "Prezenti · Frontier Pool, Season 3",
+   "url": "https://condor-nest.lat/o/prezenti-frontier-season-3-2026",
+   "detail_url": "https://condor-nest.lat/o/prezenti-frontier-season-3-2026",
+   "sponsor": "Prezenti",
+   "kind": "grant",
+   "prize_text": "",
+   "prize_usd": null,
+   "prize_token": "",
+   "deadline": "2026-12-29T23:59:00-03:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Con requisitos",
+   "requirements": "Prezenti · Frontier Pool, Season 3 es un grant virtual , organizado por Prezenti . Requisitos para participar, según la convocatoria: Para infraestructura de IA y economía de agentes utilizada por otros builders o agentes, con despliegue real en Celo mainnet y actividad verificable.",
+   "eligibility": "unknown",
+   "eligibility_note": "Revisar requisitos en la fuente",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 63.0,
+   "score_label": "good",
+   "topics": [
+    "ai",
+    "other-chain"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 12,
+     "param": "ai"
+    },
+    {
+     "code": "closes_very_soon",
+     "delta": 12,
+     "param": "2.1"
+    },
+    {
+     "code": "eligibility_unknown",
+     "delta": -5
+    },
+    {
+     "code": "prize_unknown",
+     "delta": 0
+    }
+   ],
+   "days_left": 2.05,
+   "expired": false
+  },
+  {
+   "id": "condor:cloud9-jetbrains-skys-the-limit-hackathon-2026",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "cloud9-jetbrains-skys-the-limit-hackathon-2026",
+   "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon (global)",
+   "url": "https://condor-nest.lat/o/cloud9-jetbrains-skys-the-limit-hackathon-2026",
+   "detail_url": "https://condor-nest.lat/o/cloud9-jetbrains-skys-the-limit-hackathon-2026",
+   "sponsor": "Cloud9 · JetBrains",
+   "kind": "hackathon",
+   "prize_text": "USD 25.000",
+   "prize_usd": 25000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-12T19:00:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Con requisitos",
+   "requirements": "Online y global: del 17/11/2026 al 12/1/2027 (entrega hasta el 12/1 a las 16:00, hora de Argentina). USD 25.000 en efectivo: USD 6.000 al 1° y USD 2.000 al 2° de cada una de 3 categorías, más USD 1.000 de premio extra. Los primeros de cada categoría también ganan viaje a la GDC con entrada. No pueden participar residentes de Brasil (entre otros países excluidos). Ganadores alrededor del 8/2/2027. Tiene requisitos para participar (Abierto · global (no Brasil)).",
+   "official_url": "https://cloud9.devpost.com/",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 76.0,
+   "score_label": "priority",
+   "topics": [
+    "ai"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 12,
+     "param": "ai"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$25,000"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "closes_month",
+     "delta": 2,
+     "param": "16"
+    }
+   ],
+   "days_left": 15.72,
+   "expired": false
+  },
+  {
+   "id": "condor:bittensor-global-hackathon-2026",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "bittensor-global-hackathon-2026",
+   "title": "2026 Bittensor Global Hackathon",
+   "url": "https://condor-nest.lat/o/bittensor-global-hackathon-2026",
+   "detail_url": "https://condor-nest.lat/o/bittensor-global-hackathon-2026",
+   "sponsor": "Federation (Opentensor) × HackQuest",
+   "kind": "hackathon",
+   "prize_text": "USD 17.000",
+   "prize_usd": 17000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-12T15:59:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Hackatón online global sobre Bittensor, organizado por Federation (Opentensor) en HackQuest. Va del 27 de noviembre de 2026 al 12 de enero de 2027; la entrega final cierra el 12/01/2027 a las 23:59 (UTC+8), es decir, a las 12:59 de Argentina. Los ganadores se anuncian el 19/01/2027. USD 17.000 en premios (USDC) en 3 tracks: construir un subnet, herramientas e infraestructura, y aplicaciones con subnets existentes. Abierto a mayores de 18 de todo el mundo, solo o en equipo de hasta 5. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
+   "official_url": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 72.0,
+   "score_label": "good",
+   "topics": [
+    "payments",
+    "other-chain"
+   ],
+   "reasons": [
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$17,000"
+    },
+    {
+     "code": "focus_match",
+     "delta": 8,
+     "param": "payments"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "closes_month",
+     "delta": 2,
+     "param": "16"
+    }
+   ],
+   "days_left": 15.6,
+   "expired": false
+  },
+  {
+   "id": "condor:pi-next-hackathon-2026",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "pi-next-hackathon-2026",
+   "title": "Pi Next Hackathon (Pi Network)",
+   "url": "https://condor-nest.lat/o/pi-next-hackathon-2026",
+   "detail_url": "https://condor-nest.lat/o/pi-next-hackathon-2026",
+   "sponsor": "Pi Network",
+   "kind": "hackathon",
+   "prize_text": "200.000 USDT ≈ USD 200.000",
+   "prize_usd": 200000.0,
+   "prize_token": "USDT",
+   "deadline": "2027-01-06T07:59:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Pi Next Hackathon (Pi Network) es un hackathon virtual , organizado por Pi Network . Está abierto a participantes de todo el mundo, Argentina incluida. 200.000 USDT en premios .",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 67.0,
+   "score_label": "good",
+   "topics": [
+    "other-chain"
+   ],
+   "reasons": [
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$200,000"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "closes_2w",
+     "delta": 5,
+     "param": "9"
+    }
+   ],
+   "days_left": 9.26,
+   "expired": false
+  },
+  {
+   "id": "condor:ai-browser-game-jam-6-focaccai-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "ai-browser-game-jam-6-focaccai-2027",
+   "title": "AI Browser Game Jam 6 (Focaccai)",
+   "url": "https://condor-nest.lat/o/ai-browser-game-jam-6-focaccai-2027",
+   "detail_url": "https://condor-nest.lat/o/ai-browser-game-jam-6-focaccai-2027",
+   "sponsor": "Focaccai",
+   "kind": "hackathon",
+   "prize_text": "USD 500",
+   "prize_usd": 500.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-04T04:00:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Requisitos a confirmar",
+   "requirements": "Game jam online de Focaccai en itch.io: crear juegos de navegador hechos mayormente con IA. Entregas del 19/12/2026 04:00 UTC al 04/01/2027 04:00 UTC (01:00 ART); votación hasta el 12/01/2027. USD 500 en premios: USD 100 elección de la comunidad, 3 × USD 100 elección de Xiolabs y USD 100 mejor multijugador online. Solo o en equipo; la página no publica reglas de país: elegibilidad sin confirmar.",
+   "official_url": "https://itch.io/jam/ai-jam-6",
+   "eligibility": "unknown",
+   "eligibility_note": "Revisar requisitos en la fuente",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 31.0,
+   "score_label": "low",
+   "topics": [
+    "ai",
+    "gaming"
+   ],
+   "reasons": [
+    {
+     "code": "avoid_topic",
+     "delta": -28,
+     "param": "gaming"
+    },
+    {
+     "code": "focus_match",
+     "delta": 12,
+     "param": "ai"
+    },
+    {
+     "code": "closes_2w",
+     "delta": 5,
+     "param": "7"
+    },
+    {
+     "code": "eligibility_unknown",
+     "delta": -5
+    },
+    {
+     "code": "prize_small",
+     "delta": 3,
+     "param": "$500"
+    }
+   ],
+   "days_left": 7.1,
+   "expired": false
+  },
+  {
+   "id": "condor:graft-hacks-geek-room-graftcode-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "graft-hacks-geek-room-graftcode-2027",
+   "title": "Graft Hacks (Geek Room × Graftcode)",
+   "url": "https://condor-nest.lat/o/graft-hacks-geek-room-graftcode-2027",
+   "detail_url": "https://condor-nest.lat/o/graft-hacks-geek-room-graftcode-2027",
+   "sponsor": "Geek Room × Graftcode",
+   "kind": "hackathon",
+   "prize_text": "USD 1.000",
+   "prize_usd": 1000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-31T18:29:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Hackatón online global de Geek Room y Graftcode: construir agentes de IA, apps políglotas y sistemas modulares usando Graftcode, sin código de integración. Inscripción hasta el 15/01/2027 23:59 IST; construcción del 15/01 al 31/01/2027 (entrega 31/01 23:59 IST = 15:29 ART); final el 27/02/2027. Pool de USD 1.000 para los equipos ganadores y certificado para cada equipo que entregue un proyecto funcionando. Abierto a cualquier persona, de cualquier país; gratis; solo o en equipos de 1 a 4. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
+   "official_url": "https://spaces.geekroom.co.in/hackathons/graft-hacks",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 70.0,
+   "score_label": "good",
+   "topics": [
+    "ai"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 12,
+     "param": "ai"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "prize_good",
+     "delta": 6,
+     "param": "$1,000"
+    }
+   ],
+   "days_left": 34.7,
+   "expired": false
+  },
+  {
+   "id": "condor:checkmate-chainguard-wemakedevs-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "checkmate-chainguard-wemakedevs-2027",
+   "title": "Checkmate: The Chainguard Checks Hackathon",
+   "url": "https://condor-nest.lat/o/checkmate-chainguard-wemakedevs-2027",
+   "detail_url": "https://condor-nest.lat/o/checkmate-chainguard-wemakedevs-2027",
+   "sponsor": "WeMakeDevs · Chainguard",
+   "kind": "hackathon",
+   "prize_text": "USD 10.000",
+   "prize_usd": 10000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-31T18:30:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Hackatón online de WeMakeDevs y Chainguard: construir un Check que corra en cada pull request. Del 28 al 31 de enero de 2027. Las entregas cierran a medianoche IST del 31/01 (15:30 ART). USD 10.000 en efectivo: 1° USD 5.000 · 2° USD 3.000 · 3° USD 2.000, más swag para los 5 mejores equipos. Abierto a cualquiera, desde cualquier lugar, solo o en equipos de hasta 4. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
+   "official_url": "https://www.wemakedevs.org/hackathons/checkmate",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 74.0,
+   "score_label": "good",
+   "topics": [
+    "ai"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 12,
+     "param": "ai"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$10,000"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    }
+   ],
+   "days_left": 34.7,
+   "expired": false
+  },
+  {
+   "id": "condor:virtax-holiday-hackathon-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "virtax-holiday-hackathon-2027",
+   "title": "Virtax Holiday Hackathon",
+   "url": "https://condor-nest.lat/o/virtax-holiday-hackathon-2027",
+   "detail_url": "https://condor-nest.lat/o/virtax-holiday-hackathon-2027",
+   "sponsor": "Azin Tech (boxd · virtax)",
+   "kind": "hackathon",
+   "prize_text": "USD 15.000",
+   "prize_usd": 15000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-02T22:59:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Con requisitos",
+   "requirements": "Hackatón online de virtax (boxd): construir algo que corra sobre virtax. Del 21 de diciembre de 2026 al 2 de enero de 2027, 23:59 CET (19:59 ART). USD 15.000 en efectivo: 1° USD 10.000 · 2° USD 3.000 · 3° USD 2.000. Mayores de 18, solos o en equipos de hasta 4. Tiene requisitos para participar (Abierto · online global).",
+   "official_url": "https://virtax.dev/hackathon/",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 71.0,
+   "score_label": "good",
+   "topics": [],
+   "reasons": [
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$15,000"
+    },
+    {
+     "code": "closes_soon",
+     "delta": 9,
+     "param": "6"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    }
+   ],
+   "days_left": 5.89,
+   "expired": false
+  },
+  {
+   "id": "condor:arbitrum-open-house-sao-paulo-buildathon-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "arbitrum-open-house-sao-paulo-buildathon-2027",
+   "title": "Arbitrum Open House São Paulo: Online Buildathon",
+   "url": "https://condor-nest.lat/o/arbitrum-open-house-sao-paulo-buildathon-2027",
+   "detail_url": "https://condor-nest.lat/o/arbitrum-open-house-sao-paulo-buildathon-2027",
+   "sponsor": "Arbitrum Foundation × HackQuest",
+   "kind": "hackathon",
+   "prize_text": "100.000 USDG ≈ USD 100.000",
+   "prize_usd": 100000.0,
+   "prize_token": "USDG",
+   "deadline": "2027-03-01T02:59:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Buildathon online de Arbitrum Foundation y HackQuest, parte de Open House São Paulo. Del 8 al 28 de febrero de 2027; entrega hasta el 28/02 a las 23:59 (hora de Brasil/Argentina). Ganadores el 8/03/2027. USDG 100.000 en premios y grants por hitos; el top 3 va al Founder House presencial en São Paulo. Pensado para devs de Sudamérica, abierto a todos; inscripción abierta ahora. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
+   "official_url": "https://www.hackquest.io/hackathons/Arbitrum-Open-House-Sao-Paulo-Online-Buildathon",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 62.0,
+   "score_label": "good",
+   "topics": [
+    "other-chain"
+   ],
+   "reasons": [
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$100,000"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    }
+   ],
+   "days_left": 63.05,
+   "expired": false
+  },
+  {
+   "id": "condor:fly-hack-mas-2026",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "fly-hack-mas-2026",
+   "title": "Hack-mas 2026 (Fly.io)",
+   "url": "https://condor-nest.lat/o/fly-hack-mas-2026",
+   "detail_url": "https://condor-nest.lat/o/fly-hack-mas-2026",
+   "sponsor": "Fly.io",
+   "kind": "hackathon",
+   "prize_text": "USD 5.000",
+   "prize_usd": 5000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-02T08:00:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Abierto a todos",
+   "requirements": "Hackatón online de Fly.io: construir un agente personal en un Sprite que use al menos un conector. Del 26 de diciembre de 2026 al 1 de enero de 2027. Entregas antes de medianoche PST del 1/01 (2/01 05:00 ART). USD 5.000 en efectivo: USD 2.500, USD 1.500 y USD 1.000, más premios de partners. Abierto a desarrolladores de cualquier lugar; una entrega por persona. Abierto a todos, sin requisitos de edad ni de estudios publicados por la organización.",
+   "official_url": "https://fly.io/hackmas/",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 83.0,
+   "score_label": "priority",
+   "topics": [
+    "ai"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 12,
+     "param": "ai"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$5,000"
+    },
+    {
+     "code": "closes_soon",
+     "delta": 9,
+     "param": "5"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    }
+   ],
+   "days_left": 5.26,
+   "expired": false
+  },
+  {
+   "id": "condor:twilio-voice-ai-hackathon-2026",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "twilio-voice-ai-hackathon-2026",
+   "title": "Twilio Voice AI Hackathon",
+   "url": "https://condor-nest.lat/o/twilio-voice-ai-hackathon-2026",
+   "detail_url": "https://condor-nest.lat/o/twilio-voice-ai-hackathon-2026",
+   "sponsor": "Twilio × Devpost",
+   "kind": "hackathon",
+   "prize_text": "USD 30.000",
+   "prize_usd": 30000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-26T01:00:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Con requisitos",
+   "requirements": "Hackatón online de Twilio en Devpost para crear agentes de IA de voz. Del 1/12/2026 al 25/01/2027 (17:00 PST = 22:00 de Argentina); ganadores el 19/02/2027. USD 30.000 en efectivo en 2 tracks. Mayores de edad, solo o en equipo; excluye Brasil y países sancionados. Tiene requisitos para participar (Abierto · online · excl. Brasil).",
+   "official_url": "https://twilio.devpost.com/",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 76.0,
+   "score_label": "priority",
+   "topics": [
+    "ai"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 12,
+     "param": "ai"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$30,000"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    },
+    {
+     "code": "closes_month",
+     "delta": 2,
+     "param": "29"
+    }
+   ],
+   "days_left": 28.97,
+   "expired": false
+  },
+  {
+   "id": "condor:opengame-fest-1-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "opengame-fest-1-2027",
+   "title": "OpenGame Fest #1: juegos de navegador",
+   "url": "https://condor-nest.lat/o/opengame-fest-1-2027",
+   "detail_url": "https://condor-nest.lat/o/opengame-fest-1-2027",
+   "sponsor": "OpenGame (Vesper Tech) · Tripo · fal.ai",
+   "kind": "hackathon",
+   "prize_text": "USD 11.500",
+   "prize_usd": 11500.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-18T17:00:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Requisitos a confirmar",
+   "requirements": "Fest online de OpenGame (con Tripo y fal.ai): crear un juego de navegador con el tema que se revela al abrir. Entregas del 4/01/2027 al 18/01/2027, 9:00 hora del Pacífico (14:00 ART); ganadores antes del 1/02/2027. USD 11.500 en efectivo: cinco puestos (1° USD 3.000) y tres premios especiales de USD 500. Solo creadores individuales de 18+, hasta dos juegos por persona; las reglas completas salen al abrir, elegibilidad sin confirmar.",
+   "official_url": "https://opengame.io/fest/1",
+   "eligibility": "unknown",
+   "eligibility_note": "Revisar requisitos en la fuente",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 35.0,
+   "score_label": "low",
+   "topics": [
+    "ai",
+    "gaming"
+   ],
+   "reasons": [
+    {
+     "code": "avoid_topic",
+     "delta": -28,
+     "param": "gaming"
+    },
+    {
+     "code": "focus_match",
+     "delta": 12,
+     "param": "ai"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$11,500"
+    },
+    {
+     "code": "eligibility_unknown",
+     "delta": -5
+    },
+    {
+     "code": "closes_month",
+     "delta": 2,
+     "param": "22"
+    }
+   ],
+   "days_left": 21.64,
+   "expired": false
+  },
+  {
+   "id": "condor:elysium-precompiles-hackathon-kinetiq-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "elysium-precompiles-hackathon-kinetiq-2027",
+   "title": "Elysium Precompiles Hackathon (Kinetiq)",
+   "url": "https://condor-nest.lat/o/elysium-precompiles-hackathon-kinetiq-2027",
+   "detail_url": "https://condor-nest.lat/o/elysium-precompiles-hackathon-kinetiq-2027",
+   "sponsor": "Kinetiq · Elysium",
+   "kind": "hackathon",
+   "prize_text": "USD 100.000",
+   "prize_usd": 100000.0,
+   "prize_token": "USD",
+   "deadline": "2027-02-05T04:59:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Con requisitos",
+   "requirements": "Hackatón online de Elysium (Kinetiq) en TAIKAI para construir apps que interactúan directo con Hyperliquid usando los precompiles de Elysium. Construcción del 21/01/2027 00:00 ET al 04/02/2027 23:59 ET (del 21/01 02:00 ART al 05/02 01:59 ART); inscripción abierta desde el 15/12/2026. USD 100.000 en el track principal: 1° USD 50.000 · 2° USD 30.000 · 3° USD 20.000, mitad en efectivo y mitad en KNTQ; además bounties de sponsors. Gratis; mayores de edad; solo excluye jurisdicciones sancionadas. Equipos de hasta 5. Tiene requisitos para participar (Abierto · online global).",
+   "official_url": "https://taikai.network/en/kinetiq/hackathons/ElysiumPrecompilesHackathon/overview",
+   "eligibility": "unknown",
+   "eligibility_note": "Revisar requisitos en la fuente",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 61.0,
+   "score_label": "good",
+   "topics": [
+    "ai",
+    "other-chain"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 12,
+     "param": "ai"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$100,000"
+    },
+    {
+     "code": "eligibility_unknown",
+     "delta": -5
+    }
+   ],
+   "days_left": 39.14,
+   "expired": false
+  },
+  {
+   "id": "condor:bytex-open-source-trading-engine-hackathon-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "bytex-open-source-trading-engine-hackathon-2027",
+   "title": "Bytex Open-Source Trading Engine Hackathon",
+   "url": "https://condor-nest.lat/o/bytex-open-source-trading-engine-hackathon-2027",
+   "detail_url": "https://condor-nest.lat/o/bytex-open-source-trading-engine-hackathon-2027",
+   "sponsor": "Bytex · DoraHacks",
+   "kind": "hackathon",
+   "prize_text": "USD 1.500",
+   "prize_usd": 1500.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-06T23:59:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Requisitos a confirmar",
+   "requirements": "Hackatón virtual en DoraHacks para contribuir al motor de trading open source Bytex (.NET): reportes de ejecución, estrategias, indicadores y sandboxes de exchanges. Entregas del 16/12/2026 00:00 UTC al 06/01/2027 23:59 UTC (06/01 20:59 ART). USD 1.500 en total, pagados en USDT: recompensas por contribución aceptada más bonus por volumen para el top 5. Cualquiera con cuenta de GitHub; la página no publica reglas de país: elegibilidad sin confirmar.",
+   "official_url": "https://dorahacks.io/hackathon/bytex-trading-engine",
+   "eligibility": "unknown",
+   "eligibility_note": "Revisar requisitos en la fuente",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 56.0,
+   "score_label": "good",
+   "topics": [
+    "devtools",
+    "trading"
+   ],
+   "reasons": [
+    {
+     "code": "focus_match",
+     "delta": 6,
+     "param": "devtools"
+    },
+    {
+     "code": "prize_good",
+     "delta": 6,
+     "param": "$1,500"
+    },
+    {
+     "code": "closes_2w",
+     "delta": 5,
+     "param": "10"
+    },
+    {
+     "code": "eligibility_unknown",
+     "delta": -5
+    }
+   ],
+   "days_left": 9.93,
+   "expired": false
+  },
+  {
+   "id": "condor:tripothon-s1-5-game-jam-chapter-zero-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "tripothon-s1-5-game-jam-chapter-zero-2027",
+   "title": "Tripothon S1.5 Game Jam: Chapter Zero (Tripo AI)",
+   "url": "https://condor-nest.lat/o/tripothon-s1-5-game-jam-chapter-zero-2027",
+   "detail_url": "https://condor-nest.lat/o/tripothon-s1-5-game-jam-chapter-zero-2027",
+   "sponsor": "Tripo AI",
+   "kind": "hackathon",
+   "prize_text": "1er premio USD 10.000",
+   "prize_usd": 10000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-31T15:59:59+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Con requisitos",
+   "requirements": "Game jam online de Tripo AI: crear el comienzo jugable de un juego (3 a 5 minutos) con herramientas de 3D con IA. Entregas del 01/01/2027 al 31/01/2027 23:59 UTC+8 (31/01 12:59 ART); premios anunciados el 15/03. Campeón global USD 10.000, top 3 global USD 10.000 / 8.000 / 5.000, premios por track y premios especiales. Para creadores de todo el mundo; solo o en equipos de 2 a 5. Tiene requisitos para participar (Abierto · online global).",
+   "official_url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
+   "eligibility": "open",
+   "eligibility_note": "Abierto a participantes de todo el mundo",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 46.0,
+   "score_label": "review",
+   "topics": [
+    "ai",
+    "gaming"
+   ],
+   "reasons": [
+    {
+     "code": "avoid_topic",
+     "delta": -28,
+     "param": "gaming"
+    },
+    {
+     "code": "focus_match",
+     "delta": 12,
+     "param": "ai"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$10,000"
+    },
+    {
+     "code": "eligible",
+     "delta": 8
+    }
+   ],
+   "days_left": 34.6,
+   "expired": false
+  },
+  {
+   "id": "condor:sandbox-steal-a-game-jam-2027",
+   "source": "condornest",
+   "source_label": "Condor Nest",
+   "slug": "sandbox-steal-a-game-jam-2027",
+   "title": "Steal a… Game Jam (The Sandbox)",
+   "url": "https://condor-nest.lat/o/sandbox-steal-a-game-jam-2027",
+   "detail_url": "https://condor-nest.lat/o/sandbox-steal-a-game-jam-2027",
+   "sponsor": "The Sandbox",
+   "kind": "hackathon",
+   "prize_text": "USD 20.000",
+   "prize_usd": 20000.0,
+   "prize_token": "USD",
+   "deadline": "2027-01-04T15:00:00+00:00",
+   "closes_text": "",
+   "submissions": null,
+   "tags": [],
+   "mode": "virtual",
+   "eligibility_tag": "Requisitos a confirmar",
+   "requirements": "Game jam online de The Sandbox en itch.io: crear juegos de robar y escapar con The Sandbox Studio. Entregas del 01/12/2026 al 04/01/2027 15:00 UTC (04/01 12:00 ART). Pool de USD 20.000: USD 10.000 en efectivo (1° USD 3.000) más USD 10.000 en recompensas de partners y promoción. La página no publica reglas de país: elegibilidad sin confirmar.",
+   "official_url": "https://itch.io/jam/thesandbox-steal-a-game-jam",
+   "eligibility": "unknown",
+   "eligibility_note": "Revisar requisitos en la fuente",
+   "first_seen": "2026-12-28T01:40:48+00:00",
+   "last_seen": "2026-12-28T01:40:48+00:00",
+   "still_listed": true,
+   "status": "new",
+   "score": 26.0,
+   "score_label": "low",
+   "topics": [
+    "gaming"
+   ],
+   "reasons": [
+    {
+     "code": "avoid_topic",
+     "delta": -28,
+     "param": "gaming"
+    },
+    {
+     "code": "prize_high",
+     "delta": 10,
+     "param": "$20,000"
+    },
+    {
+     "code": "closes_2w",
+     "delta": 5,
+     "param": "8"
+    },
+    {
+     "code": "eligibility_unknown",
+     "delta": -5
+    }
+   ],
+   "days_left": 7.55,
+   "expired": false
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+data/db.json
+data/db.json.*
+data/cache_sources.json
+data/cache_sources.json.tmp
+data/seed_opportunities.json.tmp
+.sprite_url
+docs/*.tmp
