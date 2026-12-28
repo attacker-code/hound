@@ -222,7 +222,7 @@ class Handler(BaseHTTPRequestHandler):
         path = parsed.path
         try:
             if path == "/api/health":
-                return self._json(200, {"ok": True, "version": VERSION, "time": iso(now_utc()), "on_sprite": os.path.exists("/.fly")})
+                return self._json(200, {"ok": True, "version": VERSION, "time": iso(now_utc()), "on_sprite": os.path.exists("/.fly") or os.path.exists("/.sprite")})
             if path == "/api/state":
                 return self._json(200, _public_state(self.store))
             if path == "/api/connectors":

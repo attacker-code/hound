@@ -11,16 +11,17 @@ Form: <https://docs.google.com/forms/d/e/1FAIpQLSfyfa0GMCBakU0rt54H54aFKYaVroS7R
 - **What is your agent called?** Hound
 - **What does your agent do?**
   Hound is a personal opportunity agent for a solo builder in Córdoba, Argentina. It lives on a Fly.io Sprite, hunts live hackathons, grants and bounties (Condor Nest, Superteam Earn, Solana Hackathons), blocks region-locked listings, scores each one for fit with visible reasons, remembers your decisions, writes first drafts of applications, and publishes them to GitHub — while every provider credential stays in Sprites connectors and never enters the Sprite.
-- **Which Sprites connector (or connectors) did you use?** GitHub (OAuth) and OpenRouter (managed).
+- **Which Sprites connector (or connectors) did you use?** GitHub (Sprites Custom API connector backed by a GitHub token) and OpenRouter (Sprites API-key connector).
 - **Link to your code:** <https://github.com/attacker-code/hound>
-- **Link to your demo:** `https://<sprite>.sprites.app/` _(fill after deploy)_
+- **Link to your demo:** https://hound-b7b6n.sprites.app/
 - **Link to your post (X, Bluesky, LinkedIn or Reddit, tagging @flydotio):** _(fill after posting)_
 - **Anything else you'd like the judges to know?**
-  - Sprites features used: persistent disk (`data/db.json`), public `http` service, a Sprites 2 cron **automation** that wakes the Sprite every day at 08:00 ART to run the daily hunt, and two connectors (GitHub + OpenRouter).
+  - Sprites features used: persistent durable disk (`data/db.json`), a supervised long-running `web` service with its own public Sprite URL, an in-process daily scheduler that runs the hunt at 08:00 ART (and catches up on boot), and two Sprites connectors (GitHub + OpenRouter).
   - The Sprite contains **0 provider keys**: the Settings panel shows a self-check (environment names + filesystem scan) and a live gateway call log with every connector request.
-  - LLM is optional: without OpenRouter credits the agent still fetches, scores, drafts from templates and answers chat deterministically; with OpenRouter it writes tailored drafts and chat answers.
-  - Built during Hack-mas (Dec 26 – Jan 1). Zero-dependency Python stdlib backend, vanilla JS frontend, 21 tests including a mock Sprites gateway. MIT license.
+  - LLM is optional and connected through OpenRouter: the live Sprite writes LLM drafts with a free OpenRouter model (`nvidia/nemotron-3.5-lightning:free`) over the Sprites gateway; if the model is rate-limited it falls back to deterministic templates and rule-based chat instead of failing.
+  - Built during Hack-mas (Dec 26 – Jan 1). Zero-dependency Python stdlib backend, vanilla JS frontend, 21 tests including a mock Sprites gateway. The live Sprite contains 0 provider keys; the Settings page shows the self-check and every gateway call (GitHub profile/repos reads, real issues opened on GitHub, OpenRouter draft calls). MIT license.
   - It also has a **gloriously tacky Ugly Sweater Mode** toggle if you want a holiday screenshot.
+  - 1:35 demo video with English text overlays: https://hound-b7b6n.sprites.app/hound-hackmas-demo.mp4
 
 ## Short description (one line)
 
@@ -35,7 +36,7 @@ Form: <https://docs.google.com/forms/d/e/1FAIpQLSfyfa0GMCBakU0rt54H54aFKYaVroS7R
 > The Sprite holds 0 provider keys: GitHub and OpenRouter stay in the Sprites gateway, and a live call log + self-check prove it. Plus an Ugly Sweater Mode 🎄.
 >
 > Code: https://github.com/attacker-code/hound
-> Demo: <LIVE_URL>
+> Demo: https://hound-b7b6n.sprites.app/
 >
 > @flydotio #Hackmas #FlyIO #AIagents
 

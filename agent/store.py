@@ -34,7 +34,7 @@ class Store:
             "chat": [],
             "settings": {
                 "llm_enabled": True,
-                "llm_model": os.environ.get("OPENROUTER_MODEL", "google/gemini-2.5-flash"),
+                "llm_model": os.environ.get("OPENROUTER_MODEL", "nvidia/nemotron-3.5-lightning:free"),
                 "schedule": "0 8 * * *",
                 "timezone": "America/Argentina/Buenos_Aires",
                 "github_repo": os.environ.get("HOUND_GITHUB_REPO", "attacker-code/hound"),

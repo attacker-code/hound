@@ -7,8 +7,9 @@ Hound is a personal agent for a solo builder in Córdoba, Argentina. It lives on
 Built for **Fly.io Hack-mas 2026** (December 26 – January 1).
 
 - **Code:** https://github.com/attacker-code/hound
-- **Live demo:** see the deployed Sprite URL in the submission notes (or run locally with one command below).
-- **Demo video:** see `docs/` / submission post.
+- **Live demo:** **https://hound-b7b6n.sprites.app/** (public Fly.io Sprite service)
+- **Demo video (1:35, English text overlays, no voice):** **https://hound-b7b6n.sprites.app/hound-hackmas-demo.mp4**
+- **Build story:** this repo was built during Hack-mas 2026 (Dec 26 – Jan 1) for a solo builder in Córdoba, Argentina.
 
 ![Hound — briefing](docs/01-briefing.png)
 
@@ -36,7 +37,7 @@ The second problem is trust: a personal agent that reads your GitHub and calls a
 4. **Drafts applications.** For high-fit eligible picks Hound proactively writes application drafts after each hunt: a 2-sentence pitch, why it fits, what you would ship, proof of work, links and a social post. With the **OpenRouter connector** the draft is written by an LLM from your profile and projects; without it, a deterministic template keeps the agent useful offline.
 5. **Publishes through a connector.** One click opens a GitHub issue with the draft (or the whole hunt report) in your repo using the **GitHub connector**. The Sprite never holds the GitHub token — the Sprites gateway attaches it on the way out.
 6. **Remembers and talks.** Your profile, decisions, notes, drafts, chat history, run history and call log live on the Sprite’s durable disk. Ask Hound what closes this week, what is best today, what it ruled out and why, or which drafts are waiting. With OpenRouter connected, chat answers are LLM-generated over the saved board; otherwise, deterministic rules answer.
-7. **Wakes up by itself.** A Sprites 2 cron **automation** wakes the Sprite at **08:00 ART** every day. The app sees that today’s hunt has not run, fetches sources, scores, drafts two applications, updates the dashboard, and the Sprite can go back to sleep. A server-side scheduler is a second safety net if the Sprite stays awake.
+7. **Wakes up by itself.** Hound runs as a supervised long-lived service on its Sprite with a daily scheduler inside the process: at **08:00 ART** (`America/Argentina/Buenos_Aires`) it fetches sources, scores, drafts two applications and updates the dashboard. On boot it catches up if today’s hunt has not run yet. On Sprites 2 the same app can also be woken by a native cron automation.
 8. **English-only interface.** One language for judges and users: English, with deadlines rendered in clear dates and Argentina time (ART). Source pages in other languages are parsed internally for dates and prizes; raw source excerpts are never shown in the UI.
 9. **Has an Ugly Sweater Mode 🎄.** A toggle turns the editorial “hunting journal” interface into a gloriously tacky Christmas sweater: striped background, blinking lights, Comic Sans headings, tinsel, twenty kinds of snow and a blinking ribbon. Because Hack-mas.
 
@@ -50,7 +51,7 @@ Hound is not a chat wrapper around a search box. The unit of work is a **hunt**:
 
 ```text
                     ┌────────────────────────── Fly.io Sprites gateway ──────────────────────────┐
-                    │  GitHub OAuth token (encrypted)          OpenRouter managed credential     │
+                    │  GitHub token (encrypted)                OpenRouter API credential          │
                     └───────────────▲──────────────────────────────────────▲────────────────────┘
                                     │  /repos/... /user /issues             │  /chat/completions
                                     │                                       │
@@ -60,7 +61,7 @@ Hound is not a chat wrapper around a search box. The unit of work is a **hunt**:
                                                                  ▼         ▼              ▼
                                                           reasons    OpenRouter     / (web UI, public URL)
                                                                                          │
-                                                              automations: 08:00 ART wake ┘
+                                                              daily scheduler: 08:00 ART ┘
 ```
 
 ### Sources
@@ -99,8 +100,8 @@ Labels: **priority** (≥75), **good** (≥55), **review** (≥38), **low**, **b
 
 Sprites connectors store a service credential in Fly’s control plane and route calls from an authorized Sprite through a gateway. The Sprite only knows a URL.
 
-- **GitHub (OAuth):** read the authenticated profile (`GET /user`) and recent repos to enrich the profile, create a repo if missing (`POST /user/repos`), and open issues (`POST /repos/{owner}/{repo}/issues`) with drafts and hunt reports.
-- **OpenRouter (managed connector):** LLM calls for application drafts and chat. When the connector is not funded/available the agent falls back to deterministic templates and rules instead of failing.
+- **GitHub:** read the authenticated profile (`GET /user`) and recent repos to enrich the profile, create a repo if missing (`POST /user/repos`), and open issues (`POST /repos/{owner}/{repo}/issues`) with drafts and hunt reports. The live deployment uses a Sprites **Custom API** connector pointed at `https://api.github.com` with a GitHub token; native GitHub OAuth works with the same code when configured from the dashboard.
+- **OpenRouter:** LLM calls for application drafts and chat. The live deployment uses an OpenRouter API-key connector with a free model (`nvidia/nemotron-3.5-lightning:free`) and automatic model fallbacks; if the connector is rate-limited or unavailable, the agent falls back to deterministic templates and rules instead of failing.
 
 Inside a Sprite, requests go to:
 
@@ -122,7 +123,7 @@ Connector policy should be scoped to the Sprite name prefix `hound` (the deploy 
 |---|---|
 | Persistent durable disk | `data/db.json` — profile, opportunities, decisions, drafts, runs, call log, chat — survives sleep/restart. `data/seed_opportunities.json` is a committed snapshot for first boot/offline fallback. |
 | Own public URL + services | The `http` service runs `python3 server.py --port 8080`; the app is a single public page with API routes. |
-| Automations (Sprites 2) | `morning-hunt`: cron `0 8 * * *`, timezone `America/Argentina/Buenos_Aires`, action `wake`. On boot the app detects a missing daily hunt and starts it. |
+| Daily scheduler | The supervised `web` service runs `server.py`; an in-process scheduler triggers the hunt at 08:00 ART (and catches up on boot if today’s hunt is missing). On Sprites 2 the same app can additionally be woken by a native cron automation. |
 | Hardware-isolated Linux | Agent, scraper, templating, static UI and JSON store all run inside one microVM; no serverless cold-start hacks, no external database. |
 | Connectors | GitHub + OpenRouter credentials never enter the VM; all calls are logged and visible in the UI. |
 
@@ -147,7 +148,7 @@ hound/
 ├── data/
 │   ├── profile.json          # starter profile (Córdoba, focus topics, projects)
 │   └── seed_opportunities.json  # clean snapshot captured 27 Dec 2026 (49 live listings)
-├── scripts/deploy_sprite.sh  # one-command Sprites 2 HTTP API deploy + automation
+├── scripts/deploy_sprite.sh  # Sprites 2 HTTP API deploy helper (automation + service)
 ├── tests/
 │   ├── test_agent.py         # 21 unit/integration tests incl. mock gateway
 │   └── mock_gateway.py       # local stand-in for Sprites connectors (tests/local demos)
@@ -213,43 +214,70 @@ No environment variable holds a provider API key, by design.
 
 ## Deploy to a Fly.io Sprite
 
-One-time setup:
+The live demo runs on a **Sprites 1** backend Sprite named `hound` at `https://hound-b7b6n.sprites.app/` because the Fly organisation already had Sprites history. Everything below is exactly what was done (and works the same on Sprites 2 with the included helper script).
 
-1. **Fly.io account on the Free plan.** Hack-mas compute runs on Free. A new account gets `$1` of credit for 7 days with no card; adding a card unlocks `$5/month` of usage (and Sprites credit on new Free organisations). Create the account at <https://fly.io/app/sign-up?s=hackmas>.
-2. **Install the current `flyctl`** (≥ v0.5.34 for Sprites 2) or use the HTTP API directly. Create an **organisation Sprites token** in Fly dashboard → Sprites → Tokens (format `fm2_…`). The deploy script only needs this token.
-3. **Connectors** (Fly dashboard → Sprites → Connectors):
-   - **GitHub:** *Add connector → GitHub*, authorize the account that owns your repo, scopes `repo, read:org`. Open the connector’s access policy, set **Name Prefix** to `hound` (or label `hound`) and save. (Nothing can use it until a policy grants access.)
-   - **OpenRouter:** *Add connector → OpenRouter*, enable managed access (and prepaid credits) or bring your own OpenRouter key. Same `hound` access policy.
+### What the live Sprite runs
 
-Then from the repo root:
-
-```bash
-SPRITES_TOKEN=fm2_... ./scripts/deploy_sprite.sh
+```text
+Sprite: hound (label hound, public URL https://hound-b7b6n.sprites.app)
+Service: web — /.sprite/bin/python3 server.py --port 8080
+  dir: /home/sprite/hound
+  env: HOUND_AUTO_HUNT=1
+       HOUND_GATEWAY_LIST_URL=https://api.sprites.dev/v1/gateway/list
+  http_port: 8080 (the Sprite proxy routes the public URL to it)
+Connectors (Fly gateway, 0 keys in the Sprite):
+  GitHub    custom_api connector -> https://api.github.com   (name_prefix: hound)
+  OpenRouter openrouter api_key connector                    (name_prefix: hound)
+Data: /home/sprite/hound/data/db.json on the Sprite's durable disk
 ```
 
-The script uses the Sprites 2 HTTP API (`Sprites-Api-Version: 2026-12-01`) to:
+### One-time setup
 
-1. create a Sprite named `hound` with label `hound` and a public URL,
-2. tar and upload the app to `/tmp/hound.tar.gz` (≤16 MiB API write limit),
-3. unpack it in `/home/sprite/hound`, ensuring Python 3 exists, and run an import self-test,
-4. register the supervised `http` service on port 8080 running `python3 /home/sprite/hound/server.py --port 8080`,
-5. create the `morning-hunt` automation (`0 8 * * *`, `America/Argentina/Buenos_Aires`, action `wake`),
-6. read the Sprite’s public URL, print it, wait for `/api/health` and the first hunt, and save the URL to `.sprite_url`.
+1. **Fly.io account on the Free plan** (Hack-mas compute runs on Free). Sign up at <https://fly.io/app/sign-up?s=hackmas>.
+2. **Create the Sprite and make its URL public**:
+   - CLI: `fly sprites create hound --label hound --skip-console`, then `fly sprites config update -o <org> hound --url-auth public`
+   - or API: `POST /v1/sprites` with `{"name":"hound","labels":["hound"],"url_settings":{"auth":"public"}}`.
+3. **Connectors** (Fly dashboard → organisation → Sprites → Connectors, or the Sprites API):
+   - **GitHub** — native OAuth (`repo, read:org`) or a Custom API connector at `https://api.github.com` with a GitHub token; scope the access policy with name prefix `hound`.
+   - **OpenRouter** — API-key connector with an OpenRouter key (the key is stored encrypted by Fly; it never reaches the Sprite) or managed access; same `hound` policy.
+   - Nothing can use a connector until its access policy grants access.
 
-Pass `--github-oauth` to print a GitHub authorize URL for the connector. Useful API calls afterwards:
+### Upload and start the app (Sprites 1)
 
 ```bash
-# check service + logs
-curl -sS -H "Authorization: Bearer $SPRITES_TOKEN" -H "Sprites-Api-Version: 2026-12-01" \
-  https://api.sprites.dev/v1/sprites/hound/services/http
+cd hound
+tar -czf /tmp/hound.tar.gz --exclude='.git' --exclude='__pycache__' --exclude='data/db.json' \
+  --exclude='data/cache_sources.json' --exclude='docs' .
+fly sprites api "/v1/sprites/hound/fs/write?path=/tmp/hound.tar.gz" \
+  -H "Sprites-Api-Version: 2026-12-01" -X PUT -H "Content-Type: application/octet-stream" \
+  --data-binary @/tmp/hound.tar.gz
 
-# run the hunt manually through the public app
-curl -sS -X POST https://<your-sprite>.sprites.app/api/hunt -H 'content-type: application/json' -d '{"full":true}'
+fly sprites exec -o <org> -s hound -- sh -lc '
+  mkdir -p /home/sprite/hound && tar -xzf /tmp/hound.tar.gz -C /home/sprite/hound
+  cd /home/sprite/hound && sprite-env services create web \
+    --cmd /.sprite/bin/python3 --args "server.py,--port,8080" \
+    --dir /home/sprite/hound --http-port 8080 --no-stream \
+    --env "HOUND_GATEWAY_LIST_URL=https://api.sprites.dev/v1/gateway/list,HOUND_AUTO_HUNT=1"
+'
 ```
 
-Inside the Sprite you can verify connector discovery with `sprite-env connectors find github` or by opening **Settings → Connections & security** in the app: GitHub and OpenRouter should read `connected`, the proof box should read **0 provider keys in this Sprite**, and every gateway call should appear in the log.
+The `web` service starts on port 8080, the Sprite proxy exposes it at the Sprite URL, and the public `https://hound-b7b6n.sprites.app/` page loads. `fly sprites exec ... sprite-env services list` shows the running service; after a code update, extract the tarball over `/home/sprite/hound` and run `sprite-env services restart web`.
 
----
+### Sprites 2 helper
+
+`scripts/deploy_sprite.sh` automates the equivalent flow through the Sprites 2 HTTP API (create Sprite, upload, register service, create the `morning-hunt` cron automation, print the URL). Use it when the organisation creates Sprites 2 backends; `SPRITES_TOKEN` is an organisation token from the Fly dashboard. If Fly returns HTTP 402 "Add a credit card to use this feature", the account is still on the trial without a card — adding a card or using a fresh Free account from the Hack-mas sign-up link resolves it.
+
+### Verifying the live setup
+
+```bash
+curl -s https://hound-b7b6n.sprites.app/api/health
+curl -s https://hound-b7b6n.sprites.app/api/state | python3 -m json.tool | less
+# inside the Sprite:
+#   sprite-env services list
+#   curl -sS https://api.sprites.dev/v1/gateway/list
+# or open Settings -> Connections & security in the app:
+#   GitHub connected · OpenRouter connected · 0 provider keys in this Sprite · live gateway call log
+```
 
 ## Security model and honest limits
 
@@ -266,11 +294,11 @@ Inside the Sprite you can verify connector discovery with `sprite-env connectors
 
 ## Hack-mas checklist
 
-- [x] Built during Hack-mas (new project, Dec 26 – Jan 1 window).
-- [x] Personal agent that runs on a Fly.io Sprite (service + automation + persistent disk).
-- [x] Uses Sprites connectors (GitHub OAuth + OpenRouter managed) with zero credentials in the Sprite.
+- [x] Built during Hack-mas (new project, first commit Dec 27).
+- [x] Personal agent that runs on a Fly.io Sprite (supervised service + daily scheduler + persistent disk).
+- [x] Uses Sprites connectors (GitHub + OpenRouter) with zero credentials in the Sprite.
 - [x] Public code repo (MIT).
-- [x] Demo + post + submission link (filled at submission time).
+- [x] Public live demo: https://hound-b7b6n.sprites.app/ ; post + Google Form submission at submission time.
 - [x] Ugly Sweater Mode 🎄.
 
 ## Roadmap

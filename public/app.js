@@ -67,7 +67,7 @@ const I18N = {
     sc_title: "Self-check", sc_env: "No provider credentials in environment", sc_files: "No key-like secrets in the Sprite filesystem", sc_gateway: "Connector gateway is active",
     calls_title: "Gateway call log", calls_sub: "Every external call made through a connector (no tokens logged)", calls_none: "No connector calls yet.",
     settings_title: "Agent settings", s_llm: "Use OpenRouter connector for drafts and chat", s_model: "OpenRouter model", s_repo: "GitHub repo for published drafts", save_settings: "Save settings", settings_saved: "Settings saved",
-    auto_title: "While you sleep", auto_text: "A Sprite automation wakes Hound every day at <b>08:00 ART</b>. On wake it fetches sources, scores, drafts two applications and updates this dashboard — then the Sprite can go back to sleep.",
+    auto_title: "While you sleep", auto_text: "The supervised Sprite service runs a daily scheduler: at <b>08:00 ART</b> Hound fetches sources, scores, drafts two applications and updates this dashboard. On boot it catches up if today's hunt has not run yet.",
     auto_schedule: "cron", auto_tz: "timezone", auto_sprite: "running on", auto_local: "local dev / non-Sprite", auto_sprite_yes: "Fly.io Sprite", auto_next: "next wake",
     selfcheck_zero: "0 keys", selfcheck_has: "CHECK", prove_more: "Full details in Connections & security →",
     chat_clear: "Clear chat",

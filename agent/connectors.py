@@ -88,11 +88,21 @@ def _entry_base(entry: dict) -> str | None:
 
 
 def _entry_provider(entry: dict) -> str:
+    raw = ""
     for key in ("provider", "name", "slug", "id", "connector"):
         v = entry.get(key)
         if isinstance(v, str) and v:
-            return _normalize_provider(v)
-    return "unknown"
+            raw = v
+            break
+    norm = _normalize_provider(raw)
+    if norm in ("custom_api", "custom", "unknown"):
+        for key in ("display_name", "provider_account_id", "provider_account_name", "name"):
+            v = entry.get(key)
+            if isinstance(v, str) and v:
+                mapped = _normalize_provider(v)
+                if mapped != "unknown" and mapped not in ("custom_api", "custom"):
+                    return mapped
+    return norm
 
 
 def _probe_sprite_env(provider: str) -> dict | None:
@@ -312,41 +322,57 @@ def llm_status(store=None) -> dict:
     }
 
 
-def openrouter_chat(store, messages: list[dict], model: str | None = None, temperature: float = 0.2, max_tokens: int = 800, timeout: float = 45.0) -> str | None:
+def openrouter_chat(store, messages: list[dict], model: str | None = None, temperature: float = 0.2, max_tokens: int = 800, timeout: float = 60.0) -> str | None:
     base = connector_base("openrouter")
     if not base:
         return None
     if _llm_state["fail_until"] > _now():
         return None
     settings = store.settings() if store is not None else {}
-    model = model or settings.get("llm_model") or "google/gemini-2.5-flash"
-    payload = {"model": model, "messages": messages, "temperature": temperature, "max_tokens": max_tokens}
-    status, data = 0, {}
-    started = _now()
-    for path in ("/chat/completions", "/v1/chat/completions"):
-        status, data = _http_json(base + path, method="POST", payload=payload, timeout=timeout)
-        _log(store, "openrouter", "POST", path, status, started, model)
-        if status == 200:
-            break
-        if status in (401, 402, 403, 404, 429):
-            break
-    if status != 200 or not isinstance(data, dict):
-        err = ""
-        if isinstance(data, dict):
-            err = str(data.get("error") or data.get("message") or data)[:300]
-        _llm_state["last_error"] = f"HTTP {status}: {err}"
-        _llm_state["fail_until"] = _now() + 600
-        return None
-    try:
-        content = data["choices"][0]["message"]["content"]
-        if isinstance(content, list):
-            content = "".join(part.get("text", "") for part in content if isinstance(part, dict))
-        _llm_state["last_error"] = ""
-        return (content or "").strip() or None
-    except Exception:  # noqa: BLE001
-        _llm_state["last_error"] = "unexpected response shape"
-        _llm_state["fail_until"] = _now() + 600
-        return None
+    primary = model or settings.get("llm_model") or "nvidia/nemotron-3.5-lightning:free"
+    models = []
+    for m in [primary, "nvidia/nemotron-3.5-lightning:free", "prime-intellect/intellect-4:free", "google/gemma-4-31b-it:free"]:
+        if m and m not in models:
+            models.append(m)
+    last_err = ""
+    for m in models:
+        for extra in ({"reasoning": {"enabled": False}}, {"reasoning": {"max_tokens": 50}}):
+            payload = {"model": m, "messages": messages, "temperature": temperature, "max_tokens": max_tokens, **extra}
+            status, data = 0, {}
+            started = _now()
+            for path in ("/v1/chat/completions", "/chat/completions"):
+                status, data = _http_json(base + path, method="POST", payload=payload, timeout=timeout)
+                _log(store, "openrouter", "POST", path, status, started, m)
+                if status == 200:
+                    break
+                if status not in (404, 405):
+                    break
+            if status == 200 and isinstance(data, dict):
+                try:
+                    choice = (data.get("choices") or [{}])[0]
+                    msg = choice.get("message") or {}
+                    content = msg.get("content")
+                    if isinstance(content, list):
+                        content = "".join(part.get("text", "") for part in content if isinstance(part, dict))
+                    content = (content or "").strip()
+                    if content:
+                        _llm_state["last_error"] = ""
+                        return content
+                    last_err = f"{m}: empty content (finish={choice.get('finish_reason')})"
+                    break  # this variant produced no answer; try the next model
+                except Exception:  # noqa: BLE001
+                    last_err = f"{m}: unexpected response shape"
+                    break
+            err = ""
+            if isinstance(data, dict):
+                err = str(data.get("error") or data.get("message") or data)[:200]
+            last_err = f"{m}: HTTP {status} {err}"
+            if status == 400:
+                continue  # this model rejected the reasoning option; try the other variant
+            break  # rate limited / unavailable: move to the next model
+    _llm_state["last_error"] = last_err[:300]
+    _llm_state["fail_until"] = _now() + 30
+    return None
 
 
 def reset_llm_cooldown() -> None:
