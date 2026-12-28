@@ -54,10 +54,20 @@ def parse_iso(value: str | None) -> dt.datetime | None:
 
 
 def http_get(url: str, timeout: float = 18.0, headers: dict[str, str] | None = None) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*", **(headers or {})})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        charset = resp.headers.get_content_charset() or "utf-8"
-        return resp.read().decode(charset, errors="replace")
+    last_exc: Exception | None = None
+    for attempt in range(3):
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*", "Connection": "close", **(headers or {})})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                charset = resp.headers.get_content_charset() or "utf-8"
+                return resp.read().decode(charset, errors="replace")
+        except urllib.error.HTTPError:
+            raise
+        except Exception as exc:  # noqa: BLE001 - transient disconnects / timeouts get a retry
+            last_exc = exc
+            import time as _time
+            _time.sleep(0.4 + attempt * 0.6)
+    raise last_exc if last_exc else RuntimeError("http_get failed")
 
 
 def http_json(url: str, timeout: float = 18.0, headers: dict[str, str] | None = None):

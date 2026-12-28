@@ -180,7 +180,7 @@ The first boot loads the committed `data/seed_opportunities.json` snapshot so th
 python3 -m unittest discover -s tests -v
 ```
 
-21 tests cover date and prize parsing, HTML parsers, cross-source dedupe, regional eligibility blocking, scoring and feedback, store persistence, template and LLM drafts, chat fallback, publishing to a mock gateway, connector discovery, call logging and the key-free self-check.
+24 tests cover date and prize parsing, HTML parsers, cross-source dedupe, regional eligibility blocking, scoring and feedback, store persistence, template and LLM drafts, chat fallback, publishing to a mock gateway, connector discovery, call logging and the key-free self-check.
 
 ### Local connector demo (optional)
 

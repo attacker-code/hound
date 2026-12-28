@@ -103,9 +103,14 @@ class Store:
             return copy.deepcopy(self.data)
 
     def mutate(self, fn):
-        """Run fn(data) under the lock and persist. Returns whatever fn returns."""
+        """Run fn(data) under the lock and persist. Rolls back in-memory state if fn raises."""
         with self.lock:
-            out = fn(self.data)
+            backup = copy.deepcopy(self.data)
+            try:
+                out = fn(self.data)
+            except Exception:
+                self.data = backup
+                raise
             self.save()
             return out
 

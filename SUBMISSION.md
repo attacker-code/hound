@@ -19,7 +19,7 @@ Form: <https://docs.google.com/forms/d/e/1FAIpQLSfyfa0GMCBakU0rt54H54aFKYaVroS7R
   - Sprites features used: persistent durable disk (`data/db.json`), a supervised long-running `web` service with its own public Sprite URL, an in-process daily scheduler that runs the hunt at 08:00 ART (and catches up on boot), and two Sprites connectors (GitHub + OpenRouter).
   - The Sprite contains **0 provider keys**: the Settings panel shows a self-check (environment names + filesystem scan) and a live gateway call log with every connector request.
   - LLM is optional and connected through OpenRouter: the live Sprite writes LLM drafts with a free OpenRouter model (`nvidia/nemotron-3.5-lightning:free`) over the Sprites gateway; if the model is rate-limited it falls back to deterministic templates and rule-based chat instead of failing.
-  - Built during Hack-mas (Dec 26 – Jan 1). Zero-dependency Python stdlib backend, vanilla JS frontend, 21 tests including a mock Sprites gateway. The live Sprite contains 0 provider keys; the Settings page shows the self-check and every gateway call (GitHub profile/repos reads, real issues opened on GitHub, OpenRouter draft calls). MIT license.
+  - Built during Hack-mas (Dec 26 – Jan 1). Zero-dependency Python stdlib backend, vanilla JS frontend, 24 tests including a mock Sprites gateway. The live Sprite contains 0 provider keys; the Settings page shows the self-check and every gateway call (GitHub profile/repos reads, real issues opened on GitHub, OpenRouter draft calls). MIT license.
   - It also has a **gloriously tacky Ugly Sweater Mode** toggle if you want a holiday screenshot.
   - 1:35 demo video with English text overlays: https://hound-b7b6n.sprites.app/hound-hackmas-demo.mp4
 

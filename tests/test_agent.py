@@ -205,6 +205,40 @@ class StoreAndDraftTests(unittest.TestCase):
             connectors.github_publish_issue(self.store, "t", "b")
 
 
+class RegressionTests(unittest.TestCase):
+    def test_superteam_embedded_region_json(self):
+        html = '<html><script>{"region":"Ukraine","type":"bounty"}</script><div>REGIONAL LISTING This listing is only open for people in Ukraine SKILLS</div></html>'
+        d = sources.parse_superteam_detail(html)
+        self.assertEqual(d["regional_country"], "Ukraine")
+        html2 = '<html><script>{"region":null}</script></html>'
+        self.assertFalse(sources.parse_superteam_detail(html2).get("regional_country"))
+
+    def test_merge_preserves_regional_on_detail_error(self):
+        from agent.hunt import _merge_into_db
+        db = {"opportunities": {"superteam:x": {
+            "id": "superteam:x", "source": "superteam", "title": "Regional bounty",
+            "eligibility": "regional", "eligibility_note": "Only open for people in Ukraine", "regional_country": "Ukraine",
+            "requirements": "old", "status": "new",
+        }}}
+        fetched = [{"id": "superteam:x", "source": "superteam", "title": "Regional bounty", "detail_error": True,
+                    "eligibility": "unknown", "eligibility_note": "Listing page fetch failed — verify eligibility", "requirements": ""}]
+        _merge_into_db(db, fetched, set(), parse_iso("2026-12-28T12:00:00Z"))
+        o = db["opportunities"]["superteam:x"]
+        self.assertEqual(o["eligibility"], "regional")
+        self.assertEqual(o["eligibility_note"], "Only open for people in Ukraine")
+
+    def test_store_mutate_rolls_back_on_exception(self):
+        tmp = tempfile.mkdtemp(prefix="hound-tx-")
+        store = Store(tmp)
+        before = store.snapshot()["profile"]["name"]
+        def boom(data):
+            data["profile"]["name"] = "CORRUPTED"
+            raise RuntimeError("boom")
+        with self.assertRaises(RuntimeError):
+            store.mutate(boom)
+        self.assertEqual(store.snapshot()["profile"]["name"], before)
+
+
 class GatewayIntegrationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

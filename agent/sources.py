@@ -51,10 +51,11 @@ def _save_cache(path: str | None, cache: dict) -> None:
 def _cached_detail(url: str, cache: dict, fetcher, ttl: float = DETAIL_TTL):
     entry = cache.get(url)
     now = time.time()
-    if entry and now - entry.get("_at", 0) < ttl:
+    if entry and now - entry.get("_at", 0) < ttl and not (isinstance(entry.get("data"), dict) and entry["data"].get("_error")):
         return entry.get("data")
     data = fetcher(url)
-    cache[url] = {"_at": now, "data": data}
+    if not (isinstance(data, dict) and data.get("_error")):
+        cache[url] = {"_at": now, "data": data}
     return data
 
 
@@ -247,6 +248,7 @@ def fetch_condornest(cache_path: str | None = None, full: bool = False) -> dict:
         d = by_url.get(it["detail_url"], {})
         if d.get("_error"):
             errors.append(f"condor detail {it['slug']}: {d['_error']}")
+            it["detail_error"] = True
         desc = d.get("description") or ""
         if desc:
             it["requirements"] = clean(desc, 700)
@@ -263,7 +265,7 @@ def fetch_condornest(cache_path: str | None = None, full: bool = False) -> dict:
             it["eligibility_note"] = "Regional-only listing — check the source"
         else:
             it["eligibility"] = "unknown"
-            it["eligibility_note"] = "Requirements: check the source"
+            it["eligibility_note"] = "Listing page fetch failed — verify eligibility" if d.get("_error") else "Requirements: check the source"
 
     _save_cache(cache_path, cache)
     return {"items": items, "errors": errors, "meta": {"count": len(items)}}
@@ -279,7 +281,7 @@ def parse_superteam_detail(html_text: str) -> dict:
     m = re.search(r"This listing is only open for people in\s+([A-Za-zÀ-ÿ ,.&'-]{2,70})", text, re.I)
     if m:
         raw = clean(m.group(1)).strip(" .")
-        raw = re.split(r"\b(?:SKILLS NEEDED|CONTACT|REGIONAL LISTING|Prizes Details|Syncing|REMAINING|Submit Now|RELATED)\b", raw)[0].strip(" .")
+        raw = re.split(r"\b(?:SKILLS(?: NEEDED)?|CONTACT|REGIONAL LISTING|Prizes Details|Syncing|REMAINING|Submit Now|RELATED)\b", raw)[0].strip(" .")
         raw = " ".join(raw.split()[:5])
         out["regional_country"] = raw or "a restricted region"
     elif re.search(r"REGIONAL LISTING", text, re.I):
@@ -293,6 +295,16 @@ def parse_superteam_detail(html_text: str) -> dict:
         if m3:
             out["description"] = clean(m3.group(1))
     out["restricted_text"] = "REGIONAL LISTING" in text.upper()
+    if not out.get("regional_country"):
+        m_reg = re.search(r'"region"\s*:\s*"([^"]+)"', html_text)
+        if m_reg:
+            reg = clean(m_reg.group(1))
+            if reg and reg.lower() not in ("global", "worldwide", "all", "null"):
+                out["regional_country"] = reg
+    if not out.get("regional_country"):
+        m_ctry = re.search(r'"addressCountry"\s*:\s*"([^"]+)"', html_text)
+        if m_ctry and out.get("restricted_text"):
+            out["regional_country"] = clean(m_ctry.group(1))
     return out
 
 
@@ -362,7 +374,7 @@ def fetch_superteam(cache_path: str | None = None, full: bool = False) -> dict:
             return {"_error": str(exc)}
 
     by_url: dict[str, dict] = {}
-    with cf.ThreadPoolExecutor(max_workers=6) as pool:
+    with cf.ThreadPoolExecutor(max_workers=2) as pool:
         futs = {pool.submit(_cached_detail, it["detail_url"], cache, detail, 0 if full else DETAIL_TTL): it["detail_url"] for it in items}
         for fut in cf.as_completed(futs):
             u = futs[fut]
@@ -375,6 +387,10 @@ def fetch_superteam(cache_path: str | None = None, full: bool = False) -> dict:
         d = by_url.get(it["detail_url"], {})
         if d.get("_error"):
             errors.append(f"superteam detail {it['slug']}: {d['_error']}")
+            it["detail_error"] = True
+            it["eligibility"] = "unknown"
+            it["eligibility_note"] = "Listing page fetch failed — verify eligibility"
+            continue
         if d.get("description"):
             it["requirements"] = clean(d["description"], 700)
         elig, note = _st_eligibility(d)

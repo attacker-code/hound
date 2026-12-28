@@ -75,9 +75,16 @@ def _merge_into_db(db: dict, fetched: list[dict], source_errors: dict[str, bool]
         oid = item["id"]
         existing = opps.get(oid)
         if existing:
+            prev = {k: existing.get(k) for k in ("eligibility", "eligibility_note", "regional_country", "requirements", "detail_error")}
             for key in SOURCE_FIELDS:
                 if key in item:
                     existing[key] = item[key]
+            existing["detail_error"] = bool(item.get("detail_error"))
+            if item.get("detail_error") and prev.get("eligibility") in ("open", "regional"):
+                # A failed detail fetch must never silently loosen eligibility. Keep what we already knew.
+                for key in ("eligibility", "eligibility_note", "regional_country", "requirements"):
+                    existing[key] = prev.get(key)
+                existing["detail_error"] = bool(prev.get("detail_error"))
             existing["also_on"] = item.get("also_on", existing.get("also_on"))
             existing["last_seen"] = now_s
             existing["seen_in_last_hunt"] = True
@@ -105,8 +112,8 @@ def _merge_into_db(db: dict, fetched: list[dict], source_errors: dict[str, bool]
         if oid in fetched_ids:
             continue
         src = o.get("source") or ""
-        if src in source_errors and source_errors[src]:
-            # that source failed: do not conclude the listing vanished
+        if src in source_errors:
+            # that source failed entirely: do not conclude the listing vanished
             o["seen_in_last_hunt"] = True
         else:
             o["still_listed"] = False
@@ -255,6 +262,7 @@ def run_hunt(store: Store, full: bool = False, auto_draft: bool = True, llm: boo
         def _finish(data):
             data["meta"]["hunt_running"] = False
             data["meta"]["last_hunt"] = record
+            data["meta"].pop("last_hunt_error", None)
             runs = data.setdefault("runs", [])
             runs.append(record)
             data["runs"] = runs[-25:]
